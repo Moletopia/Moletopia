@@ -1,0 +1,143 @@
+.mechanism-law-page .unit-banner {
+    background: transparent;
+}
+
+.ml-step-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.ml-step-header p {
+    margin: 0;
+}
+
+.ml-slow,
+.ml-fast {
+    display: inline-block;
+    background: #FFFFFFB0;
+    padding: 5px 12px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ml-slow {
+    color: #A05B79;
+}
+
+.ml-fast {
+    color: #42684C;
+}
+
+.ml-final {
+    margin-top: 20px;
+}
+
+.ml-fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+    vertical-align: middle;
+    margin: 0 8px;
+}
+
+.ml-fraction > span:first-child {
+    border-bottom: 2px solid #59466C;
+    padding: 0 12px 5px;
+}
+
+.ml-fraction > span:last-child {
+    padding: 5px 12px 0;
+}
+
+.ml-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.ml-tabs button {
+    flex: 1;
+    background: #F1E8FA;
+    color: #59466C;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 8px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ml-tabs button.active {
+    border-color: #BBA0DD;
+    background: #E5D5FA;
+}
+
+#ml-reveal,
+#ml-reset {
+    display: block;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: bold;
+    margin: 20px auto 0;
+    cursor: pointer;
+}
+
+#ml-reveal {
+    width: 100%;
+}
+
+#ml-answer {
+    margin-top: 15px;
+}
+
+#ml-answer[hidden] {
+    display: none;
+}
+
+.ml-reminder {
+    padding: 20px;
+    border-radius: 18px;
+    margin: 16px 0;
+}
+
+.ml-reminder h3 {
+    margin: 0 0 10px;
+}
+
+.ml-reminder p {
+    margin-bottom: 0;
+}
+
+.mechanism-law-page sub,
+.mechanism-law-page sup {
+    font-size: 0.65em;
+}
+
+@media (max-width: 500px) {
+
+    .ml-tabs button {
+        font-size: 12px;
+    }
+
+    .ml-step-header {
+        font-size: 13px;
+    }
+
+    .ml-slow,
+    .ml-fast {
+        font-size: 11px;
+    }
+
+    .mechanism-law-page .mechanism-step h2 {
+        font-size: 20px;
+    }
+
+}

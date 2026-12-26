@@ -1,0 +1,191 @@
+.steady-page .unit-banner {
+    background: transparent;
+}
+
+.ss-mechanism {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: #FFF7F0;
+    border-radius: 18px;
+    padding: 25px 12px;
+}
+
+.ss-species {
+    text-align: center;
+}
+
+.ss-circle {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    font-size: 24px;
+    font-weight: bold;
+    color: #59466C;
+}
+
+.ss-species p {
+    font-size: 12px;
+    margin: 10px 0 0;
+}
+
+.ss-arrow {
+    text-align: center;
+    color: #806A92;
+}
+
+.ss-arrow span {
+    display: block;
+    font-size: 11px;
+}
+
+.ss-arrow strong {
+    font-size: 28px;
+}
+
+.ss-definition {
+    padding: 20px;
+    border-radius: 18px;
+    margin: 16px 0;
+}
+
+.ss-definition h3 {
+    margin: 0 0 10px;
+}
+
+#ss-production,
+#ss-removal {
+    width: 100%;
+    accent-color: #BBA0DD;
+    margin: 0 0 20px;
+    cursor: pointer;
+}
+
+.ss-model {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 10px;
+    background: #FFF7F0;
+    border-radius: 18px;
+}
+
+.ss-vessel {
+    width: 165px;
+    height: 165px;
+    background: #F1E8FA;
+    border: 2px solid #BBA0DD;
+    border-radius: 15px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.ss-particles {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 3px;
+}
+
+.ss-particle {
+    width: 11px;
+    height: 11px;
+    border: 1px solid #9780B5;
+    border-radius: 50%;
+    background: #BBA0DD;
+}
+
+.ss-model-side {
+    text-align: center;
+    color: #806A92;
+}
+
+.ss-model-side span {
+    display: block;
+    font-size: 12px;
+}
+
+.ss-model-side strong {
+    display: block;
+    font-size: 30px;
+}
+
+.ss-model-caption {
+    font-size: 14px;
+    text-align: center;
+    color: #806A92;
+}
+
+.ss-result {
+    text-align: center;
+}
+
+#ss-reset {
+    display: block;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px auto 0;
+}
+
+.ss-note {
+    font-size: 13px;
+    color: #806A92;
+    text-align: center;
+}
+
+.steady-page sup,
+.steady-page sub {
+    font-size: 0.65em;
+}
+
+@media (max-width: 500px) {
+
+    .ss-mechanism {
+        gap: 6px;
+    }
+
+    .ss-circle {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    .ss-species p,
+    .ss-arrow span {
+        font-size: 9px;
+    }
+
+    .ss-model {
+        gap: 8px;
+    }
+
+    .ss-vessel {
+        width: 130px;
+        height: 145px;
+        padding: 6px;
+    }
+
+    .ss-particle {
+        width: 8px;
+        height: 8px;
+    }
+
+    .ss-model-side span {
+        font-size: 10px;
+    }
+
+}

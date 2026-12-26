@@ -1,0 +1,235 @@
+
+/* VALENCE ELECTRONS */
+
+.valence-intro {
+    background: #E5D5FA;
+}
+
+.valence-lewis {
+    background: #DCE8FA;
+}
+
+.valence-ions {
+    background: #FAD4E2;
+}
+
+.valence-compounds {
+    background: #D8EEDB;
+}
+
+.valence-formulas {
+    background: #FFE8B5;
+}
+
+
+/* GROUP CARDS */
+
+.valence-group-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.valence-group-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 8px;
+    border-radius: 12px;
+    background: #F8F4FC;
+}
+
+.valence-group-grid span {
+    font-size: 12px;
+    color: #806A92;
+}
+
+.valence-group-grid strong {
+    font-size: 20px;
+}
+
+
+/* LEWIS SYMBOLS */
+
+.valence-lewis-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.valence-lewis-card {
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.valence-lewis-card svg {
+    display: block;
+    width: 100%;
+    max-width: 110px;
+    margin: 0 auto 10px;
+}
+
+.valence-lewis-card p {
+    font-size: 13px;
+    margin: 8px 0 0;
+}
+
+
+/* CRYSTAL LATTICE */
+
+.valence-lattice {
+    display: grid;
+    grid-template-columns: repeat(4, 48px);
+    justify-content: center;
+    gap: 5px;
+    background: #F8F4FC;
+    padding: 25px;
+    border-radius: 18px;
+    margin: 20px 0;
+}
+
+.valence-lattice span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 22px;
+    font-weight: 800;
+    background: #A9C7ED;
+}
+
+.valence-lattice span:nth-child(8n + 1),
+.valence-lattice span:nth-child(8n + 3),
+.valence-lattice span:nth-child(8n + 6),
+.valence-lattice span:nth-child(8n + 8) {
+    background: #E7AFC5;
+}
+
+
+/* ION DIAGRAMS */
+
+.valence-charge-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.valence-ion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    font-size: 17px;
+    font-weight: 800;
+    color: #59466C;
+}
+
+.positive-ion {
+    background: #FAD4E2;
+    border: 1.5px solid #E7AFC5;
+}
+
+.negative-ion {
+    background: #DCE8FA;
+    border: 1.5px solid #A9C7ED;
+}
+
+
+/* IONIC COMPOUND BUILDER */
+
+.valence-lab {
+    background: #E5D5FA;
+    padding: 28px;
+    border-radius: 24px;
+    margin: 25px 0;
+}
+
+.valence-counter-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.valence-counter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.valence-counter button {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #D5C5E8;
+    border-radius: 10px;
+    background: white;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.valence-counter button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.valence-counter strong {
+    font-size: 24px;
+    min-width: 25px;
+}
+
+.valence-status {
+    padding: 15px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.valence-status.balanced {
+    background: #D8EEDB;
+    color: #4F7959;
+}
+
+.valence-status.unbalanced {
+    background: #FFF3D9;
+    color: #806A52;
+}
+
+.valence-lab .configuration-result h2 {
+    margin: 8px 0;
+    font-size: 28px;
+}
+
+@media (max-width: 600px) {
+
+    .valence-group-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .valence-lab {
+        padding: 18px;
+    }
+
+    .valence-counter {
+        gap: 6px;
+    }
+
+    .valence-lewis-card {
+        padding: 12px;
+    }
+
+}

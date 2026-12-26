@@ -1,0 +1,255 @@
+/* LEARNING SECTIONS */
+
+.vsepr-intro {
+    background: #DCE8FA;
+}
+
+.vsepr-geometry {
+    background: #D8EEDB;
+}
+
+.vsepr-lab {
+    background: #E5D5FA;
+}
+
+.vsepr-hybridization {
+    background: #FAD4E2;
+}
+
+.vsepr-sigma {
+    background: #DCE8FA;
+}
+
+
+/* ELECTRON DOMAINS */
+
+.domain-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.domain-grid > div {
+    background: #F1E8FA;
+    padding: 15px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.domain-grid h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.domain-grid span {
+    display: block;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.domain-grid p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* GEOMETRY COMPARISON */
+
+.geometry-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.geometry-comparison > div {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+}
+
+.geometry-comparison h3 {
+    margin: 0 0 10px;
+}
+
+.geometry-comparison p {
+    font-size: 14px;
+}
+
+
+/* REMINDERS */
+
+.vsepr-reminder {
+    background: #F1E8FA;
+    border-radius: 14px;
+    padding: 16px;
+    margin: 15px 0;
+}
+
+.vsepr-reminder p {
+    margin: 5px 0;
+}
+
+
+/* MOLECULAR SHAPES LAB */
+
+.vsepr-lab-inner {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.vsepr-lab-inner label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+#molecule-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D5C1ED;
+    border-radius: 12px;
+    background: #F8F4FC;
+    color: #59466C;
+    font: inherit;
+    font-weight: 700;
+}
+
+#molecule-model {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    margin: auto;
+}
+
+#molecule-shape {
+    margin: 8px 0;
+    text-align: center;
+}
+
+#molecule-angle {
+    text-align: center;
+    color: #806A92;
+    margin: 0 0 10px;
+}
+
+
+/* MOLECULE STATS */
+
+.molecule-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.molecule-stat {
+    border-radius: 14px;
+    padding: 15px;
+    text-align: center;
+}
+
+.molecule-stat p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.molecule-stat h3 {
+    margin: 8px 0 0;
+    font-size: 21px;
+}
+
+.stat-lavender {
+    background: #E5D5FA;
+}
+
+.stat-pink {
+    background: #FAD4E2;
+}
+
+.stat-blue {
+    background: #DCE8FA;
+}
+
+.stat-mint {
+    background: #D8EEDB;
+}
+
+.vsepr-model-note {
+    font-size: 13px;
+    color: #806A92;
+}
+
+
+/* HYBRIDIZATION TABLE */
+
+.hybridization-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.hybridization-table th {
+    background: #E5D5FA;
+    padding: 12px 8px;
+    text-align: center;
+}
+
+.hybridization-table td {
+    padding: 15px 8px;
+    border-bottom: 1px solid #EEE5F5;
+    text-align: center;
+}
+
+.hybridization-table td:nth-child(2) {
+    font-weight: 800;
+    color: #9275B5;
+}
+
+
+/* EXAMPLES */
+
+.vsepr-example-step {
+    background: #F8F4FC;
+    padding: 15px;
+    border-radius: 14px;
+    margin: 12px 0;
+}
+
+.vsepr-example-step h3 {
+    margin: 0 0 8px;
+}
+
+.vsepr-example-step p {
+    margin: 0;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+
+    .geometry-comparison {
+        grid-template-columns: 1fr;
+    }
+
+    .vsepr-lab-inner {
+        padding: 14px;
+    }
+
+    .molecule-stat {
+        padding: 12px 8px;
+    }
+
+    .molecule-stat h3 {
+        font-size: 17px;
+    }
+
+    .hybridization-table {
+        font-size: 12px;
+    }
+
+}

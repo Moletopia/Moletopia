@@ -1,0 +1,267 @@
+.redox-intro {
+    background: #DCE8FA;
+}
+
+.redox-numbers {
+    background: #E5D5FA;
+}
+
+.redox-exceptions,
+.redox-agents,
+.redox-half {
+    background: white;
+}
+
+.redox-lab {
+    background: #E5D5FA;
+}
+
+.redox-white {
+    background: white;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 18px;
+}
+
+.redox-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.redox-mini {
+    padding: 18px;
+    border-radius: 16px;
+    min-width: 0;
+}
+
+.redox-mini h2,
+.redox-mini h3 {
+    margin: 5px 0 10px;
+}
+
+.redox-mini p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.redox-lavender {
+    background: #E5D5FA;
+}
+
+.redox-blue {
+    background: #DCE8FA;
+}
+
+.redox-pink {
+    background: #FAD4E2;
+}
+
+.redox-mint {
+    background: #D8EEDB;
+}
+
+.redox-model {
+    display: block;
+    width: 100%;
+    max-width: 190px;
+    height: auto;
+    margin: 12px auto;
+}
+
+.redox-equation {
+    background: #F5EFFB;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.redox-mini .redox-equation {
+    background: white;
+    padding: 12px;
+    font-size: 17px;
+}
+
+.redox-oil-rig {
+    text-align: center;
+}
+
+.redox-oil-rig h2 {
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin: 5px 0 12px;
+}
+
+.redox-oil-rig strong {
+    color: #9876C7;
+}
+
+.redox-rule {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 1px solid #EEE5F1;
+    padding: 15px 0;
+}
+
+.redox-rule h4 {
+    margin: 0 0 5px;
+}
+
+.redox-rule p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #806A92;
+}
+
+.redox-number {
+    width: 65px;
+    height: 65px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.redox-highlight {
+    background: #F5EFFB;
+    border-radius: 14px;
+    padding: 17px;
+    margin-top: 20px;
+}
+
+.redox-highlight p {
+    margin-bottom: 0;
+}
+
+.redox-transfer {
+    display: grid;
+    grid-template-columns: 1fr 55px 1fr;
+    gap: 12px;
+    align-items: center;
+    text-align: center;
+    margin: 18px 0;
+}
+
+.redox-arrow {
+    color: #806A92;
+}
+
+.redox-arrow span {
+    display: block;
+    font-size: 30px;
+}
+
+.redox-ion-title {
+    text-align: center;
+}
+
+.redox-ion-title h2 {
+    font-size: 40px;
+    margin: 8px 0;
+}
+
+.redox-ion-title p {
+    color: #806A92;
+    margin: 5px 0;
+}
+
+.redox-nitrate-model {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 15px auto;
+}
+
+.redox-lab .redox-mini {
+    text-align: center;
+}
+
+.redox-lab .redox-mini h2 {
+    font-size: 32px;
+}
+
+#nitrogen-slider {
+    width: 100%;
+    accent-color: #BBA0DD;
+    cursor: pointer;
+    margin: 18px 0 8px;
+}
+
+.redox-slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #806A92;
+}
+
+.redox-note {
+    text-align: center;
+    font-size: 14px;
+    color: #806A92;
+}
+
+#redox-status {
+    text-align: center;
+    background: #FAD4E2;
+    border-radius: 14px;
+    padding: 16px;
+    font-weight: 700;
+}
+
+#redox-status.redox-correct {
+    background: #D8EEDB;
+    color: #42684C;
+}
+
+#redox-reset {
+    display: block;
+    margin: 18px auto 0;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 24px;
+    background: #E5D5FA;
+    color: #59466C;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    .redox-white {
+        padding: 15px;
+    }
+
+    .redox-mini {
+        padding: 12px;
+    }
+
+    .redox-equation {
+        font-size: 17px;
+        padding: 12px;
+    }
+
+    .redox-mini .redox-equation {
+        font-size: 15px;
+    }
+
+    .redox-transfer {
+        grid-template-columns: 1fr 35px 1fr;
+        gap: 8px;
+    }
+
+    .redox-lab .redox-mini h2 {
+        font-size: 26px;
+    }
+
+}

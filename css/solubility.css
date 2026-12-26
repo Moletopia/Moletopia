@@ -1,0 +1,305 @@
+.solubility-intro {
+    background: #DCE6F8;
+}
+
+.solubility-ionic {
+    background: #F0E7FA;
+}
+
+.solubility-lab {
+    background: #E4D5F6;
+}
+
+.saturation-lab {
+    background: #F0E7FA;
+}
+
+.solubility-factors {
+    background: #DCE6F8;
+}
+
+.solubility-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.solubility-white,
+.solubility-lavender,
+.solubility-pink,
+.solubility-mint,
+.solubility-blue {
+    border-radius: 16px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.solubility-white {
+    background: #FFFFFF;
+}
+
+.solubility-lavender {
+    background: #E4D5F6;
+}
+
+.solubility-pink {
+    background: #F8D4E1;
+}
+
+.solubility-mint {
+    background: #D8EEDB;
+}
+
+.solubility-blue {
+    background: #DCE6F8;
+}
+
+.solubility-grid h3 {
+    margin-top: 0;
+}
+
+.solubility-model-box {
+    background: #FFF7F0;
+    padding: 18px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.solubility-model {
+    width: 100%;
+    max-width: 260px;
+    display: block;
+    margin: 12px auto;
+}
+
+.explorer-beaker {
+    max-width: 300px;
+}
+
+.solubility-equation {
+    background: #F0E7FA;
+    padding: 20px;
+    text-align: center;
+    border-radius: 14px;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 18px 0;
+    color: #59466C;
+}
+
+.solubility-reminder {
+    background: #F0E7FA;
+    padding: 16px;
+    border-radius: 14px;
+    margin-top: 18px;
+}
+
+.solubility-reminder p {
+    margin-bottom: 0;
+}
+
+.solubility-buttons {
+    display: grid;
+    gap: 10px;
+    margin: 12px 0 20px;
+}
+
+.solute-buttons {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.solvent-buttons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.solute-choice,
+.solvent-choice {
+    background: #F0E7FA;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 8px;
+    color: #59466C;
+    font-family: inherit;
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.solute-choice:hover,
+.solvent-choice:hover {
+    background: #E4D5F6;
+}
+
+.solute-choice.active,
+.solvent-choice.active {
+    background: #DCC8F3;
+    border-color: #B69BD7;
+}
+
+.solute-choice:focus-visible,
+.solvent-choice:focus-visible {
+    outline: 2px solid #806A92;
+    outline-offset: 3px;
+}
+
+.solubility-observation {
+    background: #D8EEDB;
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.solubility-observation h3 {
+    margin-top: 0;
+}
+
+.solubility-observation p {
+    margin-bottom: 0;
+}
+
+.solubility-observation.unfavorable {
+    background: #F8D4E1;
+}
+
+.solubility-note {
+    text-align: center;
+    font-size: 12px;
+    color: #806A92;
+}
+
+.saturation-types {
+    display: grid;
+    gap: 14px;
+}
+
+.saturation-types h3 {
+    margin-top: 0;
+}
+
+.saturation-types p {
+    margin-bottom: 0;
+}
+
+.saturation-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.saturation-slider-label,
+.saturation-range {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.saturation-slider-label {
+    font-weight: 700;
+}
+
+.solubility-page #saturation-slider {
+    width: 100%;
+    accent-color: #B69BD7;
+    cursor: pointer;
+    margin: 15px 0 8px;
+}
+
+.saturation-range {
+    font-size: 12px;
+    color: #806A92;
+}
+
+.saturation-count {
+    text-align: center;
+    padding: 12px;
+}
+
+.saturation-count p {
+    font-size: 14px;
+    margin: 4px 0 8px;
+}
+
+.saturation-count h2 {
+    font-size: 29px;
+    margin: 0;
+}
+
+.solubility-trend {
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.65);
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.pressure-card {
+    margin-top: 18px;
+}
+
+.pressure-card .solubility-trend {
+    background: #F0E7FA;
+}
+
+.solubility-example {
+    background: #FFFFFF;
+    border: 1px solid #EEE4F5;
+    padding: 24px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.solubility-example .solubility-grid h2 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.solubility-final {
+    background: #D8EEDB;
+    border-radius: 15px;
+    color: #42684C;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.solubility-final > p:first-child {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.solubility-final h2 {
+    margin: 8px 0;
+}
+
+.solubility-final p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+
+    .saturation-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .solubility-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .solubility-equation {
+        font-size: 16px;
+    }
+
+    .saturation-layout .solubility-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}

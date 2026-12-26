@@ -1,0 +1,333 @@
+.chromatography-intro {
+    background: #DCE6F8;
+}
+
+.chromatography-polarity {
+    background: #F0E7FA;
+}
+
+.chromatography-lab {
+    background: #E4D5F6;
+}
+
+.chromatography-retention {
+    background: #D8EEDB;
+}
+
+.chromatography-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.chromatography-white,
+.chromatography-lavender,
+.chromatography-mint,
+.chromatography-pink {
+    border-radius: 16px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.chromatography-white {
+    background: #FFFFFF;
+}
+
+.chromatography-lavender {
+    background: #E4D5F6;
+}
+
+.chromatography-mint {
+    background: #D8EEDB;
+}
+
+.chromatography-pink {
+    background: #F8D4E1;
+}
+
+.chromatography-grid h3 {
+    margin-top: 0;
+}
+
+.chromatography-diagram {
+    background: #FFF7F0;
+    border-radius: 18px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.chromatography-diagram svg {
+    display: block;
+    width: 100%;
+    max-width: 430px;
+    margin: auto;
+}
+
+.chromatography-reminder {
+    background: #F0E7FA;
+    color: #59466C;
+    border-radius: 14px;
+    padding: 16px;
+    margin-top: 18px;
+    font-size: 15px;
+}
+
+.chromatography-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.solvent-option {
+    background: #F0E7FA;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px;
+    font-family: inherit;
+    color: #59466C;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.solvent-option:hover {
+    background: #E4D5F6;
+}
+
+.solvent-option.active {
+    background: #DCC8F3;
+    border-color: #B69BD7;
+}
+
+.solvent-option:focus-visible {
+    outline: 2px solid #806A92;
+    outline-offset: 3px;
+}
+
+.chromatography-lab-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.chromatography-controls {
+    min-width: 0;
+}
+
+.chromatography-slider-label,
+.solvent-range {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chromatography-slider-label {
+    font-weight: 700;
+}
+
+.chromatography-page #solvent-slider {
+    width: 100%;
+    accent-color: #B69BD7;
+    cursor: pointer;
+    margin: 15px 0 8px;
+}
+
+.solvent-range {
+    color: #806A92;
+    font-size: 12px;
+}
+
+.solvent-front-result {
+    background: #FFF7F0;
+    padding: 16px;
+    border-radius: 14px;
+    margin: 18px 0;
+}
+
+.solvent-front-result p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.solvent-front-result h2 {
+    margin: 8px 0 0;
+    font-size: 27px;
+}
+
+.solute-results {
+    display: grid;
+    gap: 9px;
+}
+
+.solute-result {
+    background: #F8F5FB;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.solute-result span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.solute-a,
+.solute-b,
+.solute-c {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.solute-a {
+    background: #99C5AF;
+}
+
+.solute-b {
+    background: #E7A8B8;
+}
+
+.solute-c {
+    background: #B69BD7;
+}
+
+.chromatography-model {
+    text-align: center;
+}
+
+.chromatography-model svg {
+    display: block;
+    width: 100%;
+    max-width: 330px;
+    margin: auto;
+}
+
+.chromatography-model p,
+.chromatography-note {
+    font-size: 12px;
+    color: #806A92;
+    text-align: center;
+}
+
+#chromatography-reset {
+    background: #F0E7FA;
+    border: none;
+    padding: 10px 20px;
+    color: #59466C;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+.chromatography-equation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    background: #FFFFFF;
+    color: #59466C;
+    padding: 22px 10px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.chromatography-fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.chromatography-fraction > span:first-child {
+    border-bottom: 2px solid #59466C;
+    padding: 5px 10px;
+}
+
+.chromatography-fraction > span:last-child {
+    padding: 5px 10px;
+}
+
+.chromatography-page sub {
+    font-size: 0.65em;
+    vertical-align: sub;
+}
+
+.chromatography-example {
+    border: 1px solid #EEE4F5;
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 24px;
+    margin-top: 20px;
+}
+
+.chromatography-example .chromatography-equation {
+    background: #F5F0FA;
+}
+
+.chromatography-example .chromatography-grid p {
+    margin: 0 0 10px;
+}
+
+.comparison-result {
+    text-align: center;
+}
+
+.comparison-result h2 {
+    font-size: 30px;
+}
+
+.chromatography-final {
+    background: #D8EEDB;
+    color: #42684C;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.chromatography-final > p:first-child {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.chromatography-final h2,
+.chromatography-final h3 {
+    margin: 8px 0 0;
+}
+
+@media (max-width: 600px) {
+
+    .chromatography-lab-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .chromatography-equation {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .chromatography-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

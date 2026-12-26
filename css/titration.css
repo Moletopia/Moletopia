@@ -1,0 +1,232 @@
+.titration-intro {
+    background: #DCE8FA;
+}
+
+.titration-points {
+    background: white;
+}
+
+.titration-calculations {
+    background: #F1E8FA;
+}
+
+.titration-lab {
+    background: #E5D5FA;
+}
+
+.titration-white {
+    background: white;
+    padding: 22px;
+    border-radius: 20px;
+    margin-top: 18px;
+}
+
+.titration-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.titration-mini {
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.titration-mini h2,
+.titration-mini h3 {
+    margin: 5px 0 10px;
+}
+
+.titration-mini p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.titration-lavender {
+    background: #E5D5FA;
+}
+
+.titration-blue {
+    background: #DCE8FA;
+}
+
+.titration-pink {
+    background: #FAD4E2;
+}
+
+.titration-mint {
+    background: #D8EEDB;
+}
+
+.titration-model {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 15px auto;
+}
+
+.titration-lab .titration-model {
+    max-width: 330px;
+}
+
+.indicator-model {
+    display: block;
+    width: 100%;
+    max-width: 140px;
+    margin: 5px auto 15px;
+}
+
+.titration-points .titration-white .titration-mini {
+    text-align: center;
+}
+
+.titration-equation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #F5EFFB;
+    padding: 18px;
+    border-radius: 14px;
+    font-weight: 800;
+    font-size: 21px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.titration-mini .titration-equation {
+    background: white;
+}
+
+.titration-fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.titration-fraction > span:first-child {
+    border-bottom: 2px solid #59466C;
+    padding: 0 12px 6px;
+}
+
+.titration-fraction > span:last-child {
+    padding: 6px 12px 0;
+}
+
+.titration-cancel {
+    text-decoration: line-through;
+    text-decoration-color: #CF7C9C;
+    text-decoration-thickness: 2px;
+}
+
+.titration-slider-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+#titration-volume {
+    font-size: 22px;
+}
+
+#titration-slider {
+    width: 100%;
+    accent-color: #BBA0DD;
+    cursor: pointer;
+    margin: 15px 0 8px;
+}
+
+.titration-slider-labels {
+    display: flex;
+    justify-content: space-between;
+    color: #806A92;
+    font-size: 14px;
+}
+
+.titration-lab .titration-mini {
+    text-align: center;
+}
+
+.titration-lab .titration-mini h2 {
+    font-size: 25px;
+}
+
+.titration-lab .titration-mini p {
+    font-size: 13px;
+    font-weight: 800;
+}
+
+#titration-status {
+    background: #F5EFFB;
+    border-radius: 16px;
+    padding: 17px;
+    text-align: center;
+    margin-top: 18px;
+}
+
+#titration-status h3 {
+    margin: 0 0 8px;
+}
+
+#titration-status p {
+    margin: 0;
+}
+
+#titration-status.equivalence {
+    background: #D8EEDB;
+    color: #42684C;
+}
+
+.titration-note {
+    text-align: center;
+    font-size: 14px;
+    color: #806A92;
+    line-height: 1.6;
+}
+
+#titration-reset {
+    display: block;
+    margin: 15px auto 0;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+    background: #E5D5FA;
+    color: #59466C;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    .titration-white {
+        padding: 15px;
+    }
+
+    .titration-mini {
+        padding: 12px;
+    }
+
+    .titration-equation {
+        font-size: 17px;
+        padding: 15px 10px;
+    }
+
+    .titration-lab .titration-mini h2 {
+        font-size: 19px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .titration-points > .titration-two {
+        grid-template-columns: 1fr;
+    }
+
+}

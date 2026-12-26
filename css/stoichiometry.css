@@ -1,0 +1,248 @@
+.stoich-intro {
+    background: #DCE8FA;
+}
+
+.stoich-roadmap {
+    background: #E5D5FA;
+}
+
+.stoich-limiting {
+    background: white;
+}
+
+.stoich-lab {
+    background: #E5D5FA;
+}
+
+.stoich-yield {
+    background: white;
+}
+
+.stoich-white {
+    background: white;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 18px;
+}
+
+.stoich-two,
+.stoich-three {
+    display: grid;
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.stoich-two {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.stoich-three {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.stoich-mini {
+    padding: 17px;
+    border-radius: 16px;
+}
+
+.stoich-mini h2,
+.stoich-mini h3 {
+    margin: 5px 0;
+}
+
+.stoich-mini p {
+    margin: 7px 0;
+    line-height: 1.6;
+}
+
+.stoich-three .stoich-mini,
+.stoich-lab .stoich-mini {
+    text-align: center;
+}
+
+.stoich-lavender {
+    background: #E5D5FA;
+}
+
+.stoich-blue {
+    background: #DCE8FA;
+}
+
+.stoich-mint {
+    background: #D8EEDB;
+}
+
+.stoich-pink {
+    background: #FAD4E2;
+}
+
+.stoich-equation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #F5EFFB;
+    padding: 20px;
+    margin: 18px 0;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.stoich-fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.stoich-fraction > span:first-child {
+    border-bottom: 2px solid #59466C;
+    padding: 0 12px 5px;
+}
+
+.stoich-fraction > span:last-child {
+    padding: 5px 12px 0;
+}
+
+.stoich-cancel {
+    text-decoration: line-through;
+    text-decoration-color: #CF7C9C;
+    text-decoration-thickness: 2px;
+}
+
+.stoich-path {
+    max-width: 460px;
+    margin: auto;
+    text-align: center;
+}
+
+.stoich-node {
+    padding: 16px;
+    border-radius: 14px;
+    font-weight: 800;
+}
+
+.stoich-arrow {
+    padding: 13px 0;
+    color: #806A92;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.stoich-steps li {
+    padding: 6px 0;
+    line-height: 1.6;
+}
+
+.stoich-lab input[type="range"] {
+    width: 100%;
+    accent-color: #BBA0DD;
+    cursor: pointer;
+    margin: 12px 0 4px;
+}
+
+.stoich-lab .stoich-blue input {
+    accent-color: #A9C5E5;
+}
+
+.stoich-lab .stoich-mini h2 {
+    font-size: 25px;
+}
+
+.stoich-bar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 12px 0 8px;
+}
+
+.stoich-bar-track {
+    height: 25px;
+    background: #F5EFFB;
+    border-radius: 9px;
+    overflow: hidden;
+    margin-bottom: 18px;
+}
+
+.stoich-bar {
+    height: 100%;
+    border-radius: 9px;
+}
+
+.purple-bar {
+    background: #BBA0DD;
+}
+
+.blue-bar {
+    background: #A9C5E5;
+}
+
+.green-bar {
+    background: #A8C9B1;
+}
+
+.stoich-remaining {
+    background: #F5EFFB;
+    padding: 17px;
+    border-radius: 16px;
+}
+
+.stoich-remaining h3 {
+    margin: 0 0 12px;
+}
+
+.stoich-note {
+    color: #806A92;
+    font-size: 14px;
+    text-align: center;
+}
+
+#stoich-reset {
+    display: block;
+    margin: 18px auto 0;
+    border: none;
+    background: #E5D5FA;
+    color: #59466C;
+    padding: 10px 24px;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    .stoich-white {
+        padding: 15px;
+    }
+
+    .stoich-mini {
+        padding: 12px;
+    }
+
+    .stoich-equation {
+        font-size: 16px;
+        gap: 8px;
+        padding: 15px 10px;
+    }
+
+    .stoich-lab .stoich-mini h2 {
+        font-size: 20px;
+    }
+
+    .stoich-three h2 {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .stoich-two {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,121 @@
+.rates-page .unit-banner {
+    background: transparent;
+}
+
+.rates-intro {
+    background: #DCE8FA;
+}
+
+.rates-lavender,
+.rates-lab {
+    background: #E5D5FA;
+}
+
+.rates-mint {
+    background: #D8EEDB;
+}
+
+.rates-pink {
+    background: #FAD4E2;
+}
+
+.rates-white {
+    background: white;
+}
+
+.rates-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.rates-mini {
+    padding: 20px;
+    border-radius: 18px;
+    color: #59466C;
+}
+
+.rates-mini h2,
+.rates-mini h3 {
+    margin: 0 0 10px;
+}
+
+.rates-mini p {
+    margin: 8px 0;
+}
+
+.rates-formula {
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.rates-intro > .rates-formula,
+.rates-mini > .rates-formula {
+    background: white;
+}
+
+.rates-formula p {
+    font-size: 14px;
+    font-weight: 500;
+    margin: 8px 0 0;
+}
+
+.rates-panel {
+    border-radius: 20px;
+    padding: 20px;
+}
+
+#rates-graph {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    margin: 0 auto 15px;
+}
+
+.rates-slider-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+#rates-slider {
+    width: 100%;
+    accent-color: #BBA0DD;
+    cursor: pointer;
+    margin: 5px 0 15px;
+}
+
+#rates-reset {
+    display: block;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 22px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 20px auto 0;
+}
+
+@media (max-width: 550px) {
+
+    .rates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rates-formula {
+        font-size: 17px;
+    }
+
+    .rates-panel {
+        padding: 12px;
+    }
+
+}

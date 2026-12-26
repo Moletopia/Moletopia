@@ -1,0 +1,168 @@
+.multi-banner {
+    background: #E5D5FA;
+    border-radius: 24px;
+    padding: 28px;
+    margin: 24px 0;
+}
+
+.multi-banner h1 {
+    margin: 8px 0;
+}
+
+.multi-blue {
+    background: #DCE8FA;
+}
+
+.multi-lavender {
+    background: #E5D5FA;
+}
+
+.multi-mint {
+    background: #D8EEDB;
+}
+
+.multi-pink {
+    background: #FAD4E2;
+}
+
+.multi-white {
+    background: white;
+    padding: 22px;
+    border-radius: 20px;
+    margin-top: 18px;
+    min-width: 0;
+}
+
+.multi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.multi-box {
+    padding: 20px;
+    border-radius: 18px;
+}
+
+.multi-box h3 {
+    margin: 0 0 10px;
+}
+
+.multi-box p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.multi-formula {
+    background: #F5EFFA;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 15px 0 20px;
+}
+
+.multi-energy {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.multi-graph {
+    width: 100%;
+    max-width: 720px;
+    margin: 10px auto;
+}
+
+.multi-graph svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.multi-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.multi-controls button {
+    flex: 1;
+    background: #F1E8FA;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px;
+    font: inherit;
+    font-weight: 700;
+    color: #59466C;
+    cursor: pointer;
+}
+
+.multi-controls button.active {
+    background: #E5D5FA;
+    border-color: #B49AD5;
+}
+
+.multi-controls button:hover {
+    background: #E5D5FA;
+}
+
+.multi-result {
+    background: #D8EEDB;
+    color: #42684C;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    margin: 18px 0;
+}
+
+.multi-result h2 {
+    font-size: 30px;
+    margin: 6px 0;
+    color: #42684C;
+}
+
+.multi-result p {
+    margin: 6px 0;
+}
+
+.multistep-page #energy-explanation {
+    text-align: center;
+    color: #806A92;
+}
+
+.multistep-page #learn,
+.multistep-page #lab,
+.multistep-page #examples,
+.multistep-page #tips,
+.multistep-page #practice {
+    scroll-margin-top: 100px;
+}
+
+.multistep-page .mistakes-header img {
+    width: 85px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+@media (max-width: 550px) {
+
+    .multi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .multi-white {
+        padding: 14px;
+    }
+
+    .multi-controls button {
+        font-size: 13px;
+        padding: 10px 6px;
+    }
+
+    .multi-formula {
+        font-size: 17px;
+    }
+
+}

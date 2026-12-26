@@ -1,0 +1,178 @@
+.rate-law-page .unit-banner {
+    background: transparent;
+}
+
+.rate-law-page sup {
+    font-size: 0.65em;
+    vertical-align: super;
+}
+
+.law-butter {
+    background: #FFE8B5;
+}
+
+.law-order {
+    padding: 20px;
+    border-radius: 18px;
+    margin: 15px 0;
+}
+
+.law-order-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.law-order-header h3 {
+    margin: 0;
+}
+
+.law-order-header strong {
+    font-size: 30px;
+}
+
+.law-order .rates-formula {
+    background: #FFFFFF90;
+    padding: 12px;
+}
+
+.law-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.law-tabs button {
+    flex: 1;
+    background: #F1E8FA;
+    color: #59466C;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 8px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.law-tabs button.active {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+#law-slider {
+    width: 100%;
+    accent-color: #BBA0DD;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.law-chart {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 45px;
+    height: 250px;
+    padding: 10px 0 0;
+    border-bottom: 2px solid #E5D5FA;
+}
+
+.law-column {
+    width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.law-column strong {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.law-column p {
+    text-align: center;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.law-bar {
+    width: 75px;
+    border-radius: 12px 12px 0 0;
+}
+
+.original-rate {
+    height: 20px;
+    background: #A9C5EA;
+}
+
+.new-rate {
+    height: 80px;
+    background: #BBA0DD;
+}
+
+#law-explanation {
+    text-align: center;
+}
+
+#law-reset {
+    display: block;
+    background: #E5D5FA;
+    color: #59466C;
+    font: inherit;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 25px;
+    margin: 20px auto 0;
+    cursor: pointer;
+}
+
+.law-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    margin: 15px 0 22px;
+    font-size: 15px;
+}
+
+.law-table th {
+    background: #E5D5FA;
+    padding: 14px 8px;
+}
+
+.law-table td {
+    background: #FFF7F0;
+    padding: 14px 8px;
+    border-bottom: 3px solid white;
+}
+
+.rate-law-page .rates-panel > .rates-mini {
+    margin-bottom: 15px;
+}
+
+@media (max-width: 500px) {
+
+    .law-table {
+        font-size: 12px;
+    }
+
+    .law-table th,
+    .law-table td {
+        padding: 10px 5px;
+    }
+
+    .law-tabs button {
+        font-size: 12px;
+    }
+
+    .law-chart {
+        gap: 20px;
+    }
+
+    .law-bar {
+        width: 60px;
+    }
+
+}

@@ -1,0 +1,231 @@
+/* LEARNING SECTIONS */
+
+.lewis-intro {
+    background: #DCE8FA;
+}
+
+.lewis-octet {
+    background: #D8EEDB;
+}
+
+.lewis-bonds {
+    background: #FAD4E2;
+}
+
+.lewis-lab {
+    background: #E5D5FA;
+}
+
+
+/* MODELS */
+
+.lewis-model {
+    background: #FFF7F0;
+    border-radius: 18px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.lewis-model svg {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+}
+
+
+/* COMPARISON CARDS */
+
+.lewis-two {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.lewis-mini {
+    padding: 16px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.lewis-mini h3 {
+    margin: 0 0 10px;
+}
+
+.lewis-mini p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.lewis-lavender {
+    background: #E5D5FA;
+}
+
+.lewis-pink {
+    background: #FAD4E2;
+}
+
+.lewis-white {
+    background: #F7FCF7;
+}
+
+.lewis-big {
+    font-size: 36px;
+    font-weight: 800;
+    color: #59466C;
+}
+
+
+/* BOND TYPES */
+
+.lewis-bond-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.lewis-bond-list > div {
+    background: #FFF7F0;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.lewis-bond-list h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.lewis-bond-list span {
+    display: block;
+    font-size: 27px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.lewis-bond-list p {
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* INTERACTIVE LAB */
+
+.lewis-lab-inner {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+}
+
+.lewis-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.lewis-progress-track {
+    background: #EEE5F5;
+    height: 10px;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 10px 0 20px;
+}
+
+#lewis-progress-fill {
+    background: #BBA0DD;
+    height: 100%;
+    width: 25%;
+    border-radius: 15px;
+    transition: width 0.2s ease;
+}
+
+.lewis-explanation {
+    background: #F1E8FA;
+    padding: 18px;
+    border-radius: 14px;
+    line-height: 1.7;
+}
+
+.lewis-controls {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.lewis-controls button {
+    flex: 1;
+    background: #E5D5FA;
+    border: none;
+    border-radius: 12px;
+    padding: 13px;
+    color: #59466C;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.lewis-controls button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+
+/* MILLI'S TIP */
+
+.lewis-tip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.lewis-tip img {
+    width: 64px;
+    flex-shrink: 0;
+}
+
+.lewis-tip h3,
+.lewis-tip p {
+    margin: 3px 0;
+}
+
+
+/* EXAMPLES */
+
+.lewis-equation {
+    background: #F1E8FA;
+    padding: 15px;
+    margin: 12px 0;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.lewis-answer {
+    background: #D8EEDB;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    color: #42684C;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+
+    .lewis-two,
+    .lewis-bond-list {
+        grid-template-columns: 1fr;
+    }
+
+    .lewis-lab-inner {
+        padding: 14px;
+    }
+
+}

@@ -1,0 +1,153 @@
+.spectrum-graph {
+    display: flex;
+    gap: 12px;
+    background: #F9F6FC;
+    padding: 30px 20px 15px;
+    border-radius: 16px;
+}
+
+.spectrum-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #806A92;
+}
+
+.spectrum-plot {
+    display: flex;
+    justify-content: space-around;
+    flex: 1;
+    height: 200px;
+    border-left: 1px solid #9986A4;
+    border-bottom: 1px solid #9986A4;
+    background: repeating-linear-gradient(
+        to top,
+        transparent 0,
+        transparent 49px,
+        #E5DCEB 49px,
+        #E5DCEB 50px
+    );
+}
+
+.isotope-column {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 40%;
+}
+
+.isotope-bar {
+    width: 35px;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+}
+
+.isotope-bar span {
+    position: absolute;
+    top: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#bar35 {
+    background: #BBA0DD;
+    height: 75.8%;
+}
+
+#bar37 {
+    background: #A5CDB0;
+    height: 24.2%;
+}
+
+.spectrum-labels {
+    display: flex;
+    justify-content: space-around;
+    padding-left: 45px;
+    margin-top: 8px;
+}
+
+.axis-label {
+    text-align: center;
+    color: #806A92;
+    font-size: 13px;
+}
+
+label[for="isotope-slider"] {
+    display: block;
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+#isotope-slider {
+    width: 100%;
+    accent-color: #BBA0DD;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+#isotope-calculation {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#reset-isotopes {
+    width: 100%;
+    background: #F1E8FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.spectrum-graph ~ .lab-values .mass-box,
+.spectrum-graph ~ .lab-values .amount-box {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+}
+
+.spectrum-graph ~ .lab-values p,
+.spectrum-graph ~ .lab-values h2 {
+    margin: 0;
+}
+
+.isotope-result {
+    background: #EAF1FC;
+    color: #526A8E;
+    border-radius: 16px;
+    padding: 18px 22px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.isotope-result p {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 0;
+}
+
+.isotope-result h2 {
+    font-size: 28px;
+    margin: 8px 0 0;
+}
+
+#reset-isotopes {
+    font-size: 16px;
+    padding: 16px;
+    background: #E5D5FA;
+}
+
+#reset-isotopes:hover {
+    background: #D9C5F2;
+}
+

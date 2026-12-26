@@ -1,0 +1,167 @@
+.real-gas-intro {
+    background: #DCE6F8;
+}
+
+.real-gas-conditions {
+    background: #FFFFFF;
+}
+
+.real-gas-lab {
+    background: #E4D5F6;
+}
+
+.real-gas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.real-gas-white {
+    background: #FFFFFF;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.real-gas-lavender,
+.real-gas-pink,
+.real-gas-mint {
+    padding: 20px;
+    border-radius: 16px;
+    margin: 15px 0;
+}
+
+.real-gas-lavender {
+    background: #F0E7FA;
+}
+
+.real-gas-pink {
+    background: #F8D4E1;
+}
+
+.real-gas-mint {
+    background: #D8EEDB;
+}
+
+.real-gas-page .real-gas-lavender h3,
+.real-gas-page .real-gas-pink h3,
+.real-gas-page .real-gas-mint h3 {
+    margin-top: 0;
+}
+
+.real-gas-model {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 16px auto;
+}
+
+.real-gas-grid .real-gas-model {
+    max-width: 260px;
+}
+
+.gas-condition-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.gas-condition {
+    background: #F1E8FA;
+    color: #59466C;
+    border: 2px solid transparent;
+    padding: 13px 8px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.gas-condition:hover {
+    background: #E4D5F6;
+}
+
+.gas-condition.active {
+    background: #DCC8F3;
+    border-color: #B69BD7;
+}
+
+.gas-condition:focus-visible {
+    outline: 2px solid #806A92;
+    outline-offset: 3px;
+}
+
+.gas-observation {
+    background: #F0E7FA;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+}
+
+.gas-observation h3 {
+    margin-top: 0;
+}
+
+.gas-observation p {
+    margin-bottom: 0;
+}
+
+.gas-model-note {
+    font-size: 12px;
+    text-align: center;
+    color: #806A92;
+}
+
+.gas-worked-example {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 20px;
+    border: 1px solid #EEE4F5;
+}
+
+.gas-comparison {
+    text-align: center;
+    margin: 0;
+}
+
+.gas-comparison h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.real-gas-final {
+    background: #D8EEDB;
+    color: #42684C;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.real-gas-final h2 {
+    margin: 8px 0 0;
+}
+
+.real-gas-final p {
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+@media (max-width: 550px) {
+
+    .real-gas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gas-condition-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .real-gas-white {
+        padding: 16px;
+    }
+
+}

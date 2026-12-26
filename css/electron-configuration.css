@@ -1,0 +1,1147 @@
+
+/* ==================================
+   TOPIC 1.5 — ATOMIC STRUCTURE
+================================== */
+
+
+/* Atomic model */
+
+.atomic-model {
+    text-align: center;
+}
+
+.atomic-model svg {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto 15px;
+}
+
+.atomic-model-note {
+    font-size: 13px;
+    color: #806A92;
+    margin-top: 10px;
+}
+
+
+/* Subatomic particle cards */
+
+.atomic-particles {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.atomic-particles .example-data-card {
+    text-align: center;
+}
+
+.atomic-particles h3 {
+    margin: 10px 0;
+}
+
+.atomic-particles p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.neutron-card {
+    background: #D8EEDB;
+}
+
+
+/* Particle symbols */
+
+.particle-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+    font-size: 25px;
+    font-weight: 800;
+    color: #59466C;
+}
+
+.proton-symbol {
+    background: #E7AFC5;
+}
+
+.neutron-symbol {
+    background: #A5CDB0;
+}
+
+.electron-symbol {
+    background: #A9C7ED;
+}
+
+
+/* Atomic notation */
+
+.atomic-notation {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 20px auto;
+}
+
+
+/* Ion comparison */
+
+.cation-card {
+    background: #FAD4E2;
+}
+
+.anion-card {
+    background: #DCE8FA;
+}
+
+.cation-card svg,
+.anion-card svg {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    margin: 15px auto;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .atomic-particles {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ==================================
+   ENERGY LEVELS AND ORBITALS
+================================== */
+
+.energy-levels {
+    background: #DCE8FA;
+}
+
+
+/* Shared subshell colors */
+
+.subshell-s {
+    background: #E5D5FA;
+}
+
+.subshell-p {
+    background: #DCE8FA;
+}
+
+.subshell-d {
+    background: #FAD4E2;
+}
+
+.subshell-f {
+    background: #D8EEDB;
+}
+
+
+/* Energy level diagram */
+
+.energy-level-diagram {
+    display: grid;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.energy-level-row {
+    display: grid;
+    grid-template-columns: 65px repeat(4, 1fr);
+    align-items: center;
+    gap: 10px;
+}
+
+.energy-level-row strong {
+    color: #59466C;
+    font-size: 15px;
+}
+
+.energy-level-row span {
+    padding: 15px 5px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 800;
+    color: #59466C;
+}
+
+
+/* Shell and subshell hierarchy */
+
+.orbital-hierarchy {
+    margin: 20px 0;
+}
+
+.hierarchy-shell {
+    background: #F8F4FC;
+    border: 2px solid #E5D5FA;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.hierarchy-subshells {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.hierarchy-s,
+.hierarchy-p {
+    border-radius: 14px;
+    padding: 18px 10px;
+}
+
+.hierarchy-subshells h4 {
+    margin: 0 0 15px;
+}
+
+.hierarchy-subshells p {
+    margin: 12px 0 0;
+    font-size: 14px;
+}
+
+
+/* Reusable orbital boxes */
+
+.orbital-boxes {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 15px 0;
+}
+
+.orbital-boxes span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 38px;
+    background: white;
+    border: 1.5px solid #B5A3C8;
+    border-radius: 5px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #59466C;
+}
+
+
+/* Orbital illustration cards */
+
+.orbital-types {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.orbital-type-card {
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.orbital-type-card.subshell-p {
+    background: white;
+}
+
+.orbital-type-card h3 {
+    margin: 0 0 5px;
+    font-size: 21px;
+}
+
+.orbital-type-card p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.orbital-type-card svg {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    margin: 15px auto;
+}
+
+.orbital-type-card h4 {
+    margin: 10px 0 0;
+    font-size: 15px;
+}
+
+.orbital-type-card.subshell-f .orbital-boxes {
+    gap: 3px;
+}
+
+.orbital-type-card.subshell-f .orbital-boxes span {
+    width: 25px;
+    font-size: 15px;
+}
+
+
+/* Shell capacity cards */
+
+.shell-capacity {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.shell-capacity .example-data-card {
+    text-align: center;
+}
+
+.shell-capacity h2 {
+    margin: 8px 0;
+}
+
+
+/* Electron configuration notation */
+
+.configuration-notation {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    margin: 20px auto;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+    .orbital-types {
+        grid-template-columns: 1fr;
+    }
+
+    .shell-capacity {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .energy-level-row {
+        grid-template-columns: 45px repeat(4, 1fr);
+        gap: 5px;
+    }
+
+    .energy-level-row span {
+        font-size: 14px;
+        padding: 12px 3px;
+    }
+
+    .hierarchy-subshells {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ==================================
+   ELECTRON FILLING RULES
+================================== */
+
+.electron-rules {
+    background: #E5D5FA;
+}
+
+
+/* Aufbau energy diagram */
+
+.aufbau-diagram {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 20px auto;
+}
+
+.configuration-result {
+    background: #F8F4FC;
+    border-radius: 15px;
+    padding: 18px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.configuration-result h3 {
+    margin: 0 0 8px;
+}
+
+
+/* Orbital filling sequence */
+
+.filling-order {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 25px 0;
+}
+
+.filling-order span {
+    min-width: 40px;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 800;
+    color: #59466C;
+}
+
+.filling-order b {
+    color: #806A92;
+    font-size: 18px;
+}
+
+
+/* Correct and incorrect comparisons */
+
+.rule-correct {
+    background: #D8EEDB;
+    text-align: center;
+}
+
+.rule-incorrect {
+    background: #FAD4E2;
+    text-align: center;
+}
+
+.rule-correct h4,
+.rule-incorrect h4 {
+    margin: 10px 0;
+}
+
+
+/* Additional rule example */
+
+.rule-example {
+    background: #F8F4FC;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/* Complete orbital diagram */
+
+.complete-orbital-diagram {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    background: #F8F4FC;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.orbital-group {
+    text-align: center;
+}
+
+.orbital-group .orbital-boxes {
+    margin: 0 0 10px;
+}
+
+.orbital-group strong {
+    color: #59466C;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+
+    .complete-orbital-diagram {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .filling-order span {
+        min-width: 30px;
+        padding: 9px;
+        font-size: 15px;
+    }
+
+}
+
+/* ==================================
+   WRITING ELECTRON CONFIGURATIONS
+================================== */
+
+.writing-configurations {
+    background: #D8EEDB;
+}
+
+
+/* Element information */
+
+.configuration-element {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.configuration-element-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #E5D5FA;
+    border-radius: 15px;
+    width: 90px;
+    min-height: 100px;
+    padding: 10px;
+    flex-shrink: 0;
+    color: #59466C;
+}
+
+.configuration-element-tile strong {
+    font-size: 35px;
+    line-height: 1.3;
+}
+
+.configuration-element-tile span {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.configuration-element h3 {
+    margin: 0 0 8px;
+}
+
+.configuration-element p {
+    margin: 5px 0;
+}
+
+
+/* Core and valence electrons */
+
+.core-valence-diagram {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.core-electrons,
+.valence-electrons {
+    padding: 20px 12px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.core-electrons {
+    background: #E5D5FA;
+}
+
+.valence-electrons {
+    background: #FAD4E2;
+}
+
+.core-valence-diagram h4 {
+    margin: 0;
+}
+
+.core-valence-diagram h2 {
+    margin: 8px 0;
+}
+
+.core-valence-diagram p {
+    font-size: 14px;
+}
+
+
+/* Noble gas shorthand */
+
+.noble-gas-breakdown {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.noble-gas-core,
+.noble-gas-remaining {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 10px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.noble-gas-core {
+    background: #E5D5FA;
+}
+
+.noble-gas-remaining {
+    background: #FAD4E2;
+}
+
+.noble-gas-breakdown span {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.noble-gas-breakdown strong {
+    color: #806A92;
+    font-size: 24px;
+}
+
+.noble-gas-breakdown h3,
+.noble-gas-breakdown p {
+    margin: 0;
+}
+
+.noble-gas-final {
+    background: #DCE8FA;
+}
+
+
+/* Noble gas tiles */
+
+.noble-gas-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.noble-gas-grid > div {
+    background: #E5D5FA;
+    border-radius: 12px;
+    padding: 12px 5px;
+    text-align: center;
+}
+
+.noble-gas-grid span {
+    display: block;
+    font-size: 12px;
+    color: #806A92;
+}
+
+.noble-gas-grid strong {
+    display: block;
+    font-size: 26px;
+    color: #59466C;
+}
+
+.noble-gas-grid p {
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+
+/* Ionic configurations */
+
+.ion-configuration-card {
+    background: #F8F4FC;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.ion-configuration-path {
+    display: grid;
+    grid-template-columns: 1fr 65px 1fr;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.ion-configuration-before,
+.ion-configuration-after {
+    background: #E5D5FA;
+    padding: 18px 8px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.ion-configuration-after {
+    background: #DCE8FA;
+}
+
+.ion-configuration-path h2 {
+    margin: 0 0 8px;
+}
+
+.ion-configuration-path p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.ion-configuration-path strong {
+    font-size: 17px;
+}
+
+.ion-configuration-arrow {
+    text-align: center;
+    color: #806A92;
+}
+
+.ion-configuration-arrow span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ion-configuration-arrow strong {
+    font-size: 30px;
+}
+
+
+/* Removed electrons */
+
+.removed-electrons {
+    background: #FAD4E2;
+    padding: 5px 8px;
+    border-radius: 7px;
+    text-decoration: line-through;
+}
+
+
+/* Isoelectronic species */
+
+.isoelectronic-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.isoelectronic-grid > div {
+    text-align: center;
+    padding: 15px 8px;
+}
+
+.isoelectronic-grid h2 {
+    margin: 0 0 10px;
+}
+
+.isoelectronic-grid p,
+.isoelectronic-grid strong {
+    font-size: 13px;
+}
+
+
+/* Configuration exceptions */
+
+.configuration-exception {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.exception-predicted,
+.exception-actual {
+    padding: 15px;
+    border-radius: 14px;
+    margin: 12px 0;
+    text-align: center;
+}
+
+.exception-predicted {
+    background: #FAD4E2;
+}
+
+.exception-actual {
+    background: #D8EEDB;
+}
+
+.exception-predicted h4,
+.exception-actual h4 {
+    margin: 0;
+}
+
+.exception-actual .complete-orbital-diagram {
+    background: white;
+    margin-bottom: 0;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+    .core-valence-diagram,
+    .noble-gas-breakdown {
+        grid-template-columns: 1fr;
+    }
+
+    .noble-gas-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .isoelectronic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ion-configuration-path {
+        grid-template-columns: 1fr;
+    }
+
+    .ion-configuration-arrow strong {
+        display: block;
+        transform: rotate(90deg);
+    }
+
+    .configuration-exception {
+        padding: 12px;
+    }
+
+}
+
+/* ==================================
+   ATOMIC STRUCTURE EXPLORER
+================================== */
+
+.atomic-explorer {
+    background: #E5D5FA;
+    margin: 25px 0;
+    padding: 28px;
+    border-radius: 24px;
+}
+
+
+/* Explorer controls */
+
+.atomic-explorer-controls {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.atomic-explorer-controls label {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    color: #59466C;
+    margin-bottom: 8px;
+}
+.atomic-explorer-controls select {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 35px 12px 15px;
+    border: 1.5px solid #D5C5E8;
+    border-radius: 12px;
+    background: #F8F4FC;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23806A92' stroke-width='2'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+}
+
+
+/* Interactive atom */
+
+#interactive-atom {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+}
+
+#atomic-explorer-name {
+    margin: 10px 0 5px;
+}
+
+#atomic-explorer-type {
+    color: #806A92;
+    font-size: 14px;
+}
+
+
+/* Electron distribution */
+
+#atomic-shell-distribution {
+    display: grid;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.atomic-shell-row {
+    display: grid;
+    grid-template-columns: 65px 1fr 45px;
+    align-items: center;
+    gap: 12px;
+}
+
+.atomic-shell-row strong {
+    font-size: 14px;
+    color: #59466C;
+}
+
+.atomic-shell-track {
+    height: 15px;
+    background: #F8F4FC;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.atomic-shell-fill {
+    height: 100%;
+    background: #BBA0DD;
+    border-radius: 20px;
+    transition: width 0.2s ease;
+}
+
+.atomic-shell-count {
+    text-align: right;
+    font-size: 14px;
+    font-weight: 800;
+    color: #59466C;
+}
+
+
+/* Milli discovery */
+
+.atomic-discovery {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #D8EEDB;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.atomic-discovery img {
+    width: 90px;
+    flex-shrink: 0;
+}
+
+.atomic-discovery h3 {
+    margin: 0 0 8px;
+}
+
+.atomic-discovery p {
+    margin: 0;
+    font-size: 15px;
+}
+
+
+/* Reset button */
+
+#reset-atomic-explorer {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    background: white;
+    border: 1.5px solid #BBA0DD;
+    border-radius: 12px;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#reset-atomic-explorer:hover {
+    background: #F8F4FC;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+
+    .atomic-explorer-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .atomic-discovery {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .atomic-shell-row {
+        grid-template-columns: 55px 1fr 40px;
+        gap: 8px;
+    }
+
+}
+
+/* ==================================
+   ELECTRON CONFIGURATION LAB
+================================== */
+
+.configuration-lab {
+    background: #DCE8FA;
+    margin: 25px 0;
+    padding: 28px;
+    border-radius: 24px;
+}
+
+
+/* Element slider */
+
+.configuration-slider-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0 10px;
+}
+
+.configuration-slider-controls button {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border: 1.5px solid #BBA0DD;
+    border-radius: 10px;
+    background: #E5D5FA;
+    color: #59466C;
+    font-size: 24px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.configuration-slider-controls button:hover {
+    background: #D5C5E8;
+}
+
+.configuration-slider-controls button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+#config-slider {
+    flex: 1;
+    min-width: 0;
+    accent-color: #BBA0DD;
+    cursor: pointer;
+}
+
+.configuration-slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #806A92;
+}
+
+
+/* Interactive orbital diagram */
+
+#config-orbital-diagram {
+    display: grid;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.config-orbital-row {
+    display: grid;
+    grid-template-columns: 40px 1fr 65px;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: #F8F4FC;
+    border-radius: 12px;
+}
+
+.config-orbital-row > strong {
+    color: #59466C;
+    font-size: 16px;
+}
+
+.config-orbital-row .orbital-boxes {
+    justify-content: flex-start;
+    margin: 0;
+}
+
+.config-orbital-row .orbital-boxes span {
+    width: 38px;
+    height: 42px;
+    font-size: 22px;
+}
+
+.config-orbital-row.subshell-s .orbital-boxes span {
+    background: #E5D5FA;
+}
+
+.config-orbital-row.subshell-p .orbital-boxes span {
+    background: #DCE8FA;
+}
+
+.config-orbital-row.subshell-d .orbital-boxes span {
+    background: #FAD4E2;
+}
+
+.config-orbital-count {
+    text-align: right;
+    color: #806A92;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* Configuration text */
+
+#config-full,
+#config-shorthand {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+
+/* Reset button */
+
+#reset-configuration-lab {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    background: white;
+    border: 1.5px solid #BBA0DD;
+    border-radius: 12px;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#reset-configuration-lab:hover {
+    background: #F8F4FC;
+}
+
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .configuration-lab {
+        padding: 18px;
+    }
+
+    .config-orbital-row {
+        grid-template-columns: 28px 1fr 45px;
+        gap: 5px;
+        padding: 10px 6px;
+    }
+
+    .config-orbital-row .orbital-boxes {
+        gap: 3px;
+    }
+
+    .config-orbital-row .orbital-boxes span {
+        width: 26px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .config-orbital-count {
+        font-size: 11px;
+    }
+
+}

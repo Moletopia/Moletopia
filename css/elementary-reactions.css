@@ -1,0 +1,141 @@
+.elementary-page .unit-banner {
+    background: transparent;
+}
+
+.elementary-type {
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 20px;
+}
+
+.elementary-type h3 {
+    margin: 0 0 15px;
+}
+
+.elementary-type .rates-formula {
+    background: #FFFFFF90;
+    padding: 12px;
+}
+
+.elementary-model {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background: #FFF7F0;
+    border-radius: 18px;
+    padding: 25px 12px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.el-particle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid;
+    font-size: 18px;
+    color: #59466C;
+    flex-shrink: 0;
+}
+
+.el-purple {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+.el-pink {
+    background: #FAD4E2;
+    border-color: #DDA0B8;
+}
+
+.el-mint {
+    background: #D8EEDB;
+    border-color: #9BC6AA;
+}
+
+.el-arrow {
+    font-size: 28px;
+    color: #806A92;
+}
+
+.el-bonded {
+    display: flex;
+    align-items: center;
+}
+
+.el-bonded .el-particle + .el-particle {
+    margin-left: -7px;
+}
+
+.el-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.el-tabs button {
+    flex: 1;
+    background: #F1E8FA;
+    color: #59466C;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 12px 6px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.el-tabs button.active {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+.el-lab-model {
+    min-height: 125px;
+}
+
+#el-description {
+    text-align: center;
+}
+
+#el-reset {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 24px;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.elementary-page sup,
+.elementary-page sub {
+    font-size: 0.65em;
+}
+
+@media (max-width: 500px) {
+
+    .el-particle {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .elementary-model {
+        gap: 7px;
+    }
+
+    .el-tabs button {
+        font-size: 11px;
+    }
+
+}

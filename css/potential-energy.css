@@ -1,0 +1,426 @@
+/* LEARNING SECTIONS */
+
+.energy-intro {
+    background: #DCE8FA;
+}
+
+.energy-curves {
+    background: #E5D5FA;
+}
+
+.energy-length {
+    background: #D8EEDB;
+}
+
+.energy-strength {
+    background: #FFE8B5;
+}
+
+.energy-order {
+    background: #FAD4E2;
+}
+
+/* ATTRACTION AND REPULSION */
+
+.energy-force-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.energy-force-card {
+    background: #FFF7E6;
+    border: 1px solid #EBD6A5;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.energy-force-card h3 {
+    margin: 0 0 12px;
+}
+
+.energy-force-card svg {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    margin: 15px auto;
+}
+
+.energy-force-card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ENERGY GRAPHS */
+
+.energy-static-graph {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.energy-static-graph svg {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    margin: auto;
+}
+
+/* GRAPH REGIONS */
+
+.energy-region-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.energy-region {
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.energy-region h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.energy-region p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.energy-pink {
+    background: #FAD4E2;
+}
+
+.energy-mint {
+    background: #D8EEDB;
+}
+
+.energy-blue {
+    background: #DCE8FA;
+}
+
+/* BOND ENERGY */
+
+.energy-reaction {
+    font-size: 26px;
+    font-weight: 800;
+    padding: 20px 0;
+}
+
+.energy-value {
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+/* BOND ORDER COMPARISON */
+
+.energy-order-card {
+    background: #FFF7E6;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.energy-order-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.energy-order-heading h3 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.energy-order-heading span {
+    color: #806A92;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.energy-order-card svg {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 15px auto;
+}
+
+.energy-order-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.energy-order-stats span {
+    color: #806A92;
+}
+
+.energy-strength-track {
+    height: 12px;
+    border-radius: 20px;
+    background: #EEE5F5;
+    overflow: hidden;
+}
+
+.energy-strength-track div {
+    height: 100%;
+    border-radius: 20px;
+    background: #BBA0DD;
+}
+
+/* INTERACTIVE LAB */
+
+.energy-lab {
+    background: #FFE8B5;
+}
+
+.energy-atom-display {
+    background: #FFF7E6;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.energy-atom-display svg {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+}
+
+.energy-slider-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0 12px;
+}
+
+.energy-slider-heading label {
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.energy-slider-heading strong {
+    font-size: 19px;
+    white-space: nowrap;
+}
+
+#energy-distance {
+    display: block;
+    width: 100%;
+    accent-color: #9C7AC8;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+.energy-slider-labels {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #806A92;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* INTERACTIVE GRAPH */
+
+.energy-live-graph {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.energy-live-graph h3 {
+    text-align: center;
+    margin: 0 0 15px;
+}
+
+.energy-live-graph svg {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+
+.energy-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.energy-legend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #806A92;
+    font-size: 12px;
+}
+
+.energy-dot {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.current-dot {
+    background: #E8A1BD;
+}
+
+.equilibrium-dot {
+    background: #6D9B76;
+}
+
+/* LAB RESULTS */
+
+.energy-status {
+    background: #E5D5FA;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.energy-status h3 {
+    margin: 0 0 10px;
+}
+
+.energy-status p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.energy-status.at-equilibrium {
+    background: #D8EEDB;
+}
+
+.energy-status.too-close {
+    background: #FAD4E2;
+}
+
+#energy-equilibrium {
+    width: 100%;
+    margin-top: 5px;
+}
+
+#reset-energy-lab {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .energy-force-grid,
+    .energy-region-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .energy-static-graph,
+    .energy-live-graph,
+    .energy-atom-display {
+        padding: 10px;
+    }
+
+    .energy-region,
+    .energy-order-card {
+        padding: 16px;
+    }
+
+    .energy-slider-heading label {
+        font-size: 13px;
+    }
+
+    .energy-slider-heading strong {
+        font-size: 16px;
+    }
+
+}
+
+/* Simplified 2.2 learning sections */
+.energy-distance-cards .energy-region {
+    text-align: center;
+}
+.energy-distance-cards svg {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto 8px;
+}
+.energy-reading-values {
+    margin: 15px 0;
+}
+.energy-reading-values strong {
+    display: block;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.energy-length .energy-region + p,
+.energy-length .energy-region p + p {
+    margin-top: 10px;
+}
+.energy-quick-check {
+    min-width: 0;
+    border: 1px solid #D8C6E8;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 15px 0;
+    background: #F8F4FC;
+}
+.energy-quick-check legend {
+    font-weight: 700;
+    padding: 0 6px;
+}
+.energy-quick-check label {
+    display: block;
+    padding: 10px 12px;
+    margin: 6px 0;
+    border: 1px solid #D8C6E8;
+    background: #FFF7F0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.energy-quick-check input {
+    accent-color: #9C7AC8;
+    margin-right: 6px;
+}
+.energy-quick-check label:has(input:checked) {
+    border-color: #9C7AC8;
+    background: #E5D5FA;
+}
+.energy-quick-check .energy-check-no,
+.energy-quick-check .energy-check-yes {
+    display: none;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10px 0 0;
+}
+.energy-quick-check:has(input[value="a"]:checked) .energy-check-no {
+    display: block;
+    background: #FAD4E2;
+}
+.energy-quick-check:has(input[value="b"]:checked) .energy-check-yes {
+    display: block;
+    background: #D8EEDB;
+}
+.energy-order-summary .energy-order-card {
+    margin: 10px 0;
+    padding: 16px;
+}

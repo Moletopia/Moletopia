@@ -1,0 +1,161 @@
+.concentration-page .unit-banner {
+    background: transparent;
+}
+
+.concentration-page sup,
+.concentration-page sub {
+    font-size: 0.65em;
+}
+
+.ct-order {
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 20px;
+}
+
+.ct-order h3 {
+    margin: 0 0 15px;
+}
+
+.ct-graph-box {
+    background: white;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+.ct-graph-box canvas {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: auto;
+}
+
+.ct-order .rates-formula {
+    background: #FFFFFF90;
+}
+
+.ct-graph-information {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 15px;
+}
+
+.ct-graph-information p {
+    margin: 0;
+}
+
+.ct-symbols {
+    background: #F1E8FA;
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.ct-symbols p {
+    margin: 6px 0;
+}
+
+.ct-tabs,
+.ct-view-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.ct-tabs button,
+.ct-view-tabs button {
+    flex: 1;
+    border: 2px solid transparent;
+    padding: 12px 6px;
+    background: #F1E8FA;
+    color: #59466C;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ct-tabs button.active,
+.ct-view-tabs button.active {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+#ct-lab-graph {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    margin: 15px auto;
+}
+
+.ct-explanation {
+    background: #F1E8FA;
+    padding: 18px;
+    border-radius: 15px;
+}
+
+.ct-explanation h3 {
+    margin: 0 0 8px;
+}
+
+.ct-explanation p {
+    margin: 0;
+}
+
+#ct-reset {
+    display: block;
+    background: #E5D5FA;
+    color: #59466C;
+    font: inherit;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    margin: 20px auto 0;
+    cursor: pointer;
+}
+
+.ct-half-row {
+    display: grid;
+    grid-template-columns: 95px 1fr 75px;
+    align-items: center;
+    gap: 10px;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.ct-half-track {
+    background: #F1E8FA;
+    border-radius: 8px;
+    height: 28px;
+    overflow: hidden;
+}
+
+.ct-half-track div {
+    background: #BBA0DD;
+    height: 100%;
+    border-radius: 8px;
+}
+
+@media (max-width: 500px) {
+
+    .ct-tabs button,
+    .ct-view-tabs button {
+        font-size: 12px;
+    }
+
+    .ct-half-row {
+        grid-template-columns: 70px 1fr 65px;
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .ct-order {
+        padding: 14px;
+    }
+
+}

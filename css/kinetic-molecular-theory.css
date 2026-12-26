@@ -1,0 +1,283 @@
+/* Colors */
+
+.kmt-banner,
+.kmt-mint {
+    background: #D8EEDB;
+}
+
+.kmt-intro,
+.kmt-energy,
+.kmt-blue {
+    background: #DCE8FA;
+}
+
+.kmt-lab,
+.kmt-lavender {
+    background: #E5D5FA;
+}
+
+.kmt-pink {
+    background: #FAD4E2;
+}
+
+.kmt-butter {
+    background: #FFE8B5;
+}
+
+.kmt-banner {
+    padding: 28px;
+    border-radius: 24px;
+    margin-bottom: 25px;
+}
+
+.kmt-page .back-link {
+    display: inline-block;
+    color: #806A92;
+    text-decoration: none;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* Learn */
+
+.kmt-idea {
+    padding: 18px;
+    border-radius: 16px;
+    margin-top: 12px;
+}
+
+.kmt-idea h3 {
+    margin: 0 0 8px;
+}
+
+.kmt-idea p {
+    font-size: 15px;
+    margin: 6px 0;
+    line-height: 1.7;
+}
+
+.kmt-pressure,
+.kmt-distribution {
+    background: white;
+}
+
+.kmt-visual {
+    background: #FFF7F0;
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.kmt-visual svg {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: auto;
+}
+
+.kmt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Interactive lab */
+
+.kmt-lab-panel {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+}
+
+.kmt-slider-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+#kmt-temperature {
+    width: 100%;
+    height: 10px;
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 20px;
+    background: linear-gradient(
+        to right,
+        #BBA0DD 0%,
+        #BBA0DD var(--fill, 25%),
+        #F1E8FA var(--fill, 25%),
+        #F1E8FA 100%
+    );
+    cursor: pointer;
+}
+
+#kmt-temperature::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #BBA0DD;
+    background: white;
+    border-radius: 50%;
+}
+
+#kmt-temperature::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #BBA0DD;
+    background: white;
+    border-radius: 50%;
+}
+
+.kmt-slider-labels {
+    display: flex;
+    justify-content: space-between;
+    color: #806A92;
+    font-size: 12px;
+    margin: 8px 0 18px;
+}
+
+.kmt-gas-card {
+    padding: 15px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.kmt-gas-card h3 {
+    margin: 0 0 10px;
+}
+
+.kmt-gas-card svg {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    margin: auto;
+}
+
+.kmt-gas-card p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.kmt-gas-card h2 {
+    font-size: 23px;
+    margin: 8px 0;
+}
+
+/* Speed bars */
+
+.kmt-small-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: #806A92;
+    margin: 20px 0 8px;
+}
+
+.kmt-bar-label {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 10px 0 5px;
+}
+
+.kmt-bar-track {
+    background: #F1E8FA;
+    border-radius: 20px;
+    height: 12px;
+    overflow: hidden;
+}
+
+#helium-bar,
+#nitrogen-bar {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.1s;
+}
+
+#helium-bar {
+    background: #BBA0DD;
+}
+
+#nitrogen-bar {
+    background: #A9C7ED;
+}
+
+.kmt-energy-result {
+    background: #D8EEDB;
+    color: #42684C;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.kmt-energy-result p {
+    font-size: 11px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.kmt-energy-result h2 {
+    margin: 8px 0;
+}
+
+.kmt-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.kmt-actions button {
+    flex: 1;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 10px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* Distribution */
+
+.kmt-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 13px;
+}
+
+.kmt-legend span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.kmt-legend i {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.kmt-answer {
+    background: #D8EEDB;
+    padding: 18px;
+    border-radius: 16px;
+    margin-top: 18px;
+}
+
+.kmt-answer h3 {
+    margin-top: 0;
+    color: #42684C;
+}
+
+.kmt-answer p {
+    margin-bottom: 0;
+}
+
+.kmt-page .mistakes-header img {
+    width: 65px;
+}

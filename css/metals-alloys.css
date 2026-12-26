@@ -1,0 +1,246 @@
+/* LEARNING SECTIONS */
+
+.metals-intro {
+    background: #DCE8FA;
+}
+
+.metals-properties {
+    background: #D8EEDB;
+}
+
+.metals-alloys {
+    background: #FAD4E2;
+}
+
+.metals-lab {
+    background: #E5D5FA;
+}
+
+
+/* METALLIC BONDING DIAGRAM */
+
+.metals-diagram {
+    background: #FFF7F0;
+    padding: 18px;
+    border-radius: 16px;
+    margin: 15px 0;
+}
+
+.metals-diagram svg {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+}
+
+.metals-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.metals-legend span:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.metals-dot {
+    display: inline-block;
+    border: 1px solid #BBA0DD;
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+}
+
+.metal-ion {
+    background: #E5D5FA;
+}
+
+.metal-electron {
+    background: #FAD4E2;
+    border-color: #D8A4B9;
+}
+
+
+/* METAL PROPERTIES */
+
+.metals-property-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.metals-property {
+    background: #F7FCF7;
+    border-radius: 15px;
+    padding: 15px 18px;
+}
+
+.metals-property h3,
+.metals-property p {
+    margin: 0 0 4px;
+}
+
+
+/* ALLOY COMPARISON */
+
+.metals-two {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.metals-mini {
+    padding: 18px;
+    border-radius: 15px;
+}
+
+.metals-mini h3 {
+    margin: 0 0 8px;
+}
+
+.metals-mini p {
+    margin: 0 0 10px;
+}
+
+.metals-mini strong {
+    font-size: 14px;
+}
+
+.metals-butter {
+    background: #FFF0CD;
+}
+
+.metals-pink {
+    background: #FFF0F5;
+}
+
+
+/* INTERACTIVE ALLOY LAB */
+
+.metals-lab-inner {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.metals-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.metals-tabs button {
+    padding: 10px 6px;
+    border: 1px solid #D5C1ED;
+    border-radius: 10px;
+    background: #F8F4FC;
+    color: #59466C;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.metals-tabs button[aria-pressed="true"] {
+    background: #E5D5FA;
+    border-color: #9C7AC8;
+}
+
+.metals-status {
+    background: #F1E8FA;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.metals-status h3,
+.metals-status p {
+    margin: 4px 0;
+}
+
+#alloy-example {
+    font-weight: 700;
+}
+
+#reset-alloy-lab {
+    display: block;
+    width: 100%;
+    margin-top: 14px;
+    background: #E5D5FA;
+    color: #59466C;
+    border: 0;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: 700;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.metals-note {
+    font-size: 13px;
+    color: #806A92;
+}
+
+
+/* MILLI'S TIP */
+
+.metals-tip {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.metals-tip img {
+    width: 64px;
+    flex-shrink: 0;
+}
+
+.metals-tip h3,
+.metals-tip p {
+    margin: 3px 0;
+}
+
+
+/* EXAMPLE ANSWERS */
+
+.metals-have-answer details {
+    background: #D8EEDB;
+    color: #42684C;
+    border-radius: 14px;
+    padding: 15px;
+}
+
+.metals-have-answer summary {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.metals-have-answer p {
+    margin: 10px 0 0;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+
+    .metals-two {
+        grid-template-columns: 1fr;
+    }
+
+    .metals-tabs {
+        grid-template-columns: 1fr;
+    }
+
+    .metals-lab-inner,
+    .metals-diagram {
+        padding: 12px;
+    }
+
+}

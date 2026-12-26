@@ -1,0 +1,390 @@
+
+.bonds-intro {
+    background: #FFE8B5;
+}
+
+.bond-types-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.bond-type-card {
+    background: #FFF7E6;
+    border: 1px solid #EBD6A5;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.bond-type-card h3 {
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+.bond-type-card svg {
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+}
+
+.bond-type-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 10px 0 18px;
+}
+
+.bond-example {
+    background: #FFE8B5;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    font-weight: 800;
+    margin-top: auto;
+}
+
+.bond-model-note {
+    font-size: 13px;
+    color: #806A92;
+    text-align: center;
+}
+
+@media (max-width: 750px) {
+    .bond-types-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bond-type-card svg {
+        max-width: 300px;
+    }
+}
+
+.bond-milli-tip {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #FFFCF5;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 20px;
+}
+
+.bond-milli-tip img {
+    width: 100px;
+    flex-shrink: 0;
+}
+
+.bond-milli-content {
+    flex: 1;
+}
+
+.bond-milli-content h3 {
+    margin: 0 0 8px;
+}
+
+.bond-milli-content p {
+    margin: 0 0 15px;
+    color: #806A92;
+    font-size: 15px;
+}
+
+.bond-tip-labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.bond-tip-labels span {
+    background: #FFE8B5;
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .bond-milli-tip {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .bond-tip-labels {
+        justify-content: center;
+    }
+}
+
+.bonds-electronegativity {
+    background: #E5D5FA;
+}
+
+.bond-polarity-grid,
+.bond-charge-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.bond-polarity-card {
+    background: #FFF7E6;
+    border: 1px solid #EBD6A5;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.bond-polarity-card h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.bond-polarity-card svg {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 15px auto;
+}
+
+.bond-polarity-label {
+    background: #FFE8B5;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 800;
+}
+
+.bond-charge-positive,
+.bond-charge-negative {
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.bond-charge-positive {
+    background: #FFE8B5;
+}
+
+.bond-charge-negative {
+    background: #FAD4E2;
+}
+
+.bond-charge-grid strong {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.bond-charge-grid h3 {
+    margin: 8px 0;
+}
+
+.bond-charge-grid p {
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .bond-polarity-grid,
+    .bond-charge-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.bonds-difference {
+    background: #D8EEDB;
+}
+
+.bond-spectrum {
+    margin: 25px 0;
+}
+
+.bond-spectrum-track {
+    height: 24px;
+    border-radius: 30px;
+    background: linear-gradient(
+        to right,
+        #FFE8B5,
+        #FAD4E2,
+        #BBA0DD
+    );
+}
+
+.bond-spectrum-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #806A92;
+}
+
+.bond-spectrum-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.spectrum-nonpolar {
+    background: #FFE8B5;
+}
+
+.spectrum-polar {
+    background: #FAD4E2;
+}
+
+.spectrum-ionic {
+    background: #E5D5FA;
+}
+
+.bond-spectrum-cards > div {
+    border-radius: 16px;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.bond-spectrum-cards h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+}
+
+.bond-spectrum-cards strong {
+    display: block;
+    font-size: 22px;
+}
+
+.bond-spectrum-cards p {
+    font-size: 13px;
+    margin: 10px 0 0;
+}
+
+.bond-calculation {
+    background: #FFF7E6;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.bond-calculation-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.bond-calculation-heading h3 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.bond-calculation-heading span {
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.bond-math {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+    .bond-spectrum-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+.bond-lab {
+    background: #FFE8B5;
+    border-radius: 24px;
+    padding: 28px;
+    margin: 25px 0;
+}
+
+.bond-lab-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    background: #FFF7E6;
+    padding: 6px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.bond-lab-tab {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 6px;
+    color: #806A92;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.bond-lab-tab.active {
+    background: #FFE8B5;
+    color: #59466C;
+}
+
+.bond-lab-tab:hover {
+    background: #FFF0CC;
+}
+
+.bond-visual {
+    background: #FFF7E6;
+    border-radius: 18px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.bond-visual svg {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+}
+
+#bond-difference {
+    font-size: 34px;
+    color: #59466C;
+}
+
+.bond-lab-result {
+    background: #E5D5FA;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.bond-lab-result h3 {
+    margin: 0 0 10px;
+}
+
+.bond-lab-result p {
+    margin: 0;
+}
+
+.bond-lab [hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .bond-lab {
+        padding: 18px;
+    }
+
+    .bond-visual {
+        padding: 10px;
+    }
+}
+#reset-bond-lab {
+    margin-top: 20px;
+}

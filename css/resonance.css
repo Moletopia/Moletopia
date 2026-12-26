@@ -1,0 +1,215 @@
+/* LEARNING SECTIONS */
+
+.resonance-intro {
+    background: #DCE8FA;
+}
+
+.formal-charge {
+    background: #D8EEDB;
+}
+
+.resonance-lab {
+    background: #E5D5FA;
+}
+
+.resonance-best {
+    background: #FAD4E2;
+}
+
+
+/* RESONANCE STRUCTURES */
+
+.resonance-comparison {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.resonance-structure {
+    background: #F1E8FA;
+    border-radius: 15px;
+    padding: 18px 10px;
+    text-align: center;
+}
+
+.resonance-structure h4 {
+    margin: 0 0 15px;
+    font-size: 14px;
+}
+
+.resonance-structure span {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.resonance-arrow {
+    font-size: 28px;
+    color: #9275B5;
+}
+
+.resonance-reminder {
+    background: #F1E8FA;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+.resonance-reminder h3,
+.resonance-reminder p {
+    margin: 5px 0;
+}
+
+
+/* FORMAL CHARGE FORMULA */
+
+.resonance-formula {
+    background: #E5D5FA;
+    padding: 20px;
+    border-radius: 14px;
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.formal-variable {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.formal-variable span {
+    background: #F1E8FA;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.formal-variable p {
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+
+/* FORMAL CHARGE VALUES */
+
+.formal-values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.formal-values > div {
+    background: #F1E8FA;
+    padding: 14px 8px;
+    border-radius: 13px;
+    text-align: center;
+}
+
+.formal-values p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.formal-values h3 {
+    font-size: 26px;
+    margin: 8px 0 0;
+}
+
+.formal-values > div.charge-zero {
+    background: #D8EEDB;
+    color: #42684C;
+}
+
+.formal-values > div.charge-nonzero {
+    background: #FAD4E2;
+    color: #A76C85;
+}
+
+
+/* INTERACTIVE LAB */
+
+.resonance-lab-inner {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+}
+
+.resonance-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.resonance-tabs button {
+    background: #F8F4FC;
+    border: 1px solid #D5C1ED;
+    border-radius: 12px;
+    padding: 12px;
+    font: inherit;
+    font-weight: 700;
+    color: #59466C;
+    cursor: pointer;
+}
+
+.resonance-tabs button.active {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+
+/* BEST LEWIS STRUCTURE */
+
+.resonance-rules {
+    display: grid;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.resonance-rules > div {
+    background: #FFF7F0;
+    padding: 15px 18px;
+    border-radius: 14px;
+}
+
+.resonance-rules h3 {
+    margin: 0 0 5px;
+}
+
+.resonance-rules p {
+    margin: 0;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 520px) {
+
+    .resonance-comparison {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .resonance-lab-inner {
+        padding: 12px;
+    }
+
+    .formal-values p {
+        font-size: 11px;
+    }
+
+    .formal-values h3 {
+        font-size: 22px;
+    }
+
+}

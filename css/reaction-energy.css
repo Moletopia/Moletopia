@@ -1,0 +1,124 @@
+.energy-page .unit-banner {
+    background: transparent;
+}
+
+.energy-definition {
+    padding: 20px;
+    border-radius: 18px;
+    margin: 15px 0;
+}
+
+.energy-definition h3 {
+    margin: 0 0 10px;
+}
+
+.energy-definition .rates-formula {
+    background: #FFFFFF90;
+}
+
+.energy-graph-box {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    margin: 15px 0;
+}
+
+.energy-graph-box canvas,
+#energy-lab-graph {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    margin: auto;
+}
+
+.energy-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.energy-tabs button {
+    flex: 1;
+    background: #F1E8FA;
+    border: 2px solid transparent;
+    color: #59466C;
+    padding: 13px;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.energy-tabs button.active {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+#energy-slider {
+    width: 100%;
+    accent-color: #BBA0DD;
+    margin: 0 0 12px;
+    cursor: pointer;
+}
+
+#energy-enthalpy-box {
+    text-align: center;
+}
+
+#energy-enthalpy-box h2 {
+    margin-bottom: 0;
+}
+
+#energy-explanation {
+    text-align: center;
+}
+
+.energy-values {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.energy-values .rates-mini {
+    padding: 16px;
+}
+
+.energy-values p {
+    font-size: 14px;
+}
+
+#energy-reset {
+    display: block;
+    margin: 20px auto 0;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.energy-page sub,
+.energy-page sup {
+    font-size: 0.65em;
+}
+
+@media (max-width: 550px) {
+
+    .energy-values {
+        grid-template-columns: 1fr;
+    }
+
+    .energy-tabs button {
+        font-size: 13px;
+    }
+
+    .energy-graph-box {
+        padding: 5px;
+    }
+
+}

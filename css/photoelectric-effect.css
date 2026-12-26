@@ -1,0 +1,289 @@
+.photoelectric-intro {
+    background: #DCE6F8;
+}
+
+.photoelectric-energy {
+    background: #F0E7FA;
+}
+
+.photoelectric-lab {
+    background: #E4D5F6;
+}
+
+.photoelectric-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.photoelectric-white,
+.photoelectric-lavender,
+.photoelectric-pink,
+.photoelectric-mint,
+.photoelectric-blue {
+    padding: 20px;
+    border-radius: 16px;
+    min-width: 0;
+}
+
+.photoelectric-white {
+    background: #FFFFFF;
+}
+
+.photoelectric-lavender {
+    background: #E4D5F6;
+}
+
+.photoelectric-pink {
+    background: #F8D4E1;
+}
+
+.photoelectric-mint {
+    background: #D8EEDB;
+}
+
+.photoelectric-blue {
+    background: #DCE6F8;
+}
+
+.photoelectric-grid h3 {
+    margin-top: 0;
+}
+
+.photoelectric-model {
+    width: 100%;
+    max-width: 380px;
+    margin: 15px auto;
+    display: block;
+}
+
+.photoelectric-grid .photoelectric-model {
+    max-width: 300px;
+}
+
+.photoelectric-equation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #F0E7FA;
+    padding: 22px 12px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #59466C;
+    margin: 18px 0;
+    text-align: center;
+}
+
+.photoelectric-energy .photoelectric-equation {
+    background: #FFFFFF;
+}
+
+.photoelectric-fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.photoelectric-fraction > span:first-child {
+    padding: 5px 10px;
+    border-bottom: 2px solid #59466C;
+}
+
+.photoelectric-fraction > span:last-child {
+    padding: 5px 10px;
+}
+
+.photoelectric-page sub {
+    font-size: 0.65em;
+    vertical-align: sub;
+}
+
+.photoelectric-lab-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.photoelectric-controls {
+    min-width: 0;
+}
+
+.photoelectric-slider-label,
+.photoelectric-range {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.photoelectric-slider-label {
+    font-weight: 700;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.photoelectric-range {
+    color: #806A92;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.photoelectric-page #photo-wavelength,
+.photoelectric-page #photo-intensity {
+    width: 100%;
+    accent-color: #B69BD7;
+    cursor: pointer;
+    margin: 14px 0 8px;
+}
+
+.photo-result {
+    margin: 12px 0;
+    text-align: center;
+    padding: 15px;
+}
+
+.photo-result p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    margin: 0 0 8px;
+}
+
+.photo-result h3 {
+    margin: 0;
+    font-size: 19px;
+}
+
+.emission-display {
+    background: #FFF7F0;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+}
+
+.emission-display p {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+#emission-particles {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.emission-dot {
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: #EFE7F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    color: #806A92;
+}
+
+.emission-dot.active {
+    background: #B7DCC3;
+    color: #42684C;
+}
+
+.photoelectric-observation {
+    background: #D8EEDB;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.photoelectric-observation.no-emission {
+    background: #F8D4E1;
+}
+
+.photoelectric-observation h3 {
+    margin-top: 0;
+}
+
+.photoelectric-observation p {
+    margin-bottom: 0;
+}
+
+.photoelectric-reminder {
+    background: #F0E7FA;
+    padding: 18px;
+    border-radius: 14px;
+    font-size: 15px;
+    margin-top: 18px;
+}
+
+.photoelectric-note {
+    font-size: 12px;
+    color: #806A92;
+    text-align: center;
+}
+
+.photoelectric-example {
+    background: #FFFFFF;
+    border: 1px solid #EEE4F5;
+    border-radius: 20px;
+    padding: 24px;
+    margin-top: 20px;
+}
+
+.photoelectric-final {
+    background: #D8EEDB;
+    color: #42684C;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.photoelectric-final p {
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.photoelectric-final h2 {
+    margin: 8px 0 0;
+}
+
+@media (max-width: 600px) {
+
+    .photoelectric-lab-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .photoelectric-equation {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .photoelectric-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+.photoelectric-intro .photoelectric-white {
+    padding: 18px 24px;
+}
+
+#photoelectric-intro-model {
+    max-width: 360px;
+    margin: 5px auto;
+}
+
+.photoelectric-intro .photoelectric-white p {
+    text-align: center;
+    margin: 12px 0 5px;
+}

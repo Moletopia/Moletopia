@@ -1,0 +1,44 @@
+html {
+    scroll-behavior: auto;
+}
+
+.lesson-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    background: white;
+    padding: 8px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+    box-shadow: 0 4px 15px #59466C0A;
+}
+
+.lesson-nav a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: #806A92;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 12px 5px;
+    border-radius: 12px;
+    transition: background 0.2s ease;
+}
+
+.lesson-nav a:hover,
+.lesson-nav a:focus-visible {
+    background: #E5D5FA;
+    color: #59466C;
+}
+
+#learn,
+#lab,
+#examples,
+#tips,
+#practice {
+    scroll-margin-top: 90px;
+}
+

@@ -1,0 +1,197 @@
+.reaction-intro-page .unit-banner {
+    background:transparent;
+}
+
+.reaction-learn {
+    background: #DCE8FA;
+}
+
+.reaction-coefficients {
+    background: #E5D5FA;
+}
+
+.reaction-states {
+    background: white;
+}
+
+.reaction-lab {
+    background: #FFF0CC;
+}
+
+.reaction-white {
+    background: white;
+    padding: 22px;
+    border-radius: 20px;
+    margin-top: 18px;
+}
+
+.reaction-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.reaction-mini {
+    border-radius: 16px;
+    padding: 18px;
+}
+
+.reaction-mini h3 {
+    margin: 0 0 10px;
+}
+
+.reaction-mini p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.reaction-lavender {
+    background: #E5D5FA;
+}
+
+.reaction-mint {
+    background: #D8EEDB;
+}
+
+.reaction-blue {
+    background: #DCE8FA;
+}
+
+.reaction-pink {
+    background: #FAD4E2;
+}
+
+.reaction-equation {
+    background: #F5EFFB;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 18px 0;
+}
+
+.reaction-model {
+    display: block;
+    width: 100%;
+    max-width: 490px;
+    height: auto;
+    margin: 10px auto;
+}
+
+.reaction-caption {
+    text-align: center;
+    color: #806A92;
+    font-size: 14px;
+}
+
+.reaction-large-formula {
+    text-align: center;
+    padding: 25px;
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.reaction-coefficient {
+    color: #8C69B8;
+}
+
+.reaction-subscript {
+    color: #B65B85;
+}
+
+.reaction-state-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.reaction-lab .reaction-mini {
+    text-align: center;
+}
+
+.reaction-lab .reaction-mini h2 {
+    margin: 10px 0;
+    font-size: 26px;
+}
+
+.reaction-lab input[type="range"] {
+    width: 100%;
+    accent-color: #BBA0DD;
+    cursor: pointer;
+}
+
+.reaction-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.reaction-table th {
+    background: #F1E8FA;
+    padding: 12px 8px;
+}
+
+.reaction-table td {
+    padding: 14px 8px;
+    border-bottom: 2px solid white;
+    background: #F8F4FC;
+}
+
+.reaction-table tr.atom-match td {
+    background: #E5F3E8;
+}
+
+.reaction-table tr.atom-mismatch td {
+    background: #FCE8EF;
+}
+
+#reaction-status {
+    padding: 15px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 800;
+    background: #FAD4E2;
+}
+
+#reaction-status.balanced {
+    background: #D8EEDB;
+    color: #42684C;
+}
+
+#reaction-reset {
+    display: block;
+    margin: 18px auto 0;
+    background: #E5D5FA;
+    color: #59466C;
+    padding: 10px 24px;
+    border-radius: 12px;
+    border: none;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .reaction-state-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reaction-equation {
+        font-size: 20px;
+    }
+
+    .reaction-white {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 420px) {
+    .reaction-two {
+        grid-template-columns: 1fr;
+    }
+}

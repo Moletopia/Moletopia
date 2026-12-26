@@ -1,0 +1,193 @@
+.mixture-changes {
+    background: #E5D5FA;
+}
+
+.mixture-changes .pure-compound,
+.mixture-changes .mixture-comparison {
+    background: white;
+}
+
+.mixture-changes .composition-importance {
+    background: transparent;
+    padding: 15px 0 0;
+    margin: 15px 0 0;
+    border-top: 1px solid #E5D5FA;
+    border-radius: 0;
+    text-align: center;
+}
+
+.mixture-changes .composition-tip {
+    background: #F8F4FC;
+}
+.mixture-slider {
+    width: 100%;
+    cursor: pointer;
+    margin: 12px 0;
+}
+
+#mixture-mass-a {
+    accent-color: #BBA0DD;
+}
+
+#mixture-mass-b {
+    accent-color: #A4C3E8;
+}
+/* Mixture Lab improvements */
+
+/* Dropdown */
+
+#mixture-select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    background: #F8F4FC;
+    color: #59466C;
+    font: inherit;
+}
+
+/* Sliders */
+
+.mixture-slider {
+    width: 100%;
+    cursor: pointer;
+}
+
+#mixture-mass-a {
+    accent-color: #BBA0DD;
+}
+
+#mixture-mass-b {
+    accent-color: #A9C7ED;
+}
+
+/* Smaller chart */
+
+#mixture-chart {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    margin: 10px auto;
+}
+
+.mixture-lab .composition-chart-panel {
+    text-align: center;
+}
+
+/* Chart legend */
+
+.mixture-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 260px;
+    margin: 15px auto;
+}
+
+.mixture-legend-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.mixture-legend-row strong {
+    margin-left: auto;
+}
+
+.mixture-dot-a,
+.mixture-dot-b {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.mixture-dot-a {
+    background: #BBA0DD;
+}
+
+.mixture-dot-b {
+    background: #A9C7ED;
+}
+
+/* Mass percent calculations */
+
+.mixture-lab .composition-calculations {
+    padding: 0;
+    margin: 22px 0;
+}
+
+.mixture-lab .carbon-mass {
+    background: #E5D5FA;
+}
+
+.mixture-lab .mixture-water-card {
+    background: #DCE8FA;
+}
+
+.mixture-lab .carbon-mass,
+.mixture-lab .mixture-water-card {
+    padding: 16px;
+    border-radius: 16px;
+}
+
+.mixture-lab .composition-equation {
+    padding: 8px 0;
+    font-size: 17px;
+}
+
+#mixture-result-a,
+#mixture-result-b {
+    margin: 12px 0 0;
+    font-size: 25px;
+}
+
+/* Milli discovery section */
+
+.mixture-discovery {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px;
+    background: #F1E8FA;
+    border-radius: 16px;
+}
+
+.mixture-discovery img {
+    width: 65px;
+    max-width: 65px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.mixture-discovery h3 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.mixture-discovery p {
+    margin: 5px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.mixture-model-note {
+    color: #806A92;
+    font-size: 12px;
+}
+
+/* Reset button */
+
+#reset-mixture {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 25px;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}

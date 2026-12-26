@@ -1,0 +1,266 @@
+.net-intro {
+    background: #DCE8FA;
+}
+
+.net-types {
+    background: #E5D5FA;
+}
+
+.net-rules {
+    background: white;
+}
+
+.net-lab {
+    background: #E5D5FA;
+}
+
+.net-conservation {
+    background: white;
+}
+
+.net-white {
+    background: white;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 18px;
+}
+
+.net-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.net-mini {
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.net-mini h3 {
+    margin: 0 0 10px;
+}
+
+.net-mini p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.net-mini li {
+    margin: 7px 0;
+}
+
+.net-lavender {
+    background: #E5D5FA;
+}
+
+.net-pink {
+    background: #FAD4E2;
+}
+
+.net-blue {
+    background: #DCE8FA;
+}
+
+.net-mint {
+    background: #D8EEDB;
+}
+
+.net-butter {
+    background: #FFE8B5;
+}
+
+.net-model {
+    width: 100%;
+    max-width: 420px;
+    display: block;
+    margin: 20px auto;
+}
+
+.net-equation {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 14px;
+    padding: 20px;
+    margin: 15px 0 25px;
+    line-height: 1.8;
+}
+
+.net-small-equation {
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+.net-ion-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.net-ion {
+    border: 2px solid transparent;
+    border-radius: 14px;
+    padding: 15px 20px;
+    color: #59466C;
+    font-family: inherit;
+    font-weight: 800;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.net-ion:hover {
+    border-color: #BBA0DD;
+    transform: translateY(-3px);
+}
+
+.net-ion.cancelled {
+    background: #F0EDF2;
+    text-decoration: line-through;
+    color: #9986A4;
+    opacity: 0.65;
+}
+
+.net-arrow {
+    color: #806A92;
+    font-size: 30px;
+    text-align: center;
+}
+
+.net-lab h4 {
+    text-align: center;
+    margin: 15px 0;
+}
+
+#net-feedback {
+    background: #F5EFFB;
+    padding: 14px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+#net-result {
+    background: #D8EEDB;
+    color: #42684C;
+    border-radius: 16px;
+    text-align: center;
+    padding: 18px;
+    margin-top: 15px;
+}
+
+#net-result p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+#net-result h3 {
+    margin: 10px 0 0;
+}
+
+#net-reset {
+    display: block;
+    margin: 18px auto 0;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 24px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.net-cancel {
+    background: #FAD4E2;
+    border-radius: 12px;
+    padding: 12px 20px;
+    text-decoration: line-through;
+    text-decoration-color: #B65B85;
+    text-decoration-thickness: 2px;
+    font-weight: 800;
+}
+
+@media (max-width: 600px) {
+
+    .net-equation {
+        font-size: 17px;
+        padding: 15px;
+    }
+
+    .net-ion {
+        font-size: 17px;
+        padding: 12px 16px;
+    }
+
+    .net-white {
+        padding: 15px;
+    }
+
+    .net-two {
+        grid-template-columns: 1fr;
+    }
+
+}
+.snap-panel {
+    border: 2px solid #E5D5FA;
+}
+
+.snap-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.snap-card {
+    padding: 18px 8px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.snap-card h2 {
+    font-size: 36px;
+    margin: 0 0 8px;
+}
+
+.snap-card h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.snap-card strong {
+    font-size: 22px;
+}
+
+.snap-example {
+    background: #F5EFFB;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+}
+
+.snap-example p {
+    margin: 0 0 12px;
+}
+
+.snap-note {
+    font-size: 14px;
+    color: #806A92;
+}
+
+@media (max-width: 600px) {
+    .snap-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

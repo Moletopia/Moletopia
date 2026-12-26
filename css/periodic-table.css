@@ -1,0 +1,802 @@
+
+/* PAGE LAYOUT */
+
+.periodic-page {
+    max-width: 1300px;
+    margin: 30px auto;
+    padding: 20px;
+    color: #59466C;
+}
+
+.periodic-back {
+    color: #806A92;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+/* HEADER */
+
+.periodic-header {
+    background: #E5D5FA;
+    border-radius: 24px;
+    padding: 28px;
+    margin: 24px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.periodic-header h1 {
+    margin: 10px 0;
+}
+
+.periodic-header p {
+    color: #806A92;
+    margin: 6px 0;
+}
+
+.periodic-header img {
+    width: 120px;
+}
+
+.tool-label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #806A92;
+    background: transparent;
+}
+
+/* TABLE CONTAINER */
+
+.periodic-container {
+    background: #FFF7F0;
+    border-radius: 24px;
+    padding: 24px;
+}
+
+.periodic-heading h2 {
+    margin: 0 0 8px;
+}
+
+.periodic-heading p {
+    color: #806A92;
+    margin-bottom: 24px;
+}
+
+.periodic-scroll {
+    overflow-x: auto;
+    padding: 5px;
+}
+
+/* PERIODIC TABLE GRID */
+
+#periodic-grid {
+    display: grid;
+    grid-template-columns: repeat(18, 1fr);
+    grid-template-rows: 24px repeat(7, 65px)
+                        18px repeat(2, 65px);
+    gap: 4px;
+    min-width: 900px;
+}
+
+.group-number,
+.series-label {
+    text-align: center;
+    align-self: center;
+    font-size: 11px;
+    color: #806A92;
+}
+
+/* ELEMENT TILES */
+
+.element-tile {
+    position: relative;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    color: #59466C;
+    font-family: inherit;
+    cursor: pointer;
+    padding: 4px;
+    transition: border-color 0.15s;
+}
+
+.element-tile.selected,
+.element-tile:focus-visible {
+    border-color: #59466C;
+    outline: none;
+}
+
+.element-number {
+    display: block;
+    font-size: 10px;
+    text-align: left;
+}
+
+.element-symbol {
+    display: block;
+    font-size: 22px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.element-mass {
+    display: block;
+    font-size: 9px;
+    text-align: center;
+}
+
+/* ELEMENT FAMILY COLORS */
+
+.alkali-metal {
+    background: #FAD4E2;
+}
+
+.alkaline-earth-metal {
+    background: #FFE8B5;
+}
+
+.transition-metal {
+    background: #DCE8FA;
+}
+
+.post-transition-metal {
+    background: #F5C8B8;
+}
+
+.metalloid {
+    background: #F4D9AA;
+}
+
+.nonmetal {
+    background: #D8EEDB;
+}
+
+.halogen {
+    background: #C8E5E5;
+}
+
+.noble-gas {
+    background: #E5D5FA;
+}
+
+.lanthanide {
+    background: #EADDF5;
+}
+
+.actinide {
+    background: #F6D9EB;
+}
+
+.unknown {
+    background: #E8E5EB;
+}
+
+/* COLOR LEGEND */
+
+#periodic-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 22px 0;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+}
+
+.legend-color {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+}
+
+/* ELEMENT INFORMATION CARD */
+
+#element-details {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px #59466C08;
+}
+
+.element-detail-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E5D5FA;
+}
+
+.large-element {
+    width: 105px;
+    height: 105px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.large-element strong {
+    font-size: 42px;
+}
+
+.element-detail-header h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.element-detail-header p {
+    color: #806A92;
+    margin: 5px 0;
+}
+
+.property-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+}
+
+.property-row span {
+    color: #806A92;
+}
+
+.property-row strong {
+    text-align: right;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+
+    .periodic-page {
+        padding: 10px;
+        margin: 15px auto;
+    }
+
+    .periodic-header {
+        padding: 18px;
+    }
+
+    .periodic-header img {
+        width: 75px;
+    }
+
+    .periodic-container {
+        padding: 12px;
+    }
+
+    #element-details {
+        padding: 16px;
+    }
+
+}
+
+/* ELECTRON CONFIGURATION PANEL */
+
+.configuration-panel {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.configuration-panel h3 {
+    color: #59466C;
+    margin: 0 0 16px;
+}
+
+.configuration-section {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 12px;
+}
+
+.configuration-section p {
+    color: #806A92;
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.configuration-section strong {
+    color: #59466C;
+    font-size: 18px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.configuration-note {
+    color: #806A92;
+    font-size: 12px;
+    margin: 14px 0 0;
+}
+/* EXPLORE AND PRACTICE TABS */
+
+.periodic-tabs {
+    display: flex;
+    gap: 8px;
+    background: #F0E6F7;
+    padding: 6px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+
+.periodic-tab {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: transparent;
+    color: #806A92;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.periodic-tab.active {
+    background: white;
+    color: #59466C;
+    box-shadow: 0 2px 6px #59466C12;
+}
+
+/* ELEMENT MEMORIZATION LAB */
+
+.element-practice-panel {
+    background: white;
+    border-radius: 24px;
+    padding: 28px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.element-practice-heading h2 {
+    color: #59466C;
+    margin: 0 0 8px;
+}
+
+.element-practice-heading p {
+    color: #806A92;
+    margin: 0 0 24px;
+}
+
+
+/* PRACTICE SETTINGS */
+
+.practice-setting {
+    margin: 24px 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #E5D5FA;
+}
+
+.practice-setting h3 {
+    color: #59466C;
+    font-size: 17px;
+    margin: 0 0 14px;
+}
+
+.practice-setting-options {
+    display: grid;
+    gap: 10px;
+}
+
+.practice-choice {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F8F4FC;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    padding: 14px;
+    color: #59466C;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.practice-choice:has(input:checked) {
+    background: #E5D5FA;
+    border-color: #B49BCF;
+}
+
+.practice-choice input {
+    accent-color: #9D83C5;
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+}
+
+
+/* QUESTION COUNT */
+
+.question-count-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.question-count-options .practice-choice {
+    justify-content: center;
+}
+
+
+/* ELEMENT FAMILY DROPDOWN */
+
+#practice-family {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    background: #F8F4FC;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+
+/* START PRACTICE BUTTON */
+
+.element-practice-button {
+    width: 100%;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 14px;
+    padding: 16px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.element-practice-button:hover {
+    background: #D9C4F2;
+}
+
+.element-xp-note {
+    text-align: center;
+    color: #806A92;
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .element-practice-panel {
+        padding: 18px;
+    }
+
+    .practice-choice {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+}
+
+/* ELEMENT PRACTICE GAME */
+
+.element-game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #59466C;
+    margin-bottom: 14px;
+}
+
+.element-game-progress {
+    height: 10px;
+    background: #F0E6F7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.element-game-progress > div {
+    height: 100%;
+    background: #B49BCF;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+
+/* QUESTION DISPLAY */
+
+.element-question {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.element-question h2 {
+    font-size: 22px;
+    color: #59466C;
+    margin-bottom: 20px;
+}
+
+.element-question-display {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 110px;
+    min-height: 110px;
+    max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #E5D5FA;
+    border-radius: 20px;
+    color: #59466C;
+    font-size: clamp(24px, 5vw, 42px);
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+
+/* ANSWER OPTIONS */
+
+.element-answer-options {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.element-answer-option {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 16px;
+    background: #F8F4FC;
+    border: 2px solid #E5D5FA;
+    border-radius: 14px;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+    box-sizing: border-box;
+    transition: background 0.2s;
+}
+
+.element-answer-option:hover:not(:disabled) {
+    background: #E5D5FA;
+}
+
+.element-answer-letter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    background: white;
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+.element-answer-option:disabled {
+    cursor: default;
+    opacity: 0.65;
+}
+
+.element-answer-option.element-correct {
+    background: #D8EEDB;
+    border-color: #91BF9A;
+    opacity: 1;
+}
+
+.element-answer-option.element-incorrect {
+    background: #FAD4E2;
+    border-color: #DFA3B8;
+    opacity: 1;
+}
+
+
+/* ANSWER FEEDBACK */
+
+.element-feedback-correct,
+.element-feedback-incorrect {
+    padding: 18px;
+    border-radius: 14px;
+    margin: 18px 0;
+    color: #59466C;
+}
+
+.element-feedback-correct {
+    background: #D8EEDB;
+}
+
+.element-feedback-incorrect {
+    background: #FAD4E2;
+}
+
+#element-game-feedback p {
+    margin: 6px 0 0;
+    line-height: 1.6;
+}
+
+
+/* SECONDARY BUTTONS */
+
+.element-secondary-button {
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #806A92;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.element-secondary-button:hover {
+    color: #59466C;
+}
+
+
+/* PRESERVE HIDDEN PANELS */
+
+.periodic-page [hidden] {
+    display: none !important;
+}
+
+/* ELEMENT PRACTICE RESULTS */
+
+.element-results-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.element-results-heading img {
+    width: 140px;
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+.element-results-heading h2 {
+    color: #59466C;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.element-results-heading p {
+    color: #806A92;
+    margin: 0;
+}
+
+
+/* SESSION STATISTICS */
+
+.element-results-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.element-result-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 10px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.element-result-stat:nth-child(1) {
+    background: #FFE8B5;
+}
+
+.element-result-stat:nth-child(2) {
+    background: #D8EEDB;
+}
+
+.element-result-stat:nth-child(3) {
+    background: #E5D5FA;
+}
+
+.element-result-stat span {
+    color: #806A92;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.element-result-stat strong {
+    color: #59466C;
+    font-size: 28px;
+}
+
+
+/* MISSED ELEMENT REVIEW */
+
+.element-review {
+    background: #F8F4FC;
+    padding: 20px;
+    border-radius: 18px;
+    margin: 24px 0;
+}
+
+.element-review h3 {
+    color: #59466C;
+    margin: 0 0 16px;
+}
+
+.element-review-item {
+    background: white;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+}
+
+.element-review-item:last-child {
+    margin-bottom: 0;
+}
+
+.element-review-item strong {
+    color: #59466C;
+    font-size: 20px;
+}
+
+.element-review-item p {
+    color: #806A92;
+    margin: 6px 0 0;
+    line-height: 1.5;
+}
+
+.element-perfect-score {
+    background: #D8EEDB;
+    color: #59466C;
+    text-align: center;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 24px 0;
+    font-weight: 700;
+}
+
+
+/* SMALL SCREEN ADJUSTMENTS */
+
+@media (max-width: 600px) {
+
+    .element-results-stats {
+        gap: 6px;
+    }
+
+    .element-result-stat {
+        padding: 14px 6px;
+    }
+
+    .element-result-stat strong {
+        font-size: 22px;
+    }
+
+    .element-result-stat span {
+        font-size: 11px;
+    }
+
+    .element-question h2 {
+        font-size: 19px;
+    }
+
+    .element-answer-option {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+}

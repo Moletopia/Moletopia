@@ -1,0 +1,290 @@
+.types-intro {
+    background: #DCE8FA;
+}
+
+.types-precipitation {
+    background: #E5D5FA;
+}
+
+.types-acid-base {
+    background: #FCE5ED;
+}
+
+.types-redox {
+    background: #D8EEDB;
+}
+
+.types-summary {
+    background: white;
+}
+
+.types-lab {
+    background: #E5D5FA;
+}
+
+.types-white {
+    background: white;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 18px;
+}
+
+.types-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 18px 0;
+}
+
+.types-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.types-mini {
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.types-mini h2,
+.types-mini h3 {
+    margin: 5px 0 10px;
+}
+
+.types-mini p {
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.types-grid .types-mini {
+    text-align: center;
+}
+
+.types-grid svg {
+    display: block;
+    width: 100%;
+    max-width: 145px;
+    margin: 10px auto;
+}
+
+.types-lavender {
+    background: #E5D5FA;
+}
+
+.types-pink {
+    background: #FAD4E2;
+}
+
+.types-blue {
+    background: #DCE8FA;
+}
+
+.types-mint {
+    background: #D8EEDB;
+}
+
+.types-model {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+.types-equation {
+    background: #F5EFFB;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 16px 0;
+    line-height: 1.8;
+}
+
+.types-highlight {
+    border-radius: 14px;
+    padding: 15px;
+    margin-top: 18px;
+    line-height: 1.6;
+}
+
+.types-transfer {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.types-transfer-arrow {
+    color: #806A92;
+}
+
+.types-transfer-arrow span {
+    display: block;
+    font-size: 30px;
+}
+
+.types-table-container {
+    overflow-x: auto;
+}
+
+.types-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.types-table th {
+    background: #E5D5FA;
+    padding: 15px;
+}
+
+.types-table td {
+    padding: 15px;
+    border-bottom: 3px solid white;
+    background: #F5EFFB;
+}
+
+.types-table td:first-child {
+    font-weight: 800;
+}
+
+.types-progress-label {
+    display: flex;
+    justify-content: space-between;
+    color: #806A92;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.types-progress-track {
+    height: 9px;
+    background: #F1E8FA;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 12px 0 18px;
+}
+
+#type-progress-fill {
+    height: 100%;
+    width: 20%;
+    background: #BBA0DD;
+    border-radius: 12px;
+    transition: width 0.2s;
+}
+
+.types-question-box {
+    background: #FFF7F0;
+    padding: 25px 15px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.types-question-box p {
+    color: #806A92;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.types-question-box h3 {
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+.types-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.type-option {
+    padding: 15px 8px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: #59466C;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.type-option:hover {
+    border-color: #BBA0DD;
+}
+
+.type-option.type-selected {
+    border-color: #806A92;
+}
+
+#type-feedback {
+    background: #F5EFFB;
+    border-radius: 14px;
+    text-align: center;
+    padding: 16px;
+    line-height: 1.6;
+}
+
+#type-feedback.type-correct {
+    background: #D8EEDB;
+    color: #42684C;
+}
+
+#type-feedback.type-incorrect {
+    background: #FAD4E2;
+}
+
+#type-next {
+    display: block;
+    width: 100%;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 18px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#type-next:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+@media (max-width: 600px) {
+
+    .types-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .types-white {
+        padding: 15px;
+    }
+
+    .types-mini {
+        padding: 12px;
+    }
+
+    .types-equation,
+    .types-question-box h3 {
+        font-size: 18px;
+    }
+
+    .type-option {
+        font-size: 13px;
+    }
+
+    .types-transfer {
+        grid-template-columns: 1fr 35px 1fr;
+        gap: 8px;
+    }
+
+}

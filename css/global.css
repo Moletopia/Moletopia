@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+/* General website appearance */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF7F0;
+    font-family: 'Nunito', sans-serif;
+    color: #51445f;
+    max-width: 950px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* Navigation header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+header h2 {
+    color: #8763bc;
+    font-size: 28px;
+}
+
+header span {
+    background-color: #fff0cc;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Welcome banner */
+
+.welcome {
+    background-color: #eae0ff;
+    border: 2px solid #d6c3f5;
+    border-radius: 25px;
+    padding: 30px;
+    margin-bottom: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.welcome h1 {
+    color: #654397;
+    font-size: 32px;
+    margin-top: 0;
+}
+
+.welcome p {
+    color: #79639d;
+}
+
+/* Chemistry world layout */
+
+.worlds {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Chemistry world buttons */
+
+.world {
+    font-family: inherit;
+    color: #51445f;
+    border: 2px solid transparent;
+    border-radius: 22px;
+    padding: 25px;
+    margin-bottom: 15px;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #00000012;
+    transition: transform 0.2s, box-shadow 0.2s;
+    text-decoration: none;
+color: inherit;
+}
+
+.world span {
+    font-size: 38px;
+}
+
+.world h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.world p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Individual world colors */
+
+.atomic {
+    background-color: #e0edff;
+    border-color: #bfd5f5;
+}
+
+.bonding {
+    background-color: #ffe4ec;
+    border-color: #f5c2d4;
+}
+
+.molecular {
+    background-color: #dff3e4;
+    border-color: #b9dfc4;
+}
+
+.reactions {
+    background-color: #fff0cc;
+    border-color: #efdaa4;
+}
+
+.kinetics {
+    background-color: #eae0ff;
+    border-color: #d6c3f5;
+}
+
+/* Button animations */
+
+.world:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 0 #00000012;
+}
+
+.world:active {
+    transform: translateY(3px);
+    box-shadow: none;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .worlds {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 20px;
+    }
+}
+
+
+
+.mascot {
+    width: 180px;
+    height: auto;
+}
+    .topics {
+    display: grid;
+    gap: 15px;
+}
+
+
+.topic {
+    background: #E5D5FA;
+    border: none;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+    color: #59466C;
+    width: 100%;
+    transition: transform 0.2s;
+    text-decoration: none;
+box-sizing: border-box;
+display: block;
+margin-bottom: 15px;
+
+}
+.topic h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.topic span {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.topic p {
+    font-size: 14px;
+    color: #806A92;
+}
+
+
+.topic:hover {
+    transform: translateY(-4px);
+}
+
+.topic:nth-child(5n+1) {
+    background: #E5D5FA;
+}
+
+.topic:nth-child(5n+2) {
+    background: #FAD4E2;
+}
+
+.topic:nth-child(5n+3) {
+    background: #D8EEDB;
+}
+
+.topic:nth-child(5n+4) {
+    background: #DCE8FA;
+}
+
+.topic:nth-child(5n+5) {
+    background: #FFE8B5;
+}
+
+/* LEARNING TOOLS */
+
+.learning-tools {
+    margin: 32px 0;
+}
+
+.learning-tools h2 {
+    color: #59466C;
+    margin-bottom: 8px;
+}
+
+.learning-tools-description {
+    color: #806A92;
+    margin-bottom: 20px;
+}
+
+.learning-tools-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.learning-tool-card {
+    display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 24px;
+    background: white;
+    border: 2px solid #E5D5FA;
+    border-radius: 20px;
+    padding: 20px;
+    text-decoration: none;
+    color: #59466C;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.learning-tool-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px #59466C15;
+}
+
+.learning-tool-content {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex: 1;
+}
+
+.learning-tool-icon {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4px;
+    background: #E5D5FA;
+    border-radius: 14px;
+    padding: 12px;
+    flex-shrink: 0;
+}
+
+.learning-tool-icon span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 800;
+    background: #D8EEDB;
+}
+
+.learning-tool-icon span:nth-child(2) {
+    background: #F8F4FC;
+}
+
+.learning-tool-icon span:nth-child(3) {
+    background: #FAD4E2;
+}
+
+.learning-tool-icon span:nth-child(4) {
+    background: #FFE8B5;
+}
+
+.learning-tool-icon span:nth-child(5) {
+    background: #F4D9AA;
+}
+
+.learning-tool-text h3 {
+    margin: 0 0 8px;
+    color: #59466C;
+}
+
+.learning-tool-text p {
+    color: #806A92;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.learning-tool-button {
+    background: #E5D5FA;
+    color: #59466C;
+    border-radius: 12px;
+    margin-top: 0;
+    padding: 14px 22px;
+    flex-shrink: 0;
+    text-align: center;
+    font-weight: 800;
+    
+}
+
+@media (max-width: 700px) {
+    .learning-tool-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+    .learning-tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+

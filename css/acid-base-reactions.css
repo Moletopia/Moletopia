@@ -1,0 +1,268 @@
+.acid-intro {
+    background: #DCE8FA;
+}
+
+.acid-conjugates {
+    background: #E5D5FA;
+}
+
+.acid-water,
+.acid-strength,
+.acid-neutralization {
+    background: white;
+}
+
+.acid-lab {
+    background: #E5D5FA;
+}
+
+.acid-white {
+    background: white;
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 15px;
+}
+
+.acid-white h3 {
+    margin-top: 0;
+}
+
+.acid-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 18px 0;
+}
+
+.acid-mini {
+    border-radius: 16px;
+    padding: 17px;
+    min-width: 0;
+}
+
+.acid-mini h2,
+.acid-mini h3 {
+    margin: 5px 0 10px;
+}
+
+.acid-mini p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.acid-pink {
+    background: #FAD4E2;
+}
+
+.acid-blue {
+    background: #DCE8FA;
+}
+
+.acid-lavender {
+    background: #E5D5FA;
+}
+
+.acid-mint {
+    background: #D8EEDB;
+}
+
+.acid-model {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin: 12px auto;
+}
+
+.acid-equation {
+    background: #F5EFFB;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 16px 0;
+    overflow-wrap: break-word;
+}
+
+.acid-equation.acid-mint {
+    background: #D8EEDB;
+}
+
+.acid-mini .acid-equation {
+    background: white;
+    font-size: 17px;
+    padding: 12px;
+}
+
+.acid-pair {
+    display: grid;
+    grid-template-columns: 1fr 60px 1fr;
+    gap: 12px;
+    align-items: center;
+    margin: 18px 0;
+    text-align: center;
+}
+
+.acid-pair h2 {
+    font-size: 24px;
+}
+
+.acid-arrow {
+    text-align: center;
+    color: #806A92;
+}
+
+.acid-arrow span {
+    display: block;
+    font-size: 30px;
+}
+
+.acid-note {
+    font-size: 14px;
+    color: #806A92;
+    line-height: 1.6;
+}
+
+.acid-progress-label {
+    display: flex;
+    justify-content: space-between;
+    color: #806A92;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.acid-progress-track {
+    height: 9px;
+    background: #F1E8FA;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 12px 0 20px;
+}
+
+#acid-progress-fill {
+    background: #BBA0DD;
+    height: 100%;
+    width: 20%;
+    border-radius: 12px;
+    transition: width 0.2s;
+}
+
+.acid-question {
+    background: #FFF7F0;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.acid-question h3 {
+    margin: 5px 0;
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+.acid-option {
+    background: #F5EFFB;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    padding: 20px 10px;
+    font: inherit;
+    font-size: 21px;
+    font-weight: 800;
+    color: #59466C;
+    cursor: pointer;
+}
+
+.acid-option:hover {
+    border-color: #BBA0DD;
+}
+
+.acid-option.acid-selected {
+    background: #DCE8FA;
+    border-color: #806A92;
+}
+
+#acid-feedback {
+    background: #F5EFFB;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#acid-feedback.acid-correct {
+    background: #D8EEDB;
+    color: #42684C;
+}
+
+#acid-feedback.acid-incorrect {
+    background: #FAD4E2;
+}
+
+#acid-pair-results {
+    text-align: center;
+}
+
+#acid-pair-results h2 {
+    font-size: 24px;
+}
+
+#acid-next {
+    display: block;
+    width: 100%;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 18px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#acid-next:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.acid-cancel {
+    text-decoration-color: #CF7C9C;
+    text-decoration-thickness: 2px;
+}
+
+@media (max-width: 600px) {
+
+    .acid-white {
+        padding: 15px;
+    }
+
+    .acid-mini {
+        padding: 12px;
+    }
+
+    .acid-equation {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .acid-pair {
+        grid-template-columns: 1fr 35px 1fr;
+        gap: 7px;
+    }
+
+    .acid-pair h2 {
+        font-size: 18px;
+    }
+
+    .acid-question h3 {
+        font-size: 18px;
+    }
+
+    .acid-strength .acid-two {
+        grid-template-columns: 1fr;
+    }
+
+}

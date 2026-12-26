@@ -1,0 +1,164 @@
+.collision-page .unit-banner {
+    background: transparent;
+}
+
+.collision-type {
+    padding: 20px;
+    margin: 16px 0;
+    border-radius: 18px;
+}
+
+.collision-type h3 {
+    margin: 0 0 12px;
+}
+
+.collision-diagram {
+    background: #FFF7F0;
+    border-radius: 16px;
+    padding: 25px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.collision-molecule {
+    display: flex;
+    align-items: center;
+}
+
+.collision-molecule .collision-atom + .collision-atom {
+    margin-left: -5px;
+}
+
+.collision-atom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 2px solid;
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+.atom-purple {
+    background: #BBA0DD;
+    border-color: #9780B5;
+}
+
+.atom-pink {
+    background: #E8A9C0;
+    border-color: #C888A1;
+}
+
+.atom-mint {
+    background: #A4CCAE;
+    border-color: #83AA8F;
+}
+
+.collision-arrow {
+    font-size: 25px;
+    color: #806A92;
+}
+
+#collision-temp,
+#collision-count {
+    width: 100%;
+    accent-color: #BBA0DD;
+    margin: 0 0 20px;
+    cursor: pointer;
+}
+
+#collision-canvas {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    height: auto;
+    margin: 10px auto;
+    background: #FFF7F0;
+    border: 2px solid #E5D5FA;
+    border-radius: 18px;
+}
+
+.collision-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.collision-buttons button {
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 22px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.collision-note {
+    text-align: center;
+    color: #806A92;
+    font-size: 13px;
+}
+
+.surface-model {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 120px;
+    background: #FFF7F0;
+    border-radius: 14px;
+    margin-bottom: 12px;
+}
+
+.large-solid {
+    width: 65px;
+    height: 65px;
+    border-radius: 5px;
+    background: #BBA0DD;
+    border: 2px solid #9780B5;
+}
+
+.small-solids {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.small-solids span {
+    display: block;
+    width: 30px;
+    height: 30px;
+    background: #BBA0DD;
+    border: 2px solid #9780B5;
+    border-radius: 3px;
+}
+
+@media (max-width: 500px) {
+
+    .collision-atom {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .collision-diagram {
+        gap: 6px;
+    }
+
+    .collision-arrow {
+        font-size: 20px;
+    }
+
+}
+.collision-page #learn .rates-mini + .rates-mini {
+    margin-top: 16px;
+}

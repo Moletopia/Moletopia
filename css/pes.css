@@ -1,0 +1,405 @@
+
+/* PHOTOELECTRON SPECTROSCOPY */
+
+.pes-introduction {
+    background: #E5D5FA;
+}
+
+.pes-process {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.pes-process-card {
+    border-radius: 18px;
+    padding: 18px;
+    text-align: center;
+}
+
+.pes-process-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: white;
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.pes-process-card svg {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    margin: 10px auto;
+}
+
+.pes-process-card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.pes-process-card p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.pes-diagram-note {
+    text-align: center;
+    color: #806A92;
+    font-size: 13px;
+}
+
+.pes-energy-equation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.pes-energy-term {
+    flex: 1;
+    border-radius: 16px;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.pes-energy-term strong {
+    font-size: 25px;
+}
+
+.pes-energy-term p {
+    font-size: 13px;
+    margin: 8px 0 0;
+}
+
+.pes-operator {
+    font-size: 24px;
+    font-weight: 800;
+    color: #806A92;
+}
+
+@media (max-width: 600px) {
+
+    .pes-process {
+        grid-template-columns: 1fr;
+    }
+
+    .pes-energy-equation {
+        flex-direction: column;
+    }
+
+    .pes-energy-term {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+/* READING PES SPECTRA */
+
+.pes-reading {
+    background: #DCE8FA;
+}
+
+.pes-graph {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.pes-graph svg {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.pes-axis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.pes-axis-card {
+    border-radius: 18px;
+    padding: 20px;
+}
+
+.pes-axis-card h3 {
+    margin: 0 0 8px;
+}
+
+.pes-axis-card strong {
+    font-size: 16px;
+}
+
+.pes-axis-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.pes-axis-direction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.pes-axis-card svg {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    margin: 15px auto;
+}
+
+.pes-reading .example-stage h4 {
+    margin: 0 0 8px;
+}
+
+.pes-reading .example-stage p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+
+    .pes-axis-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pes-graph {
+        padding: 8px;
+    }
+
+}
+
+/* BINDING ENERGY */
+
+.pes-binding {
+    background: #D8EEDB;
+}
+
+.pes-factor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.pes-factor-card {
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+}
+
+.pes-factor-card h3 {
+    margin: 0 0 10px;
+}
+
+.pes-factor-card svg {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    margin: 10px auto;
+}
+
+.pes-factor-card p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.pes-distance,
+.pes-shielding {
+    background: #F8F4FC;
+    margin: 20px 0;
+}
+
+.pes-distance svg,
+.pes-shielding svg {
+    max-width: 380px;
+}
+
+.pes-factor-grid .example-data-card h3 {
+    font-size: 19px;
+}
+
+.pes-binding .example-stage h4 {
+    margin: 0 0 8px;
+}
+
+.pes-binding .example-stage p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+
+    .pes-factor-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* COMPARING PES SPECTRA */
+
+.pes-comparing {
+    background: #FAD4E2;
+}
+
+.pes-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 15px 0 5px;
+}
+
+.pes-legend span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pes-legend i {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+}
+
+.pes-legend-nitrogen {
+    background: #BBA0DD;
+}
+
+.pes-legend-oxygen {
+    background: #E7AFC5;
+}
+
+.pes-comparing .example-stage h4 {
+    margin: 0 0 8px;
+}
+
+.pes-comparing .example-final
+.configuration-element {
+    margin-bottom: 0;
+}
+
+/* INTERACTIVE PES LAB */
+
+.pes-lab {
+    background: #E5D5FA;
+    border-radius: 24px;
+    padding: 28px;
+    margin: 25px 0;
+}
+
+.pes-peak {
+    cursor: pointer;
+    outline: none;
+}
+
+.pes-peak path {
+    transition: opacity 0.2s;
+}
+
+.pes-peak:hover path,
+.pes-peak:focus path {
+    opacity: 0.65;
+}
+
+.pes-peak.selected path {
+    stroke: #59466C;
+    stroke-width: 3;
+}
+
+.pes-peak-details {
+    background: #F8F4FC;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.pes-peak-details h3 {
+    margin: 0 0 10px;
+}
+
+.pes-peak-details p {
+    margin: 6px 0;
+}
+
+.pes-peak-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.pes-peak-statistics > div {
+    background: white;
+    padding: 15px 8px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.pes-peak-statistics strong {
+    display: block;
+    font-size: 20px;
+}
+
+.pes-peak-statistics p {
+    font-size: 12px;
+    color: #806A92;
+}
+
+.pes-lab-button {
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid #D5C5E8;
+    border-radius: 12px;
+    background: white;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pes-lab-button:hover {
+    background: #F8F4FC;
+}
+
+.pes-lab [hidden] {
+    display: none !important;
+}
+
+#pes-configuration {
+    font-size: 22px;
+}
+
+#pes-configuration-result p {
+    margin-top: 0;
+    color: #806A92;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+
+    .pes-peak-statistics {
+        grid-template-columns: 1fr;
+    }
+
+    .pes-lab {
+        padding: 18px;
+    }
+
+}
