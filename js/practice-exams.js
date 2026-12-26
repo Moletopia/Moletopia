@@ -1,3 +1,4 @@
+import("./analytics.js").catch(console.warn);
 (() => {
 
     const content = document.getElementById("exam-content");

@@ -1,3 +1,4 @@
+import("./analytics.js").catch(console.warn);
 const XP_KEY = "moletopia.totalXP.v1";
 
 export function getXP() {
