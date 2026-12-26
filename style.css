@@ -1,0 +1,223 @@
+@import url("css/global.css");
+@import url("css/lessons.css");
+@import url("css/mole-lab.css");
+@import url("css/examples-and-tips.css");
+@import url("css/practice.css");
+@import url("css/isotope-lab.css");
+@import url("css/lesson-navigation.css");
+@import url("css/composition.css");
+@import url("css/mixtures.css");
+@import url("css/electron-configuration.css");
+@import url("css/pes.css");
+@import url("css/periodic-trends.css");
+@import url("css/valence-electrons.css");
+@import url("css/chemical-bonds.css");
+@import url("css/chemical-bonds.css");
+@import url("css/potential-energy.css");
+@import url("css/chemical-bonds.css");
+@import url("css/potential-energy.css");
+@import url("css/ionic-solids.css");
+.exam-cover-icon {
+    background: #D8EEDB;
+}
+
+.exam-cover-icon svg {
+    width: 60px;
+    height: 70px;
+}
+
+.exam-cover-button {
+    background: #D8EEDB;
+    color: #42684C;
+}
+.exam-cover-icon {
+    width: 78px;
+    height: 108px;
+    background: #D8EEDB;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.exam-cover-icon svg {
+    display: block;
+    width: 65px;
+    height: 78px;
+}
+
+.exam-cover-button {
+    background: #D8EEDB;
+    color: #42684C;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 0;
+}
+/* UPCOMING CHEMISTRY WORLDS */
+
+.thermal {
+    background: #FFE2CC;
+    border-color: #EFC5AD;
+}
+
+.equilibrium {
+    background: #DCEBDD;
+    border-color: #B6D5BC;
+}
+
+.acids {
+    background: #FAD4E2;
+    border-color: #EDB3CB;
+}
+
+.electro {
+    background: #E3E2FA;
+    border-color: #C5BFE9;
+}
+
+.coming-soon-world {
+    cursor: default;
+}
+
+.coming-soon-world:hover,
+.coming-soon-world:active {
+    transform: none;
+    box-shadow: 0 5px 0 #00000012;
+}
+
+.world-status {
+    display: inline-block;
+    background: #FFFFFF80;
+    color: #806A92;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+/* ABOUT MOLETOPIA */
+
+.about-moletopia {
+    background: #F1E8FA;
+    border-radius: 24px;
+    padding: 28px;
+    margin-top: 40px;
+    color: #59466C;
+}
+
+.about-moletopia h2 {
+    margin: 0 0 16px;
+}
+
+.about-moletopia p {
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.about-tags span {
+    background: white;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #806A92;
+}
+
+/* FOOTER */
+
+.moletopia-footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #806A92;
+}
+
+.moletopia-footer h3 {
+    color: #59466C;
+    margin: 0 0 8px;
+}
+
+.moletopia-footer p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.footer-disclaimer {
+    max-width: 550px;
+    margin: 15px auto !important;
+    line-height: 1.6;
+}
+/* FEEDBACK SECTION */
+
+.feedback-section {
+    background: #D8EEDB;
+    border-radius: 24px;
+    padding: 28px;
+    margin-top: 20px;
+    color: #42684C;
+}
+
+.feedback-section h2 {
+    margin: 0 0 12px;
+}
+
+.feedback-section p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.feedback-button {
+    display: block;
+    background: #A8CFB5;
+    color: #42684C;
+    text-align: center;
+    padding: 14px;
+    border-radius: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    margin: 18px 0 12px;
+    transition: background 0.2s;
+}
+
+.feedback-button:hover {
+    background: #98C2A6;
+}
+
+.feedback-section small {
+    display: block;
+    text-align: center;
+    font-size: 12px;
+}
+/* PRIVACY NOTICE */
+
+.privacy-notice {
+    max-width: 650px;
+    margin: 18px auto 0;
+    padding: 14px;
+    background: #F1E8FA;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.privacy-notice summary {
+    text-align: center;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    color: #59466C;
+}
+
+.privacy-notice p {
+    font-size: 12px;
+    line-height: 1.7;
+}

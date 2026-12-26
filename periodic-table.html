@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodic Table | Moletopia</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/periodic-table.css">
+</head>
+
+<body>
+
+<main class="periodic-page">
+
+    <a href="index.html" class="periodic-back">
+        ← Back to Moletopia
+    </a>
+
+    <header class="periodic-header">
+        <div>
+            <span class="tool-label">LEARNING TOOLS</span>
+            <h1>Interactive Periodic Table</h1>
+            <p>Memorize the elements.</p>
+        </div>
+
+        <img src="assets/milli.svg" alt="Moletopia mascot">
+    </header>
+
+    <nav class="periodic-tabs">
+
+    <button class="periodic-tab active" id="explore-tab">
+        Explore
+    </button>
+
+    <button class="periodic-tab" id="practice-tab">
+        Practice
+    </button>
+
+</nav>
+
+<section class="periodic-container" id="explore-panel">
+
+        <div class="periodic-heading">
+            <h2>Explore the Elements</h2>
+            <p>Click any element to discover its properties. Scroll to navigate the table.</p>
+            
+        </div>
+
+        <div class="periodic-scroll">
+            <div id="periodic-grid"></div>
+        </div>
+
+        <div id="periodic-legend"></div>
+
+        <div id="element-details" aria-live="polite"></div>
+
+    </section>
+
+<section class="element-practice-panel"
+         id="practice-panel" hidden>
+
+    <div id="element-practice-setup">
+
+        <div class="element-practice-heading">
+
+            <h2>Element Memorization Lab</h2>
+
+            <p>
+                Build your element knowledge,
+                one question at a time.
+            </p>
+
+        </div>
+
+        <div class="practice-setting">
+
+            <h3>Choose your elements</h3>
+
+            <div class="practice-setting-options">
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-range"
+                           value="first20" checked>
+                    First 20 elements
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-range"
+                           value="common">
+                    Common AP Chemistry elements
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-range"
+                           value="all">
+                    All 118 elements
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-range"
+                           value="family">
+                    By element family
+                </label>
+
+            </div>
+
+            <select id="practice-family" hidden>
+            </select>
+
+        </div>
+
+        <div class="practice-setting">
+
+            <h3>Question type</h3>
+
+            <div class="practice-setting-options">
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-type"
+                           value="symbol-name" checked>
+                    Symbol → Name
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-type"
+                           value="name-symbol">
+                    Name → Symbol
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-type"
+                           value="number-name">
+                    Atomic number → Element
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-type"
+                           value="mixed">
+                    Mixed practice
+                </label>
+
+            </div>
+
+        </div>
+
+        <div class="practice-setting">
+
+            <h3>Number of questions</h3>
+
+            <div class="question-count-options">
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-count"
+                           value="5">
+                    5
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-count"
+                           value="10" checked>
+                    10
+                </label>
+
+                <label class="practice-choice">
+                    <input type="radio"
+                           name="element-question-count"
+                           value="20">
+                    20
+                </label>
+
+            </div>
+
+        </div>
+
+        <button id="start-element-practice"
+                class="element-practice-button">
+
+            Start Practice →
+
+        </button>
+
+        <p class="element-xp-note">
+            ✦ Earn +10 XP for every correct answer.
+        </p>
+
+    </div>
+
+    <div id="element-practice-game" hidden>
+    </div>
+
+    <div id="element-practice-results" hidden>
+    </div>
+
+</section>
+
+</main>
+
+<script src="js/element-data.js"></script>
+<script src="js/periodic-table.js"></script>
+<script src="js/element-practice.js"></script>
+</body>
+</html>

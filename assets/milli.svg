@@ -1,0 +1,40 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260">
+  <ellipse cx="160" cy="232" rx="86" ry="12" fill="#e7d4c7"/>
+  <path d="M95 153Q55 151 49 181Q45 202 85 203L112 188M225 153Q265 151 271 181Q275 202 235 203L208 188" fill="#d6b3a0" stroke="#8d7067" stroke-width="3"/>
+  <ellipse cx="160" cy="153" rx="78" ry="79" fill="#a78b80" stroke="#8d7067" stroke-width="3"/>
+  <ellipse cx="160" cy="173" rx="48" ry="50" fill="#f0d8c7"/>
+  <ellipse cx="160" cy="98" rx="81" ry="65" fill="#b79b8e" stroke="#8d7067" stroke-width="3"/>
+  <path d="M130 39Q143 20 154 42Q168 18 176 40Q190 27 196 46" fill="#b79b8e" stroke="#8d7067" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="160" cy="117" rx="34" ry="24" fill="#e8cbbb"/>
+  <circle cx="124" cy="96" r="6" fill="#483731"/>
+  <circle cx="196" cy="96" r="6" fill="#483731"/>
+  <circle cx="126" cy="94" r="2" fill="white"/>
+  <circle cx="198" cy="94" r="2" fill="white"/>
+  <circle cx="124" cy="96" r="24" fill="#dce8fa" fill-opacity=".25" stroke="#725e76" stroke-width="4"/>
+  <circle cx="196" cy="96" r="24" fill="#dce8fa" fill-opacity=".25" stroke="#725e76" stroke-width="4"/>
+  <path d="M148 96Q160 86 172 96M100 92L82 86M220 92L238 86" fill="none" stroke="#725e76" stroke-width="4"/>
+  <ellipse cx="160" cy="112" rx="13" ry="8" fill="#d68c9c"/>
+  <path d="M160 120V126Q150 136 144 127M160 126Q170 136 176 127" stroke="#75574f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="106" cy="124" rx="14" ry="7" fill="#e7a5ad"/>
+  <ellipse cx="214" cy="124" rx="14" ry="7" fill="#e7a5ad"/>
+
+  <!-- Chemistry flask -->
+  <g transform="translate(160 190) scale(.65) translate(-160 -190)">
+    <path d="M140 164V183L123 215Q120 224 131 224H189Q200 224 197 215L180 183V164Z" fill="#effaf4" stroke="#80aa99" stroke-width="3"/>
+    <path d="M132 200Q160 191 188 200L197 216Q200 224 189 224H131Q120 224 123 216Z" fill="#b8dfc7"/>
+    <rect x="136" y="159" width="48" height="8" rx="4" fill="#e2f2e9" stroke="#80aa99" stroke-width="2"/>
+    <circle cx="148" cy="208" r="5" fill="#fff" opacity=".8"/>
+    <circle cx="176" cy="215" r="3" fill="#fff" opacity=".8"/>
+  </g>
+
+  <!-- Paws and claws -->
+  <ellipse cx="132" cy="192" rx="15" ry="12" fill="#d6b3a0" stroke="#8d7067" stroke-width="2" transform="rotate(20 132 192)"/>
+  <ellipse cx="188" cy="192" rx="15" ry="12" fill="#d6b3a0" stroke="#8d7067" stroke-width="2" transform="rotate(-20 188 192)"/>
+  <path d="M141 185L146 188M143 192L148 195M179 185L174 188M177 192L172 195" stroke="#f7e6d7" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Golden sparkles -->
+  <path d="M46 44l4 7 7 4-7 4-4 7-4-7-7-4 7-4Z" fill="#e9bc65"/>
+  <path d="M266 99l4 7 7 4-7 4-4 7-4-7-7-4 7-4Z" fill="#e9bc65"/>
+  <path d="M247 18l4 7 7 4-7 4-4 7-4-7-7-4 7-4Z" fill="#e9bc65"/>
+</svg>
