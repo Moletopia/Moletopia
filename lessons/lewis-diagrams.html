@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Lewis Diagrams | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/lewis-diagrams.css">
+</head>
+
+<body data-world-link="../worlds/bonding.html"
+      data-world-name="Bonding Village">
+
+<main class="lesson-page">
+
+    <a href="../worlds/bonding.html" class="back-link">
+        ← Back to Bonding Village
+    </a>
+
+    <section class="unit-banner">
+        <div>
+            <p>TOPIC 2.5</p>
+            <h1>Lewis Diagrams</h1>
+            <p>Learn how to draw bonds and valence electrons.</p>
+        </div>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card lewis-intro" id="learn">
+
+        <h2>What Is a Lewis Diagram?</h2>
+
+        <p>
+            A Lewis diagram shows the valence electrons,
+            bonds, and lone pairs in a molecule.
+        </p>
+
+        <div class="composition-importance">
+
+            <h3>Water (H₂O)</h3>
+
+            <div class="lewis-model">
+
+                <svg viewBox="0 0 300 150"
+                    role="img"
+                    aria-label="Water Lewis diagram with two bonds and two lone pairs">
+
+                    <g stroke="#806A92" stroke-width="4"
+                        stroke-linecap="round">
+
+                        <path d="M137 78 L87 110"/>
+                        <path d="M163 78 L213 110"/>
+
+                    </g>
+
+                    <g fill="#59466C" font-size="30"
+                        font-weight="bold" text-anchor="middle">
+
+                        <text x="150" y="78">O</text>
+                        <text x="72" y="130">H</text>
+                        <text x="228" y="130">H</text>
+
+                    </g>
+
+                    <g fill="#806A92">
+                        <circle cx="126" cy="35" r="4"/>
+<circle cx="138" cy="35" r="4"/>
+
+<circle cx="162" cy="35" r="4"/>
+<circle cx="174" cy="35" r="4"/>
+                    </g>
+
+                </svg>
+
+            </div>
+
+            <div class="lewis-two">
+
+                <div class="lewis-mini lewis-lavender">
+                    <h3>Bonding Pair</h3>
+                    <p>Two shared electrons.</p>
+                </div>
+
+                <div class="lewis-mini lewis-pink">
+                    <h3>Lone Pair</h3>
+                    <p>Two unshared electrons.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OCTET RULE -->
+
+    <section class="lesson-card lewis-octet">
+
+        <h2>The Octet Rule</h2>
+
+        <p>
+            Many atoms become stable when they have
+            eight electrons in their outer shell.
+        </p>
+
+        <div class="lewis-two">
+
+            <div class="lewis-mini lewis-white">
+                <h3>Hydrogen</h3>
+                <div class="lewis-big">2</div>
+                <p>Electrons in its outer shell</p>
+            </div>
+
+            <div class="lewis-mini lewis-white">
+                <h3>Carbon, Nitrogen, Oxygen</h3>
+                <div class="lewis-big">8</div>
+                <p>Usually follow the octet rule</p>
+            </div>
+
+        </div>
+
+        <div class="composition-importance">
+
+            <h3>Exceptions to the Octet Rule</h3>
+
+            <p><strong>BF₃:</strong> Boron can have six electrons.</p>
+
+            <p><strong>PCl₅:</strong> Phosphorus can have more than eight electrons in a Lewis diagram.</p>
+
+            <p><strong>NO:</strong> Some molecules have an odd number of electrons.</p>
+
+        </div>
+
+    </section>
+
+    <!-- TYPES OF BONDS -->
+
+    <section class="lesson-card lewis-bonds">
+
+        <h2>Single, Double and Triple Bonds</h2>
+
+        <div class="lewis-bond-list">
+
+            <div>
+                <h3>Single Bond</h3>
+                <span>H — H</span>
+                <p>2 shared electrons</p>
+            </div>
+
+            <div>
+                <h3>Double Bond</h3>
+                <span>O = O</span>
+                <p>4 shared electrons</p>
+            </div>
+
+            <div>
+                <h3>Triple Bond</h3>
+                <span>N ≡ N</span>
+                <p>6 shared electrons</p>
+            </div>
+
+        </div>
+
+        <p>
+            Each line represents one shared pair of electrons.
+            Lone pairs are not shown in these bond-only examples.
+        </p>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="composition-lab lewis-lab" id="lab">
+
+        <div class="composition-lab-header">
+
+            <span class="composition-lab-icon">⚗</span>
+
+            <div>
+                <h2>Lewis Diagram Lab</h2>
+                <p>Build CO₂ one step at a time!</p>
+            </div>
+
+        </div>
+
+        <div class="lewis-lab-inner">
+
+            <div class="lewis-progress-heading">
+                <span id="lewis-step-counter">Step 1 of 4</span>
+                <span id="lewis-percent">25%</span>
+            </div>
+
+            <div class="lewis-progress-track">
+                <div id="lewis-progress-fill"></div>
+            </div>
+
+            <h3 id="lewis-step-title"></h3>
+
+            <div class="lewis-model">
+
+                <svg id="lewis-diagram"
+                    viewBox="0 0 300 130"
+                    role="img"
+                    aria-label="Carbon dioxide Lewis diagram">
+                </svg>
+
+            </div>
+
+            <div id="lewis-explanation"
+                class="lewis-explanation"
+                aria-live="polite">
+            </div>
+
+            <div class="lewis-controls">
+
+                <button id="lewis-back" disabled>
+                    ← Back
+                </button>
+
+                <button id="lewis-next">
+                    Next Step →
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="lewis-tip">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h3>Milli's Tip</h3>
+                <p>
+                    When drawing a Lewis structure, never add
+                    extra electrons just to complete an octet!
+                    Use the total number you calculated.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's Practice Together!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Draw H₂O</h2>
+
+            <div class="composition-importance">
+
+                <h3>Step 1: Count Electrons</h3>
+
+                <div class="lewis-equation">
+                    6 + 2(1) = 8 electrons
+                </div>
+
+                <h3>Step 2: Connect the Atoms</h3>
+
+                <div class="lewis-equation">
+                    H — O — H
+                </div>
+
+                <p>Two single bonds use four electrons.</p>
+
+                <h3>Step 3: Add Lone Pairs</h3>
+
+                <p>
+                    Place the remaining four electrons
+                    on oxygen as two lone pairs.
+                </p>
+
+                <div class="lewis-model">
+
+                    <svg viewBox="0 0 300 150"
+    role="img"
+    aria-label="Bent water Lewis diagram">
+
+    <g stroke="#806A92" stroke-width="4"
+        stroke-linecap="round">
+
+        <path d="M137 78 L87 110"/>
+        <path d="M163 78 L213 110"/>
+
+    </g>
+
+    <g fill="#59466C" font-size="30"
+        font-weight="bold" text-anchor="middle">
+
+        <text x="150" y="78">O</text>
+        <text x="72" y="130">H</text>
+        <text x="228" y="130">H</text>
+
+    </g>
+
+    <g fill="#806A92">
+
+        <circle cx="126" cy="35" r="4"/>
+        <circle cx="138" cy="35" r="4"/>
+
+        <circle cx="162" cy="35" r="4"/>
+        <circle cx="174" cy="35" r="4"/>
+
+    </g>
+
+</svg>
+
+                </div>
+
+                <div class="lewis-answer">
+                    2 bonds + 2 lone pairs on oxygen
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Draw NH₃</h2>
+
+            <div class="composition-importance">
+
+                <h3>Step 1: Count Electrons</h3>
+
+                <div class="lewis-equation">
+                    5 + 3(1) = 8 electrons
+                </div>
+
+                <h3>Step 2: Connect the Atoms</h3>
+
+                <p>Three N–H bonds use six electrons.</p>
+
+                <h3>Step 3: Add Lone Pairs</h3>
+
+                <p>
+                    Place the remaining two electrons
+                    on nitrogen as one lone pair.
+                </p>
+
+                <div class="lewis-model">
+
+                    <svg viewBox="0 0 300 145"
+                        role="img"
+                        aria-label="Ammonia with three single bonds and one lone pair">
+
+                        <g stroke="#806A92" stroke-width="4">
+                            <path d="M130 65 H85"/>
+                            <path d="M170 65 H215"/>
+                            <path d="M150 80 V105"/>
+                        </g>
+
+                        <g fill="#59466C" font-size="28"
+                            font-weight="bold" text-anchor="middle">
+
+                            <text x="150" y="74">N</text>
+                            <text x="65" y="74">H</text>
+                            <text x="235" y="74">H</text>
+                            <text x="150" y="132">H</text>
+
+                        </g>
+
+                        <g fill="#806A92">
+                            <circle cx="144" cy="30" r="4"/>
+                            <circle cx="156" cy="30" r="4"/>
+                        </g>
+
+                    </svg>
+
+                </div>
+
+                <div class="lewis-answer">
+                    3 bonds + 1 lone pair on nitrogen
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+            <img src="../assets/milli.svg" alt="Milli">
+            <div>
+                <h2>Common Mistakes</h2>
+                <p>Milli's tips!</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">1</span>
+            <div>
+                <h4>Using the wrong electron count</h4>
+                <p>Always count the total valence electrons first.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">2</span>
+            <div>
+                <h4>Putting hydrogen in the center</h4>
+                <p>Hydrogen only forms one bond.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">3</span>
+            <div>
+                <h4>Forgetting lone pairs</h4>
+                <p>Include all remaining valence electrons.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">4</span>
+            <div>
+                <h4>Forgetting ion charges</h4>
+                <p>Add electrons for negative charges and subtract electrons for positive charges.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">LEWIS DIAGRAMS</p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/lewis-diagrams-lab.js"></script>
+<script src="../questions/lewis-diagrams-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

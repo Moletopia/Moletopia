@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Mass Spectroscopy | Moletopia</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <a href="../worlds/atomic.html" class="back-link">
+        ← Back to Atomic Island
+    </a>
+    <section class="unit-banner">
+        <p>ATOMIC ISLAND · TOPIC 1.2</p>
+        <h1>Mass Spectroscopy of Elements</h1>
+        <p>
+            Discover how isotopes reveal
+            the atomic mass of elements.
+        </p>
+    </section>
+    <nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+   <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+    <section class="lesson-card" id="learn">
+    <h2>What are isotopes?</h2>
+    <p>
+        Isotopes are atoms of the same element
+        that have the same number of protons
+        but different numbers of neutrons.
+    </p>
+    <p>
+        Because they have different numbers of
+        neutrons, isotopes have different masses.
+    </p>
+    <div class="formula">
+        Mass number = Protons + Neutrons
+    </div>
+</section>
+<section class="lesson-card molar-mass">
+    <h2>What is mass spectrometry?</h2>
+    <p>
+        Mass spectrometry is a technique used
+        to identify isotopes and determine their
+        relative abundances.
+    </p>
+    <p>
+        Atoms are converted into ions and separated
+        based on their mass-to-charge ratios (m/z).
+    </p>
+    <p>
+        The resulting graph is called a mass spectrum.
+    </p>
+</section>
+<section class="lesson-card particles">
+    <h2>Reading a mass spectrum</h2>
+    <p>
+        Each peak represents ions with a particular
+        mass-to-charge ratio.
+    </p>
+    <p>
+        <strong>X-axis:</strong> Mass-to-charge ratio (m/z).
+    </p>
+    <p>
+        <strong>Y-axis:</strong> Relative abundance
+        or intensity.
+    </p>
+    <p>
+        Taller peaks represent greater relative
+        abundance.
+    </p>
+</section>
+<section class="lesson-card conversions">
+    <h2>Average atomic mass</h2>
+    <p>
+        The atomic mass on the periodic table is
+        a weighted average of an element's
+        naturally occurring isotopes.
+    </p>
+    <div class="formula">
+        Average atomic mass = Σ(Isotope mass × Fractional abundance)
+    </div>
+    <p>
+        Remember to divide percentage abundances
+        by 100 before calculating.
+    </p>
+</section>
+<section class="mole-lab" id="lab">
+    <h2>Isotope Lab</h2>
+    <p class="lab-subtitle">
+        Explore how isotope abundance affects atomic mass.
+    </p>
+    <div class="lab-panel">
+        <div class="spectrum-graph">
+            <div class="spectrum-axis">
+                <span>100%</span>
+                <span>75%</span>
+                <span>50%</span>
+                <span>25%</span>
+                <span>0%</span>
+            </div>
+            <div class="spectrum-plot">
+                <div class="isotope-column">
+                    <div id="bar35" class="isotope-bar">
+                        <span id="peak35">75.8%</span>
+                    </div>
+                </div>
+                <div class="isotope-column">
+                    <div id="bar37" class="isotope-bar">
+                        <span id="peak37">24.2%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="spectrum-labels">
+            <span>35</span>
+            <span>37</span>
+        </div>
+        <p class="axis-label">
+            Mass-to-charge ratio (m/z)
+        </p>
+        <div class="lab-values">
+            <div class="mass-box">
+                <p>Chlorine-35</p>
+                <h2 id="abundance35">75.8%</h2>
+                <p>34.969 amu</p>
+            </div>
+            <div class="amount-box">
+                <p>Chlorine-37</p>
+                <h2 id="abundance37">24.2%</h2>
+                <p>36.966 amu</p>
+            </div>
+        </div>
+        <label for="isotope-slider">
+            Adjust chlorine-35 abundance
+        </label>
+        <input type="range"
+               id="isotope-slider"
+               min="0"
+               max="100"
+               step="0.1"
+               value="75.8">
+        <div class="isotope-result">
+            <p>AVERAGE ATOMIC MASS</p>
+            <h2 id="atomic-mass">35.452 amu</h2>
+        </div>
+        <p class="calculation-label">CALCULATION</p>
+        <p id="isotope-calculation">
+            (34.969 × 0.758) + (36.966 × 0.242)
+        </p>
+        <button id="reset-isotopes">
+            Reset natural abundance
+        </button>
+    </div>
+</section>
+<section class="worked-example" id="examples">
+    <div class="example-panel compact-example">
+        <p class="example-label">WORKED EXAMPLE 01</p>
+        <h2>Calculating average atomic mass</h2>
+        <p>
+            Calculate the average atomic mass of copper
+            using the following isotope data.
+        </p>
+        <div class="given-values">
+            <div class="given-mass">
+                <p>Copper-63</p>
+                <h3>62.93 amu</h3>
+                <p>69.15% abundance</p>
+            </div>
+            <div class="given-molar-mass">
+                <p>Copper-65</p>
+                <h3>64.93 amu</h3>
+                <p>30.85% abundance</p>
+            </div>
+        </div>
+        <h4>Convert percentages to decimals</h4>
+        <p>
+            Divide each percentage by 100, or move
+            the decimal point two places to the left.
+        </p>
+        <div class="equation">
+            <span class="fraction">
+                <span>69.15</span>
+                <span>100</span>
+            </span>
+            <span>= 0.6915</span>
+        </div>
+        <div class="equation">
+            <span class="fraction">
+                <span>30.85</span>
+                <span>100</span>
+            </span>
+            <span>= 0.3085</span>
+        </div>
+        <p class="equation-note">
+            Remember: fractional abundances should add up to 1.
+        </p>
+        <h4>Calculate the weighted average</h4>
+        <div class="equation">
+            (62.93 × 0.6915) + (64.93 × 0.3085)
+        </div>
+        <hr>
+        <div class="compact-answer">
+            <div>
+                <p class="answer-label">FINAL ANSWER</p>
+                <h2>63.55 amu</h2>
+                <p>Average atomic mass of copper</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="worked-example">
+    <div class="example-panel compact-example">
+        <p class="example-label">WORKED EXAMPLE 02</p>
+        <h2>Finding unknown abundance</h2>
+        <p>
+            Boron has an average atomic mass of 10.81 amu.
+            Determine the percent abundance of each isotope
+            using the simplified masses below.
+        </p>
+        <div class="given-values">
+            <div class="given-mass">
+                <p>Boron-10</p>
+                <h3>10.00 amu</h3>
+                <p>Abundance = x</p>
+            </div>
+            <div class="given-molar-mass">
+                <p>Boron-11</p>
+                <h3>11.00 amu</h3>
+                <p>Abundance = 1 − x</p>
+            </div>
+        </div>
+        <div class="example-step">
+            <span class="step-number">1</span>
+            <div>
+                <h4>Define your variables</h4>
+                <p>
+                    Fractional abundances must add up to 1.
+                    If one isotope has an abundance of x,
+                    the other must be 1 − x.
+                </p>
+            </div>
+        </div>
+        <div class="example-step">
+            <span class="step-number">2</span>
+            <div>
+                <h4>Set up the weighted average</h4>
+                <div class="equation">
+                    10.81 = 10.00x + 11.00(1 − x)
+                </div>
+            </div>
+        </div>
+        <div class="example-step">
+            <span class="step-number">3</span>
+            <div>
+                <h4>Solve for x</h4>
+                <div class="formula">
+                    10.81 = 10.00x + 11.00 − 11.00x
+                    <br><br>
+                    10.81 = 11.00 − x
+                    <br><br>
+                    x = 0.19
+                </div>
+            </div>
+        </div>
+        <div class="example-step">
+            <span class="step-number">4</span>
+            <div>
+                <h4>Convert to percentages</h4>
+                <p>Multiply the fractional abundance by 100.</p>
+                <div class="equation">
+                    0.19 × 100 = 19%
+                </div>
+                <div class="equation">
+                    100% − 19% = 81%
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="answer-label">FINAL ANSWER</p>
+        <div class="given-values">
+            <div class="given-mass">
+                <p>Boron-10</p>
+                <h3>19%</h3>
+            </div>
+            <div class="given-molar-mass">
+                <p>Boron-11</p>
+                <h3>81%</h3>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="common-mistakes" id="tips">
+    <div class="mistakes-header">
+        <img src="../assets/milli.svg" alt="Milli">
+        <div>
+            <h2>Common mistakes</h2>
+            <p>Milli's tips to help you avoid common errors!</p>
+        </div>
+    </div>
+    <div class="mistake">
+        <span class="mistake-number">1</span>
+        <div>
+            <h4>Forgetting to convert percentages</h4>
+            <p>
+                Always divide percent abundances by 100
+                before calculating average atomic mass.
+            </p>
+        </div>
+    </div>
+    <div class="mistake">
+        <span class="mistake-number">2</span>
+        <div>
+            <h4>Using a simple average</h4>
+            <p>
+                Isotopes have different abundances.
+                Multiply each isotope's mass by its
+                fractional abundance before adding.
+            </p>
+        </div>
+    </div>
+    <div class="mistake">
+        <span class="mistake-number">3</span>
+        <div>
+            <h4>Confusing peak height with isotope mass</h4>
+            <p>
+                The horizontal axis represents
+                mass-to-charge ratio. Peak height
+                represents relative abundance or intensity.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">MASS SPECTROSCOPY</p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+        <button class="answer-option">
+            <span class="answer-letter">A</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span>
+            <span></span>
+        </button>
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>Check answer</button>
+
+</section>
+
+<script src="../js/labs/isotope-lab.js"></script>
+<script src="../questions/spectroscopy-questions.js"></script>
+<script src="../js/practice.js"></script>

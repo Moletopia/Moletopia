@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photoelectric Effect | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/photoelectric-effect.css">
+</head>
+
+<body class="photoelectric-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.12</p>
+
+            <h1>Photoelectric Effect</h1>
+
+            <p>Explore how photons transfer energy to electrons.</p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card photoelectric-intro" id="learn">
+
+        <h2>What Is the Photoelectric Effect?</h2>
+
+        <p>
+            The photoelectric effect occurs when light
+            with sufficient photon energy strikes a material
+            and ejects electrons.
+        </p>
+
+        <div class="photoelectric-white">
+
+            <svg id="photoelectric-intro-model"
+                viewBox="0 0 320 190"
+                class="photoelectric-model">
+            </svg>
+
+            <p>
+                When a photon transfers sufficient energy
+                to an electron, the electron can escape
+                from the surface of the metal.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- THRESHOLD FREQUENCY -->
+
+    <section class="lesson-card">
+
+        <h2>Threshold Frequency</h2>
+
+        <p>
+            Threshold frequency is the minimum frequency
+            of radiation required to eject an electron
+            from a material.
+        </p>
+
+        <div class="photoelectric-grid">
+
+            <div class="photoelectric-pink">
+
+                <h3>Below Threshold Frequency</h3>
+
+                <svg id="below-threshold-model"
+                    viewBox="0 0 320 190"
+                    class="photoelectric-model">
+                </svg>
+
+                <p>
+                    The photon does not have enough energy
+                    to remove an electron.
+                </p>
+
+                <strong>No electron is ejected.</strong>
+
+            </div>
+
+            <div class="photoelectric-mint">
+
+                <h3>Above Threshold Frequency</h3>
+
+                <svg id="above-threshold-model"
+                    viewBox="0 0 320 190"
+                    class="photoelectric-model">
+                </svg>
+
+                <p>
+                    The photon has enough energy
+                    to remove an electron.
+                </p>
+
+                <strong>An electron can be ejected.</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PHOTON ENERGY -->
+
+    <section class="lesson-card photoelectric-energy">
+
+        <h2>Photon Energy</h2>
+
+        <p>
+            The energy of a photon is directly proportional
+            to its frequency and inversely proportional
+            to its wavelength.
+        </p>
+
+        <div class="photoelectric-equation">
+
+            <span>E = hν =</span>
+
+            <span class="photoelectric-fraction">
+
+                <span>hc</span>
+
+                <span>λ</span>
+
+            </span>
+
+        </div>
+
+        <div class="photoelectric-grid">
+
+            <div class="photoelectric-white">
+
+                <h3>Planck's Constant (h)</h3>
+
+                <p>6.626 × 10⁻³⁴ J·s</p>
+
+            </div>
+
+            <div class="photoelectric-white">
+
+                <h3>Speed of Light (c)</h3>
+
+                <p>3.00 × 10⁸ m/s</p>
+
+            </div>
+
+            <div class="photoelectric-white">
+
+                <h3>Frequency (ν)</h3>
+
+                <p>Hz or s⁻¹</p>
+
+            </div>
+
+            <div class="photoelectric-white">
+
+                <h3>Wavelength (λ)</h3>
+
+                <p>Meters (m)</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WORK FUNCTION -->
+
+    <section class="lesson-card">
+
+        <h2>Work Function and Kinetic Energy</h2>
+
+        <p>
+            The work function (φ) is the minimum energy
+            required to remove an electron from a material.
+        </p>
+
+        <p>
+            If the photon energy exceeds the work function,
+            the excess energy can become kinetic energy
+            of the emitted electron.
+        </p>
+
+        <div class="photoelectric-equation">
+
+            <span>KE<sub>max</sub> = hν − φ</span>
+
+        </div>
+
+        <div class="photoelectric-grid">
+
+            <div class="photoelectric-lavender">
+
+                <h3>hν</h3>
+
+                <p>Energy of the incoming photon.</p>
+
+            </div>
+
+            <div class="photoelectric-pink">
+
+                <h3>φ</h3>
+
+                <p>Minimum energy required to remove an electron.</p>
+
+            </div>
+
+        </div>
+
+        <div class="photoelectric-mint">
+
+            <h3>KE<sub>max</sub></h3>
+
+            <p>
+                Maximum kinetic energy of the
+                ejected electron.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PHOTOELECTRIC LAB -->
+
+    <section class="lesson-card photoelectric-lab" id="lab">
+
+        <h2>Photoelectric Effect Lab</h2>
+
+        <p>
+            Adjust the wavelength and intensity of light
+            striking a hypothetical metal.
+        </p>
+
+        <div class="photoelectric-white">
+
+            <div class="photoelectric-lab-layout">
+
+                <div class="photoelectric-controls">
+
+                    <div class="photoelectric-slider-label">
+
+                        <label for="photo-wavelength">
+                            Wavelength
+                        </label>
+
+                        <strong id="photo-wavelength-value">
+                            400 nm
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="photo-wavelength"
+                        min="250"
+                        max="750"
+                        step="5"
+                        value="400">
+
+                    <div class="photoelectric-range">
+
+                        <span>250 nm</span>
+
+                        <span>750 nm</span>
+
+                    </div>
+
+                    <div class="photoelectric-slider-label">
+
+                        <label for="photo-intensity">
+                            Relative Intensity
+                        </label>
+
+                        <strong id="photo-intensity-value">
+                            60%
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="photo-intensity"
+                        min="1"
+                        max="5"
+                        step="1"
+                        value="3">
+
+                    <div class="photoelectric-range">
+
+                        <span>Low</span>
+
+                        <span>High</span>
+
+                    </div>
+
+                    <div class="photoelectric-lavender photo-result">
+
+                        <p>PHOTON ENERGY</p>
+
+                        <h3 id="photo-photon-energy">
+                            4.97 × 10⁻¹⁹ J
+                        </h3>
+
+                    </div>
+
+                    <div class="photoelectric-blue photo-result">
+
+                        <p>WORK FUNCTION</p>
+
+                        <h3>4.00 × 10⁻¹⁹ J</h3>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <svg id="photoelectric-explorer"
+                        viewBox="0 0 320 190"
+                        class="photoelectric-model">
+                    </svg>
+
+                    <div class="emission-display">
+
+                        <p>Relative Electron Emission</p>
+
+                        <div id="emission-particles"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="photoelectric-observation"
+                id="photoelectric-observation"
+                aria-live="polite">
+
+                <h3 id="photo-emission-status">
+                    Electron Ejection
+                </h3>
+
+                <p id="photo-kinetic-energy">
+                    Maximum kinetic energy: 9.70 × 10⁻²⁰ J
+                </p>
+
+            </div>
+
+            <p class="photoelectric-note">
+
+                The model illustrates relative emission
+                at each selected wavelength, rather than
+                an exact experimental electron count.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FREQUENCY VS INTENSITY -->
+
+    <section class="lesson-card">
+
+        <h2>Frequency vs. Intensity</h2>
+
+        <div class="photoelectric-grid">
+
+            <div class="photoelectric-lavender">
+
+                <h3>Increasing Frequency</h3>
+
+                <p>
+                    Increases photon energy.
+                </p>
+
+                <p>
+                    If electrons are emitted, their
+                    maximum kinetic energy increases.
+                </p>
+
+            </div>
+
+            <div class="photoelectric-mint">
+
+                <h3>Increasing Intensity</h3>
+
+                <p>
+                    At a constant frequency, more photons
+                    arrive per second.
+                </p>
+
+                <p>
+                    More electrons can be emitted if the
+                    threshold frequency is met.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="photoelectric-reminder">
+
+            Increasing light intensity does not increase
+            the energy of individual photons when
+            frequency remains constant.
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="photoelectric-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Calculating Photon Energy</h3>
+
+            <p>
+                Calculate the energy of a photon with
+                a wavelength of 400. nm.
+            </p>
+
+            <h3>Step 1: Convert the Wavelength</h3>
+
+            <div class="photoelectric-equation">
+
+                400. nm = 4.00 × 10⁻⁷ m
+
+            </div>
+
+            <h3>Step 2: Calculate Photon Energy</h3>
+
+            <div class="photoelectric-equation">
+
+                <span>E =</span>
+
+                <span class="photoelectric-fraction">
+
+                    <span>
+                        (6.626 × 10⁻³⁴)(3.00 × 10⁸)
+                    </span>
+
+                    <span>4.00 × 10⁻⁷</span>
+
+                </span>
+
+            </div>
+
+            <div class="photoelectric-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>4.97 × 10⁻¹⁹ J</h2>
+
+            </div>
+
+        </div>
+
+        <div class="photoelectric-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Calculating Electron Kinetic Energy</h3>
+
+            <p>
+                A photon with an energy of 6.00 × 10⁻¹⁹ J
+                strikes a metal with a work function of
+                4.00 × 10⁻¹⁹ J.
+            </p>
+
+            <p>
+                Calculate the maximum kinetic energy
+                of an ejected electron.
+            </p>
+
+            <div class="photoelectric-grid">
+
+                <div class="photoelectric-lavender">
+
+                    <p>Photon Energy</p>
+
+                    <h3>6.00 × 10⁻¹⁹ J</h3>
+
+                </div>
+
+                <div class="photoelectric-blue">
+
+                    <p>Work Function</p>
+
+                    <h3>4.00 × 10⁻¹⁹ J</h3>
+
+                </div>
+
+            </div>
+
+            <h3>Step 1: Compare the Energies</h3>
+
+            <p>
+                Photon energy is greater than the
+                work function, so an electron can be ejected.
+            </p>
+
+            <h3>Step 2: Calculate Maximum Kinetic Energy</h3>
+
+            <div class="photoelectric-equation">
+
+                <span>
+
+                    KE<sub>max</sub> =
+                    (6.00 × 10⁻¹⁹) − (4.00 × 10⁻¹⁹)
+
+                </span>
+
+            </div>
+
+            <div class="photoelectric-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>2.00 × 10⁻¹⁹ J</h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Common Mistakes</h2>
+
+                <p>Milli's tips!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Confusing intensity with photon energy</h4>
+
+                <p>
+                    Photon energy depends on frequency,
+                    not light intensity.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Ignoring the threshold frequency</h4>
+
+                <p>
+                    Below the threshold frequency,
+                    increasing intensity does not cause
+                    electron emission in the standard
+                    single-photon photoelectric effect.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Forgetting the work function</h4>
+
+                <p>
+                    Photon energy must first overcome
+                    the work function before an electron
+                    can gain kinetic energy outside the surface.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            PHOTOELECTRIC EFFECT
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/photoelectric-lab.js"></script>
+<script src="../questions/photoelectric-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

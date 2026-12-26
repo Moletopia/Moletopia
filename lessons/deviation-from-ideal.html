@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Deviation from Ideal Gas Law | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/deviation-from-ideal.css">
+</head>
+
+<body class="real-gas-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+        <div>
+            <p>TOPIC 3.6</p>
+            <h1>Deviation from Ideal Gas Law</h1>
+            <p>Discover why real gases do not always behave ideally.</p>
+        </div>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card real-gas-intro" id="learn">
+
+        <h2>Ideal Gases vs. Real Gases</h2>
+
+        <p>
+            The ideal gas law assumes that gas particles
+            have negligible volume and do not experience
+            intermolecular attractions.
+        </p>
+
+        <p>
+            Real gases do not always follow these assumptions.
+        </p>
+
+        <div class="real-gas-grid">
+
+            <div class="real-gas-white">
+
+                <h3>Ideal Gas</h3>
+
+                <svg id="ideal-model"
+                    viewBox="0 0 300 180"
+                    class="real-gas-model">
+                </svg>
+
+                <p>Minimal particle volume.</p>
+                <p>No intermolecular attractions.</p>
+
+            </div>
+
+            <div class="real-gas-white">
+
+                <h3>Real Gas</h3>
+
+                <svg id="real-model"
+                    viewBox="0 0 300 180"
+                    class="real-gas-model">
+                </svg>
+
+                <p>Particles occupy volume.</p>
+                <p>Intermolecular forces are present.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card real-gas-conditions">
+
+        <h2>When Do Real Gases Deviate?</h2>
+
+        <div class="real-gas-lavender">
+
+            <h3>Low Temperature</h3>
+
+            <p>
+                At lower temperatures, gas particles have
+                lower average kinetic energy, making
+                intermolecular attractions more significant.
+            </p>
+
+            <p>
+                These attractions can cause the measured
+                pressure to be lower than the pressure
+                predicted by the ideal gas law.
+            </p>
+
+        </div>
+
+        <div class="real-gas-pink">
+
+            <h3>High Pressure</h3>
+
+            <p>
+                At high pressures, gas particles are closer
+                together, making their individual volumes
+                and intermolecular forces more significant.
+            </p>
+
+            <p>
+                At very high pressures, the volume occupied
+                by particles can cause the measured pressure
+                to be higher than predicted.
+            </p>
+
+        </div>
+
+        <div class="real-gas-mint">
+
+            <h3>Ideal Conditions</h3>
+
+            <p>
+                Gases behave most ideally at high temperatures
+                and low pressures because the effects of
+                intermolecular attractions and particle volume
+                become less significant.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- LAB -->
+
+    <section class="lesson-card real-gas-lab" id="lab">
+
+        <h2>Real Gas Explorer</h2>
+
+        <p>
+            Select a condition to explore how gas particles behave.
+        </p>
+
+        <div class="real-gas-white">
+
+            <div class="gas-condition-buttons">
+
+                <button class="gas-condition active"
+                    data-condition="ideal">
+                    Ideal Conditions
+                </button>
+
+                <button class="gas-condition"
+                    data-condition="cold">
+                    Low Temperature
+                </button>
+
+                <button class="gas-condition"
+                    data-condition="pressure">
+                    High Pressure
+                </button>
+
+            </div>
+
+            <svg id="gas-explorer"
+                viewBox="0 0 300 180"
+                class="real-gas-model">
+            </svg>
+
+            <div class="gas-observation" aria-live="polite">
+
+                <h3 id="gas-observation-title">
+                    Nearly Ideal Behavior
+                </h3>
+
+                <p id="gas-observation-text">
+                    High temperature and low pressure
+                    make deviations less significant.
+                </p>
+
+            </div>
+
+            <p class="gas-model-note">
+                Particle models are simplified and not drawn to scale.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="gas-worked-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Comparing Real Gases</h3>
+
+            <p>
+                Which gas behaves more ideally at the same
+                temperature and pressure: He or NH<sub>3</sub>?
+            </p>
+
+            <div class="real-gas-grid">
+
+                <div class="real-gas-lavender gas-comparison">
+                    <h2>He</h2>
+                    <p>London dispersion forces</p>
+                    <strong>Weaker attractions</strong>
+                </div>
+
+                <div class="real-gas-pink gas-comparison">
+                    <h2>NH<sub>3</sub></h2>
+                    <p>Hydrogen bonding</p>
+                    <strong>Stronger attractions</strong>
+                </div>
+
+            </div>
+
+            <h3>Explanation</h3>
+
+            <p>
+                Helium has weaker intermolecular attractions
+                and smaller particles than ammonia.
+                Therefore, helium generally behaves more ideally.
+            </p>
+
+            <div class="real-gas-final">
+                FINAL ANSWER
+                <h2>He</h2>
+            </div>
+
+        </div>
+
+        <div class="gas-worked-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Explaining Pressure Differences</h3>
+
+            <p>
+                A real gas at low temperature has a measured
+                pressure lower than the pressure predicted
+                by the ideal gas law. Explain why.
+            </p>
+
+            <div class="real-gas-lavender">
+
+                <h3>Step 1: Consider Temperature</h3>
+
+                <p>
+                    At lower temperatures, particles have
+                    lower average kinetic energy.
+                </p>
+
+            </div>
+
+            <div class="real-gas-lavender">
+
+                <h3>Step 2: Consider Intermolecular Attractions</h3>
+
+                <p>
+                    Attractive forces between particles
+                    become more significant.
+                </p>
+
+            </div>
+
+            <div class="real-gas-final">
+
+                <strong>Final Answer</strong>
+
+                <p>
+                    Intermolecular attractions reduce the
+                    force exerted by gas particles on the
+                    container walls, resulting in a lower
+                    measured pressure.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Common Mistakes</h2>
+                <p>Milli's tips!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Confusing ideal conditions</h4>
+                <p>
+                    High temperature and low pressure
+                    favor ideal gas behavior.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Ignoring intermolecular forces</h4>
+                <p>
+                    Stronger attractions generally cause
+                    greater deviations from ideal behavior
+                    when attractions are important.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Assuming pressure is always lower</h4>
+                <p>
+                    At very high pressures, finite particle
+                    volume can cause higher measured pressure.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            DEVIATION FROM IDEAL GAS LAW
+        </p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/real-gas-lab.js"></script>
+<script src="../questions/real-gas-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

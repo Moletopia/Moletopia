@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Beer-Lambert Law | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/beer-lambert-law.css">
+</head>
+
+<body class="beer-law-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.13</p>
+
+            <h1>Beer-Lambert Law</h1>
+
+            <p>
+                Explore the relationship between
+                concentration and absorbance.
+            </p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card absorbance-intro" id="learn">
+
+        <h2>What Is Absorbance?</h2>
+
+        <p>
+            Absorbance is a logarithmic measure of how
+            much light is absorbed by a sample.
+        </p>
+
+        <p>
+            When light passes through a solution,
+            some light may be absorbed while
+            the remaining light is transmitted.
+        </p>
+
+        <div class="beer-white">
+
+            <svg id="absorbance-intro-model"
+                viewBox="0 0 320 175"
+                class="absorbance-model">
+            </svg>
+
+            <div class="beer-grid">
+
+                <div class="beer-lavender">
+
+                    <h3>Absorbance</h3>
+
+                    <p>
+                        A measure of the light absorbed
+                        by a sample.
+                    </p>
+
+                </div>
+
+                <div class="beer-mint">
+
+                    <h3>Transmittance</h3>
+
+                    <p>
+                        The fraction of incident light
+                        that passes through a sample.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONCENTRATION -->
+
+    <section class="lesson-card">
+
+        <h2>Concentration and Absorbance</h2>
+
+        <p>
+            At a constant wavelength and path length,
+            increasing the concentration of an absorbing
+            solute increases absorbance.
+        </p>
+
+        <div class="beer-grid">
+
+            <div class="beer-model-box">
+
+                <svg id="dilute-absorbance-model"
+                    viewBox="0 0 160 175"
+                    class="cuvette-model">
+                </svg>
+
+                <h3>Dilute Solution</h3>
+
+                <p>Lower absorbance</p>
+
+            </div>
+
+            <div class="beer-model-box">
+
+                <svg id="concentrated-absorbance-model"
+                    viewBox="0 0 160 175"
+                    class="cuvette-model">
+                </svg>
+
+                <h3>Concentrated Solution</h3>
+
+                <p>Higher absorbance</p>
+
+            </div>
+
+        </div>
+
+        <div class="beer-reminder">
+
+            More absorbing particles are present
+            per unit volume in a concentrated solution.
+
+        </div>
+
+    </section>
+
+    <!-- BEER-LAMBERT EQUATION -->
+
+    <section class="lesson-card beer-equation-section">
+
+        <h2>Beer-Lambert Law</h2>
+
+        <p>
+            Absorbance is directly proportional to
+            concentration and path length at a
+            constant wavelength.
+        </p>
+
+        <div class="beer-equation">
+
+            A = εbc
+
+        </div>
+
+        <div class="beer-grid">
+
+            <div class="beer-white equation-variable">
+
+                <h2>A</h2>
+
+                <h3>Absorbance</h3>
+
+                <p>Unitless</p>
+
+            </div>
+
+            <div class="beer-white equation-variable">
+
+                <h2>ε</h2>
+
+                <h3>Molar Absorptivity</h3>
+
+                <p>L·mol⁻¹·cm⁻¹</p>
+
+            </div>
+
+            <div class="beer-white equation-variable">
+
+                <h2>b</h2>
+
+                <h3>Path Length</h3>
+
+                <p>cm</p>
+
+            </div>
+
+            <div class="beer-white equation-variable">
+
+                <h2>c</h2>
+
+                <h3>Concentration</h3>
+
+                <p>mol/L</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            The AP Chemistry equation sheet uses
+            A = abc, where a represents molar absorptivity.
+        </p>
+
+    </section>
+
+    <!-- PATH LENGTH -->
+
+    <section class="lesson-card">
+
+        <h2>Factors Affecting Absorbance</h2>
+
+        <div class="beer-lavender factor-card">
+
+            <h3>Concentration</h3>
+
+            <p>
+                Increasing concentration increases
+                the number of absorbing particles
+                per unit volume.
+            </p>
+
+        </div>
+
+        <div class="beer-blue factor-card">
+
+            <h3>Path Length</h3>
+
+            <p>
+                Increasing path length increases the
+                distance light travels through the solution,
+                resulting in greater absorbance.
+            </p>
+
+        </div>
+
+        <div class="beer-pink factor-card">
+
+            <h3>Molar Absorptivity</h3>
+
+            <p>
+                Molar absorptivity describes how strongly
+                a substance absorbs light at a
+                particular wavelength.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ABSORBANCE LAB -->
+
+    <section class="lesson-card absorbance-lab" id="lab">
+
+        <h2>Absorbance Lab</h2>
+
+        <p>
+            Adjust the concentration and path length
+            to observe changes in absorbance and transmittance.
+        </p>
+
+        <div class="beer-white">
+
+            <div class="absorbance-lab-layout">
+
+                <div class="absorbance-controls">
+
+                    <div class="absorbance-slider-label">
+
+                        <label for="absorbance-concentration">
+                            Concentration
+                        </label>
+
+                        <strong id="absorbance-concentration-value">
+                            0.005 M
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="absorbance-concentration"
+                        min="0"
+                        max="0.010"
+                        step="0.001"
+                        value="0.005">
+
+                    <div class="absorbance-range">
+
+                        <span>0.000 M</span>
+
+                        <span>0.010 M</span>
+
+                    </div>
+
+                    <div class="absorbance-slider-label">
+
+                        <label for="absorbance-path">
+                            Path Length
+                        </label>
+
+                        <strong id="absorbance-path-value">
+                            1.0 cm
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="absorbance-path"
+                        min="0.5"
+                        max="2"
+                        step="0.5"
+                        value="1">
+
+                    <div class="absorbance-range">
+
+                        <span>0.5 cm</span>
+
+                        <span>2.0 cm</span>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <svg id="absorbance-explorer"
+                        viewBox="0 0 320 175"
+                        class="absorbance-model">
+                    </svg>
+
+                </div>
+
+            </div>
+
+            <div class="beer-grid">
+
+                <div class="beer-lavender absorbance-result">
+
+                    <p>ABSORBANCE</p>
+
+                    <h2 id="absorbance-result">
+                        0.50
+                    </h2>
+
+                </div>
+
+                <div class="beer-mint absorbance-result">
+
+                    <p>TRANSMITTANCE</p>
+
+                    <h2 id="transmittance-result">
+                        31.6%
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div class="beer-equation"
+                id="absorbance-calculation">
+
+                A = (100)(1.0)(0.005)
+
+            </div>
+
+            <p class="beer-note">
+
+                Molar absorptivity is held constant
+                at 100 L·mol⁻¹·cm⁻¹.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CALIBRATION CURVES -->
+
+    <section class="lesson-card calibration-section">
+
+        <h2>Calibration Curves</h2>
+
+        <p>
+            A calibration curve shows the relationship
+            between known concentrations and
+            their measured absorbances.
+        </p>
+
+        <p>
+            It can be used to determine the
+            concentration of an unknown solution.
+        </p>
+
+        <div class="beer-white">
+
+            <svg id="beer-calibration-graph"
+                viewBox="0 0 340 255"
+                role="img"
+                aria-label="Calibration curve showing absorbance increasing linearly with concentration">
+            </svg>
+
+            <div class="beer-reminder">
+
+                An absorbance of 0.60 corresponds to a
+                concentration of 0.006 M on this example curve.
+
+            </div>
+
+        </div>
+
+        <div class="beer-grid">
+
+            <div class="beer-lavender">
+
+                <h3>X-Axis</h3>
+
+                <p>Concentration (M)</p>
+
+            </div>
+
+            <div class="beer-mint">
+
+                <h3>Y-Axis</h3>
+
+                <p>Absorbance</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            The slope of an ideal calibration curve
+            equals the product of molar absorptivity
+            and path length (εb).
+        </p>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="beer-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Calculating Absorbance</h3>
+
+            <p>
+                A 0.0050 M solution has a molar absorptivity
+                of 100. L·mol⁻¹·cm⁻¹ and a path length of
+                1.00 cm. Calculate its absorbance.
+            </p>
+
+            <h3>Step 1: Identify the Given Values</h3>
+
+            <div class="beer-grid">
+
+                <div class="beer-lavender">
+
+                    <p>Concentration</p>
+
+                    <h3>0.0050 M</h3>
+
+                </div>
+
+                <div class="beer-mint">
+
+                    <p>Path length</p>
+
+                    <h3>1.00 cm</h3>
+
+                </div>
+
+            </div>
+
+            <div class="beer-blue">
+
+                <p>Molar absorptivity</p>
+
+                <h3>100. L·mol⁻¹·cm⁻¹</h3>
+
+            </div>
+
+            <h3>Step 2: Substitute the Values</h3>
+
+            <div class="beer-equation">
+
+                A = (100.)(1.00)(0.0050)
+
+            </div>
+
+            <div class="beer-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>0.50</h2>
+
+            </div>
+
+        </div>
+
+        <div class="beer-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Determining an Unknown Concentration</h3>
+
+            <p>
+                A solution has an absorbance of 0.750,
+                a molar absorptivity of 150. L·mol⁻¹·cm⁻¹,
+                and a path length of 1.00 cm.
+                Determine its concentration.
+            </p>
+
+            <h3>Step 1: Rearrange the Equation</h3>
+
+            <div class="beer-equation">
+
+                <strong>c =</strong>
+
+                <span class="beer-fraction">
+
+                    <span>A</span>
+
+                    <span>εb</span>
+
+                </span>
+
+            </div>
+
+            <h3>Step 2: Substitute the Values</h3>
+
+            <div class="beer-equation">
+
+                <strong>c =</strong>
+
+                <span class="beer-fraction">
+
+                    <span>0.750</span>
+
+                    <span>(150.)(1.00)</span>
+
+                </span>
+
+            </div>
+
+            <div class="beer-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>0.00500 M</h2>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Common Mistakes</h2>
+
+                <p>Milli's tips!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Confusing absorbance and transmittance</h4>
+
+                <p>
+                    As absorbance increases,
+                    transmittance decreases.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Adding units to absorbance</h4>
+
+                <p>Absorbance is unitless.</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Ignoring wavelength</h4>
+
+                <p>
+                    Molar absorptivity depends on wavelength.
+                    Measurements are often made at the
+                    wavelength of maximum absorbance
+                    for greater sensitivity.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            BEER-LAMBERT LAW
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/absorbance-lab.js"></script>
+<script src="../questions/beer-lambert-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

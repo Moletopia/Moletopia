@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solutions and Mixtures | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/solutions-mixtures.css">
+</head>
+
+<body class="solutions-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.7</p>
+            <h1>Solutions and Mixtures</h1>
+            <p>Explore concentration, molarity, and dilution.</p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card solutions-intro" id="learn">
+
+        <h2>What Is a Solution?</h2>
+
+        <p>
+            A solution is a homogeneous mixture in which
+            a solute is evenly distributed throughout a solvent.
+        </p>
+
+        <div class="solutions-grid">
+
+            <div class="solutions-lavender">
+
+                <h3>Solute</h3>
+
+                <p>The substance being dissolved.</p>
+
+                <strong>Example: Salt</strong>
+
+            </div>
+
+            <div class="solutions-white">
+
+                <h3>Solvent</h3>
+
+                <p>The substance in which the solute dissolves.</p>
+
+                <strong>Example: Water</strong>
+
+            </div>
+
+        </div>
+
+        <div class="solutions-white">
+
+            <h3>Types of Solutions</h3>
+
+            <p>
+                Solutions can exist as solids, liquids,
+                or gases.
+            </p>
+
+            <div class="solution-types">
+
+                <div>
+                    <strong>Solid</strong>
+                    <p>Brass</p>
+                </div>
+
+                <div>
+                    <strong>Liquid</strong>
+                    <p>Salt water</p>
+                </div>
+
+                <div>
+                    <strong>Gas</strong>
+                    <p>Air</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card">
+
+        <h2>Dilute vs. Concentrated</h2>
+
+        <p>
+            Concentration describes the amount of solute
+            present in a given amount of solution.
+        </p>
+
+        <div class="solutions-grid">
+
+            <div class="solution-model-box">
+
+                <svg id="dilute-model"
+                    class="solution-beaker"
+                    viewBox="0 0 240 210">
+                </svg>
+
+                <h3>Dilute</h3>
+
+                <p>Less solute per unit volume.</p>
+
+            </div>
+
+            <div class="solution-model-box">
+
+                <svg id="concentrated-model"
+                    class="solution-beaker"
+                    viewBox="0 0 240 210">
+                </svg>
+
+                <h3>Concentrated</h3>
+
+                <p>More solute per unit volume.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card solutions-molarity">
+
+        <h2>Molarity</h2>
+
+        <p>
+            Molarity is a measure of concentration defined
+            as the number of moles of solute per liter of solution.
+        </p>
+
+        <div class="solution-equation">
+
+            <strong>M =</strong>
+
+            <span class="solution-fraction">
+                <span>Moles of solute</span>
+                <span>Liters of solution</span>
+            </span>
+
+        </div>
+
+        <div class="solutions-grid">
+
+            <div class="solutions-white">
+                <h3>Moles of Solute</h3>
+                <p>Amount of dissolved substance (mol).</p>
+            </div>
+
+            <div class="solutions-white">
+                <h3>Volume of Solution</h3>
+                <p>Total volume of the solution (L).</p>
+            </div>
+
+        </div>
+
+        <p><strong>Units of molarity: mol/L or M</strong></p>
+
+    </section>
+
+    <!-- DILUTION -->
+
+    <section class="lesson-card solutions-dilution">
+
+        <h2>Dilution</h2>
+
+        <p>
+            Dilution is the process of decreasing the
+            concentration of a solution by adding more solvent.
+        </p>
+
+        <p>
+            The number of moles of solute remains constant,
+            while the volume of the solution increases.
+        </p>
+
+        <div class="solution-equation">
+    <span>M₁V₁ = M₂V₂</span>
+</div>
+
+        <div class="solutions-white">
+
+            <div class="solutions-grid">
+
+                <div class="solution-model-box">
+
+                    <svg id="dilution-before"
+                        class="solution-beaker"
+                        viewBox="0 0 240 210">
+                    </svg>
+
+                    <h3>Before Dilution</h3>
+
+                    <strong>2.00 M</strong>
+
+                    <p>0.50 L</p>
+
+                </div>
+
+                <div class="solution-model-box">
+
+                    <svg id="dilution-after"
+                        class="solution-beaker"
+                        viewBox="0 0 240 210">
+                    </svg>
+
+                    <h3>After Dilution</h3>
+
+                    <strong>1.00 M</strong>
+
+                    <p>1.00 L</p>
+
+                </div>
+
+            </div>
+
+            <div class="solution-reminder">
+
+                Same moles of solute,
+                greater volume, lower molarity.
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONCENTRATION LAB -->
+
+    <section class="lesson-card solutions-lab" id="lab">
+
+        <h2>Concentration Lab</h2>
+
+        <p>
+            Adjust the number of moles and the solution volume
+            to observe changes in molarity.
+        </p>
+
+        <div class="solutions-white">
+
+            <div class="concentration-layout">
+
+                <div class="concentration-controls">
+
+                    <div class="solution-slider-label">
+                        <label for="solute-slider">
+                            Moles of solute
+                        </label>
+
+                        <strong id="solute-value">
+                            0.50 mol
+                        </strong>
+                    </div>
+
+                    <input type="range"
+                        id="solute-slider"
+                        min="0.1"
+                        max="1"
+                        step="0.1"
+                        value="0.5">
+
+                    <div class="solution-slider-range">
+                        <span>0.10 mol</span>
+                        <span>1.00 mol</span>
+                    </div>
+
+                    <div class="solution-slider-label">
+
+                        <label for="volume-slider">
+                            Solution volume
+                        </label>
+
+                        <strong id="solution-volume-value">
+                            1.00 L
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="volume-slider"
+                        min="0.5"
+                        max="2"
+                        step="0.1"
+                        value="1">
+
+                    <div class="solution-slider-range">
+                        <span>0.50 L</span>
+                        <span>2.00 L</span>
+                    </div>
+
+                    <div class="molarity-result"
+                        aria-live="polite">
+
+                        <p>MOLARITY</p>
+
+                        <h2 id="molarity-value">
+                            0.50 M
+                        </h2>
+
+                        <p id="molarity-calculation">
+                            0.50 mol ÷ 1.00 L
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="concentration-visual">
+
+                    <svg id="concentration-beaker"
+                        class="solution-beaker"
+                        viewBox="0 0 240 210">
+                    </svg>
+
+                    <p>Solution model</p>
+
+                </div>
+
+            </div>
+
+            <p class="solution-model-note">
+                The particles represent relative amounts
+                of solute, not individual molecules or ions.
+            </p>
+
+        </div>
+
+    </section>
+
+    
+
+    <!-- WORKED EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="solution-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Calculating Molarity</h3>
+
+            <p>
+                What is the molarity of a solution containing
+                0.750 mol of NaCl in 1.50 L of solution?
+            </p>
+
+            <h3>Step 1: Identify the Given Values</h3>
+
+            <div class="solutions-grid">
+
+                <div class="solutions-lavender">
+                    <p>Moles of solute</p>
+                    <h3>0.750 mol</h3>
+                </div>
+
+                <div class="solutions-mint">
+                    <p>Volume of solution</p>
+                    <h3>1.50 L</h3>
+                </div>
+
+            </div>
+
+            <h3>Step 2: Calculate Molarity</h3>
+
+            <div class="solution-equation">
+
+                M =
+
+                <span class="solution-fraction">
+                    <span>0.750 mol</span>
+                    <span>1.50 L</span>
+                </span>
+
+            </div>
+
+            <div class="solution-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>0.500 M</h2>
+
+            </div>
+
+        </div>
+
+        <div class="solution-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Calculating Dilution</h3>
+
+            <p>
+                A 25.0 mL sample of a 2.00 M solution
+                is diluted to a final volume of 100.0 mL.
+                What is the final concentration?
+            </p>
+
+            <h3>Step 1: Identify the Given Values</h3>
+
+            <div class="solutions-grid">
+
+                <div class="solutions-lavender">
+
+                    <p>Initial concentration</p>
+                    <strong>2.00 M</strong>
+
+                </div>
+
+                <div class="solutions-mint">
+
+                    <p>Initial volume</p>
+                    <strong>25.0 mL</strong>
+
+                </div>
+
+                <div class="solutions-blue">
+
+                    <p>Final volume</p>
+                    <strong>100.0 mL</strong>
+
+                </div>
+
+                <div class="solutions-pink">
+
+                    <p>Final concentration</p>
+                    <strong>Unknown</strong>
+
+                </div>
+
+            </div>
+
+            <h3>Step 2: Set Up the Equation</h3>
+
+            <div class="solution-equation">
+
+                (2.00 M)(25.0 mL) =
+                M<sub>2</sub>(100.0 mL)
+
+            </div>
+
+            <h3>Step 3: Solve for M<sub>2</sub></h3>
+
+            <div class="solution-equation">
+
+                M<sub>2</sub> =
+
+                <span class="solution-fraction">
+
+                    <span>(2.00 M)(25.0 mL)</span>
+                    <span>100.0 mL</span>
+
+                </span>
+
+            </div>
+
+            <div class="solution-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>0.500 M</h2>
+
+            </div>
+
+            <div class="solution-reminder">
+
+                Volume units do not need to be converted
+                to liters for the dilution equation,
+                as long as both volumes use the same units.
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Common Mistakes</h2>
+                <p>Milli's tips!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Forgetting to convert units</h4>
+
+                <p>
+                    Convert milliliters to liters before
+                    calculating molarity using moles
+                    divided by volume.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Using the solvent volume</h4>
+
+                <p>
+                    Molarity uses the total volume of
+                    the solution, not just the solvent.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Changing the moles during dilution</h4>
+
+                <p>
+                    Adding solvent decreases concentration
+                    without changing the number of moles
+                    of solute.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            SOLUTIONS AND MIXTURES
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/solutions-lab.js"></script>
+<script src="../questions/solutions-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

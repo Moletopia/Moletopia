@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Properties of Solids | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/properties-of-solids.css">
+</head>
+
+<body class="solid-page"
+      data-world-link="../worlds/molecular.html"
+      data-world-name="Molecular Lagoon">
+
+<a href="../worlds/molecular.html" class="back-link">
+    ← Back to Molecular Lagoon
+</a>
+
+<section class="unit-banner solid-banner">
+
+    <p>MOLECULAR LAGOON · TOPIC 3.2</p>
+    <h1>Properties of Solids</h1>
+    <p>Explore how particles build different types of solids.</p>
+
+</section>
+
+<nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<!-- LEARN -->
+
+<section class="lesson-card solid-intro" id="learn">
+
+    <h2>The Four Types of Solids</h2>
+
+    <p>
+        The properties of a solid depend on its
+        particles and the attractions holding
+        them together.
+    </p>
+
+    <div class="solid-types">
+
+        <div class="solid-type solid-lavender">
+
+            <h3>Ionic Solids</h3>
+
+            <p>
+                Positive and negative ions
+                arranged in a lattice.
+            </p>
+
+            <strong>Example: NaCl</strong>
+
+        </div>
+
+        <div class="solid-type solid-blue">
+
+            <h3>Molecular Solids</h3>
+
+            <p>
+                Individual molecules held together
+                by intermolecular forces.
+            </p>
+
+            <strong>Example: Ice</strong>
+
+        </div>
+
+        <div class="solid-type solid-mint">
+
+            <h3>Metallic Solids</h3>
+
+            <p>
+                Metal atoms held together by
+                delocalized electrons.
+            </p>
+
+            <strong>Example: Copper</strong>
+
+        </div>
+
+        <div class="solid-type solid-pink">
+
+            <h3>Covalent Network Solids</h3>
+
+            <p>
+                Atoms connected by covalent bonds
+                throughout the structure.
+            </p>
+
+            <strong>Example: Diamond</strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROPERTY COMPARISON -->
+
+<section class="lesson-card solid-comparison">
+
+    <h2>Comparing Their Properties</h2>
+
+    <div class="solid-table-wrap">
+
+        <table class="solid-table">
+
+            <thead>
+
+                <tr>
+                    <th>Solid</th>
+                    <th>Melting Point</th>
+                    <th>Conductivity</th>
+                    <th>Other Properties</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Ionic</td>
+                    <td>Generally high</td>
+                    <td>When dissolved</td>
+                    <td>Hard, brittle</td>
+                </tr>
+
+                <tr>
+                    <td>Molecular</td>
+                    <td>Generally low</td>
+                    <td>Usually low</td>
+                    <td>Often soft or brittle</td>
+                </tr>
+
+                <tr>
+                    <td>Metallic</td>
+                    <td>Varies</td>
+                    <td>Conducts as solid or liquid</td>
+                    <td>Malleable, ductile</td>
+                </tr>
+
+                <tr>
+                    <td>Covalent Network</td>
+                    <td>Generally very high</td>
+                    <td>Usually low</td>
+                    <td>Often very hard</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- BRITTLENESS AND MALLEABILITY -->
+
+<section class="lesson-card solid-shapes">
+
+    <h2>Brittle vs. Malleable</h2>
+
+    <div class="solid-types">
+
+        <div class="solid-type solid-lavender">
+
+            <h3>Ionic Solids</h3>
+
+            <p>
+                When layers of ions shift, ions with
+                the same charge can line up and repel,
+                causing the crystal to break.
+            </p>
+
+            <strong>Brittle</strong>
+
+        </div>
+
+        <div class="solid-type solid-mint">
+
+            <h3>Metallic Solids</h3>
+
+            <p>
+                Layers of metal atoms can slide
+                while remaining attracted to
+                delocalized electrons.
+
+                
+            </p>
+
+
+            <strong>Malleable</strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE LAB -->
+
+<section class="lesson-card solid-lab" id="lab">
+
+    <h2>Solid Structure Explorer</h2>
+
+    <p>Select a solid to explore its properties.</p>
+
+    <div class="solid-buttons">
+
+        <button type="button" data-solid="ionic">
+            Ionic
+        </button>
+
+        <button type="button" data-solid="molecular">
+            Molecular
+        </button>
+
+        <button type="button" data-solid="metallic">
+            Metallic
+        </button>
+
+        <button type="button" data-solid="network">
+            Covalent Network
+        </button>
+
+    </div>
+
+    <div class="solid-display">
+
+        <h2 id="solid-name"></h2>
+
+        <p id="solid-example"></p>
+
+        <div id="solid-model"></div>
+
+        <p class="solid-model-note">
+            Simplified structure model
+        </p>
+
+        <div class="solid-property">
+
+            <strong>Attraction</strong>
+            <span id="solid-attraction"></span>
+
+        </div>
+
+        <div class="solid-property">
+
+            <strong>Melting Point</strong>
+            <span id="solid-melting"></span>
+
+        </div>
+
+        <div class="solid-property">
+
+            <strong>Conductivity</strong>
+            <span id="solid-conductivity"></span>
+
+        </div>
+
+        <div class="solid-property">
+
+            <strong>Physical Properties</strong>
+            <span id="solid-hardness"></span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE 01 -->
+
+<section class="pastel-example" id="examples">
+
+    <span class="example-tag">WORKED EXAMPLE 01</span>
+
+    <h2>Why Does Conductivity Change?</h2>
+
+    <p>
+        Why does solid NaCl not conduct electricity,
+        but molten NaCl does?
+    </p>
+
+    <div class="solid-types">
+
+        <div class="solid-type solid-lavender">
+
+            <h3>Solid NaCl</h3>
+
+            <svg viewBox="0 0 150 110">
+
+                <g font-size="12"
+                   text-anchor="middle"
+                   fill="#59466C">
+
+                    <circle cx="35" cy="25" r="15" fill="#BBA0DD"/>
+                    <text x="35" y="29">+</text>
+
+                    <circle cx="75" cy="25" r="15" fill="#A9C7ED"/>
+                    <text x="75" y="29">−</text>
+
+                    <circle cx="115" cy="25" r="15" fill="#BBA0DD"/>
+                    <text x="115" y="29">+</text>
+
+                    <circle cx="35" cy="65" r="15" fill="#A9C7ED"/>
+                    <text x="35" y="69">−</text>
+
+                    <circle cx="75" cy="65" r="15" fill="#BBA0DD"/>
+                    <text x="75" y="69">+</text>
+
+                    <circle cx="115" cy="65" r="15" fill="#A9C7ED"/>
+                    <text x="115" y="69">−</text>
+
+                </g>
+
+            </svg>
+
+            <p>Ions are fixed in place.</p>
+
+        </div>
+
+        <div class="solid-type solid-mint">
+
+            <h3>Molten NaCl</h3>
+
+            <svg viewBox="0 0 150 110">
+
+                <g font-size="12"
+                   text-anchor="middle"
+                   fill="#59466C">
+
+                    <circle cx="25" cy="25" r="15" fill="#BBA0DD"/>
+                    <text x="25" y="29">+</text>
+
+                    <circle cx="80" cy="17" r="15" fill="#A9C7ED"/>
+                    <text x="80" y="21">−</text>
+
+                    <circle cx="125" cy="60" r="15" fill="#BBA0DD"/>
+                    <text x="125" y="64">+</text>
+
+                    <circle cx="55" cy="65" r="15" fill="#A9C7ED"/>
+                    <text x="55" y="69">−</text>
+
+                    <circle cx="20" cy="90" r="15" fill="#A9C7ED"/>
+                    <text x="20" y="94">−</text>
+
+                    <circle cx="95" cy="90" r="15" fill="#BBA0DD"/>
+                    <text x="95" y="94">+</text>
+
+                </g>
+
+            </svg>
+
+            <p>Ions can move freely.</p>
+
+        </div>
+
+    </div>
+
+    <div class="solid-reminder">
+
+        <strong>Remember!</strong>
+
+        <p>
+            Electrical conductivity requires
+            mobile charged particles.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE 02 -->
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 02</span>
+
+    <h2>Diamond vs. Graphite</h2>
+
+    <p>
+        Why does graphite conduct electricity
+        while diamond generally does not?
+    </p>
+
+    <div class="solid-types">
+
+        <div class="solid-type solid-pink">
+
+            <h3>Diamond</h3>
+
+            <p>Each carbon bonds to four other carbon atoms.</p>
+
+            <strong>Electrons are localized in bonds.</strong>
+
+        </div>
+
+        <div class="solid-type solid-lavender">
+
+            <h3>Graphite</h3>
+
+            <p>Each carbon bonds to three other carbon atoms in layers.</p>
+
+            <strong>Delocalized electrons can move along the layers.</strong>
+
+        </div>
+
+    </div>
+
+    <p>
+        Graphite is an exception to the general
+        rule that covalent network solids
+        are poor electrical conductors.
+    </p>
+
+</section>
+
+<!-- MILLI'S TIPS -->
+
+<section class="common-mistakes" id="tips">
+
+    <div class="mistakes-header">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <h2>Common Mistakes</h2>
+            <p>Milli's tips!</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">1</span>
+
+        <div>
+
+            <h4>Thinking solid ionic compounds conduct electricity</h4>
+
+            <p>
+                Their ions must be able to move
+                to carry electric charge.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">2</span>
+
+        <div>
+
+            <h4>Confusing molecular and covalent network solids</h4>
+
+            <p>
+                Molecular solids contain individual molecules.
+                Network solids contain connected covalent bonds
+                throughout their structures.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">3</span>
+
+        <div>
+
+            <h4>Forgetting exceptions</h4>
+
+            <p>
+                Graphite can conduct electricity because
+                of its delocalized electrons.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRACTICE -->
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">PROPERTIES OF SOLIDS</p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+
+        <button class="answer-option">
+            <span class="answer-letter">A</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>
+        Check answer
+    </button>
+
+</section>
+
+<script src="../js/labs/solid-properties-lab.js"></script>
+<script src="../questions/solid-properties-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

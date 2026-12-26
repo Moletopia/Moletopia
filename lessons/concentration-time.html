@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Concentration Changes Over Time | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/concentration-time.css">
+</head>
+
+<body class="concentration-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.3</p>
+        <h1>Concentration Changes Over Time</h1>
+        <p>Explore integrated rate laws and half-life.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is an Integrated Rate Law?</h2>
+
+        <p>
+            An integrated rate law relates the concentration
+            of a reactant to the time that has passed.
+        </p>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-white">
+                <h3>Rate Law</h3>
+                <p>
+                    Describes how reactant concentration
+                    affects the reaction rate.
+                </p>
+            </div>
+
+            <div class="rates-mini rates-white">
+                <h3>Integrated Rate Law</h3>
+                <p>
+                    Determines the concentration of a
+                    reactant at a specific time.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- REACTION ORDERS -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Identifying Reaction Order</h2>
+
+        <p>
+            The graph that produces a straight line
+            helps identify the reaction order.
+        </p>
+
+        <div class="ct-order rates-intro">
+
+            <h3>Zero Order</h3>
+
+            <div class="ct-graph-box">
+                <canvas id="ct-zero-graph" width="660" height="360"
+                    aria-label="Zero order: concentration versus time gives a decreasing straight line">
+                </canvas>
+            </div>
+
+            <div class="rates-formula">
+                [A]<sub>t</sub> = [A]<sub>0</sub> − kt
+            </div>
+
+            <div class="ct-graph-information">
+
+                <p>Linear graph: [A] vs. time</p>
+
+                <strong>Slope = −k</strong>
+
+            </div>
+
+        </div>
+
+        <div class="ct-order rates-lavender">
+
+            <h3>First Order</h3>
+
+            <div class="ct-graph-box">
+                <canvas id="ct-first-graph" width="660" height="360"
+                    aria-label="First order: natural log of concentration versus time gives a decreasing straight line">
+                </canvas>
+            </div>
+
+            <div class="rates-formula">
+                ln[A]<sub>t</sub> = ln[A]<sub>0</sub> − kt
+            </div>
+
+            <div class="ct-graph-information">
+
+                <p>Linear graph: ln[A] vs. time</p>
+
+                <strong>Slope = −k</strong>
+
+            </div>
+
+        </div>
+
+        <div class="ct-order rates-mint">
+
+            <h3>Second Order</h3>
+
+            <div class="ct-graph-box">
+                <canvas id="ct-second-graph" width="660" height="360"
+                    aria-label="Second order: inverse concentration versus time gives an increasing straight line">
+                </canvas>
+            </div>
+
+            <div class="rates-formula">
+                1/[A]<sub>t</sub> = 1/[A]<sub>0</sub> + kt
+            </div>
+
+            <div class="ct-graph-information">
+
+                <p>Linear graph: 1/[A] vs. time</p>
+
+                <strong>Slope = +k</strong>
+
+            </div>
+
+        </div>
+
+        <div class="ct-symbols">
+
+            <p><strong>[A]<sub>0</sub>:</strong> Initial concentration</p>
+
+            <p><strong>[A]<sub>t</sub>:</strong> Concentration at time t</p>
+
+            <p><strong>k:</strong> Rate constant</p>
+
+            <p><strong>t:</strong> Time</p>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Integrated Rate Law Explorer</h2>
+
+        <p>
+            Select a reaction order and change the
+            graph type to observe which plot is linear.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="ct-tabs">
+
+                <button data-ct-order="0">
+                    Zero Order
+                </button>
+
+                <button data-ct-order="1" class="active">
+                    First Order
+                </button>
+
+                <button data-ct-order="2">
+                    Second Order
+                </button>
+
+            </div>
+
+            <div class="ct-view-tabs">
+
+                <button data-ct-view="raw" class="active">
+                    Concentration
+                </button>
+
+                <button data-ct-view="linear">
+                    Linear Plot
+                </button>
+
+            </div>
+
+            <canvas id="ct-lab-graph" width="660" height="440"
+                aria-label="Interactive concentration versus time graph">
+            </canvas>
+
+            <div class="ct-explanation">
+
+                <h3 id="ct-graph-title">
+                    Nonlinear Relationship
+                </h3>
+
+                <p id="ct-graph-description">
+                    First-order reactions produce a
+                    straight line when ln[A] is plotted
+                    against time.
+                </p>
+
+            </div>
+
+            <button type="button" id="ct-reset">
+                Reset Lab
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- HALF-LIFE -->
+
+    <section class="lesson-card rates-mint">
+
+        <h2>Half-Life</h2>
+
+        <p>
+            Half-life is the time required for a
+            reactant's concentration to decrease to
+            half its current value.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <h3>First-Order Reaction</h3>
+
+            <div class="ct-half-row">
+
+                <span>Initial</span>
+
+                <div class="ct-half-track">
+                    <div style="width:100%"></div>
+                </div>
+
+                <strong>1.000 M</strong>
+
+            </div>
+
+            <div class="ct-half-row">
+
+                <span>1 half-life</span>
+
+                <div class="ct-half-track">
+                    <div style="width:50%"></div>
+                </div>
+
+                <strong>0.500 M</strong>
+
+            </div>
+
+            <div class="ct-half-row">
+
+                <span>2 half-lives</span>
+
+                <div class="ct-half-track">
+                    <div style="width:25%"></div>
+                </div>
+
+                <strong>0.250 M</strong>
+
+            </div>
+
+            <div class="ct-half-row">
+
+                <span>3 half-lives</span>
+
+                <div class="ct-half-track">
+                    <div style="width:12.5%"></div>
+                </div>
+
+                <strong>0.125 M</strong>
+
+            </div>
+
+            <div class="rates-formula rates-lavender">
+
+                t<sub>½</sub> = 0.693 / k
+
+            </div>
+
+            <p>
+                For a first-order reaction, half-life
+                remains constant and does not depend
+                on initial concentration.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Calculating Half-Life</h2>
+
+            <p>
+                A first-order reaction has a rate constant
+                of 0.035 s<sup>−1</sup>.
+                Calculate its half-life.
+            </p>
+
+            <h3>Step 1: Choose the equation</h3>
+
+            <div class="rates-formula rates-lavender">
+                t<sub>½</sub> = 0.693 / k
+            </div>
+
+            <h3>Step 2: Substitute</h3>
+
+            <div class="rates-formula rates-lavender">
+                t<sub>½</sub> = 0.693 / 0.035
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h2>2.0 × 10<sup>1</sup> s</h2>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Calculating Remaining Concentration</h2>
+
+            <p>
+                A first-order reaction has an initial
+                concentration of 0.80 M and a rate constant
+                of 0.025 s<sup>−1</sup>.
+                Find the concentration after 40. seconds.
+            </p>
+
+            <h3>Step 1: Choose the integrated rate law</h3>
+
+            <div class="rates-formula rates-lavender">
+                ln[A]<sub>t</sub> = ln[A]<sub>0</sub> − kt
+            </div>
+
+            <h3>Step 2: Substitute</h3>
+
+            <div class="rates-formula rates-lavender">
+                ln[A]<sub>t</sub> = ln(0.80) − (0.025)(40.)
+            </div>
+
+            <h3>Step 3: Solve for concentration</h3>
+
+            <div class="rates-formula rates-lavender">
+                [A]<sub>t</sub> = 0.80e<sup>−1.0</sup>
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h2>0.29 M</h2>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Confusing the linear graphs</h4>
+
+                <p>
+                    Zero order uses [A], first order uses
+                    ln[A], and second order uses 1/[A].
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Forgetting the sign of the slope</h4>
+
+                <p>
+                    Zero and first order have slopes of −k.
+                    Second order has a slope of +k.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Using the wrong half-life equation</h4>
+
+                <p>
+                    The equation t½ = 0.693/k applies
+                    to first-order reactions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            CONCENTRATION CHANGES OVER TIME
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/concentration-time-lab.js"></script>
+<script src="../questions/concentration-time-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

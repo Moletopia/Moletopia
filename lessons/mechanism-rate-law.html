@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reaction Mechanism and Rate Law | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/reaction-mechanisms.css">
+    <link rel="stylesheet" href="../css/mechanism-rate-law.css">
+</head>
+
+<body class="mechanism-law-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.8</p>
+        <h1>Reaction Mechanism and Rate Law</h1>
+        <p>Explore how elementary steps determine the overall reaction rate.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>When the Slow Step Comes First</h2>
+
+        <p>
+            When the first elementary step is much slower
+            than the remaining steps, its rate law determines
+            the overall reaction rate.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="mechanism-step rates-pink">
+
+                <div class="ml-step-header">
+                    <p>Step 1</p>
+                    <span class="ml-slow">Slow</span>
+                </div>
+
+                <h2>2A → I</h2>
+
+            </div>
+
+            <div class="mechanism-step rates-mint">
+
+                <div class="ml-step-header">
+                    <p>Step 2</p>
+                    <span class="ml-fast">Fast</span>
+                </div>
+
+                <h2>I + B → C</h2>
+
+            </div>
+
+            <div class="mechanism-overall">
+
+                <p>Overall Reaction</p>
+
+                <h2>2A + B → C</h2>
+
+            </div>
+
+            <div class="example-final ml-final">
+
+                <strong>Rate Law</strong>
+
+                <h2>Rate = k[A]<sup>2</sup></h2>
+
+                <p>
+                    Only A appears in the rate law because
+                    A is the reactant in the slow elementary step.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAST EQUILIBRIUM -->
+
+    <section class="lesson-card rates-lavender">
+
+        <h2>When a Fast Equilibrium Comes First</h2>
+
+        <p>
+            If the slow step contains an intermediate,
+            use the preceding fast equilibrium to express
+            the intermediate in terms of reactant concentrations.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="mechanism-step rates-mint">
+
+                <div class="ml-step-header">
+                    <p>Step 1</p>
+                    <span class="ml-fast">Fast Equilibrium</span>
+                </div>
+
+                <h2>A + B ⇌ I</h2>
+
+            </div>
+
+            <div class="mechanism-step rates-pink">
+
+                <div class="ml-step-header">
+                    <p>Step 2</p>
+                    <span class="ml-slow">Slow</span>
+                </div>
+
+                <h2>I + C → D</h2>
+
+            </div>
+
+            <h3>Step 1: Write the slow step's rate law</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate = k<sub>2</sub>[I][C]
+
+            </div>
+
+            <p>
+                I is an intermediate, so we need to
+                remove it from the final rate law.
+            </p>
+
+            <h3>Step 2: Write the equilibrium expression</h3>
+
+            <div class="rates-formula rates-intro">
+
+                K =
+
+                <span class="ml-fraction">
+
+                    <span>[I]</span>
+
+                    <span>[A][B]</span>
+
+                </span>
+
+            </div>
+
+            <p>Rearrange to solve for [I].</p>
+
+            <div class="rates-formula rates-intro">
+
+                [I] = K[A][B]
+
+            </div>
+
+            <h3>Step 3: Substitute</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate = k<sub>2</sub>K[A][B][C]
+
+            </div>
+
+            <p>
+                Combine the constants k<sub>2</sub> and K
+                into one overall rate constant, k.
+            </p>
+
+            <div class="example-final ml-final">
+
+                <strong>Final Rate Law</strong>
+
+                <h2>Rate = k[A][B][C]</h2>
+
+                <p>Overall reaction order = 3</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Mechanism Rate Law Explorer</h2>
+
+        <p>
+            Compare the two mechanisms and predict
+            their overall rate laws.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="ml-tabs">
+
+                <button data-ml-type="first" class="active">
+                    Slow First
+                </button>
+
+                <button data-ml-type="second">
+                    Fast Equilibrium First
+                </button>
+
+            </div>
+
+            <div id="ml-step-one"
+                class="mechanism-step rates-pink">
+
+                <div class="ml-step-header">
+
+                    <p>Step 1</p>
+
+                    <span id="ml-speed-one" class="ml-slow">
+                        Slow
+                    </span>
+
+                </div>
+
+                <h2 id="ml-equation-one">A + B → I</h2>
+
+            </div>
+
+            <div id="ml-step-two"
+                class="mechanism-step rates-mint">
+
+                <div class="ml-step-header">
+
+                    <p>Step 2</p>
+
+                    <span id="ml-speed-two" class="ml-fast">
+                        Fast
+                    </span>
+
+                </div>
+
+                <h2 id="ml-equation-two">I → C</h2>
+
+            </div>
+
+            <div class="mechanism-overall">
+
+                <p>Overall Reaction</p>
+
+                <h2 id="ml-overall">A + B → C</h2>
+
+            </div>
+
+            <button type="button" id="ml-reveal">
+
+                Reveal Rate Law
+
+            </button>
+
+            <div id="ml-answer" class="example-final" hidden>
+
+                <strong>Final Rate Law</strong>
+
+                <h2 id="ml-result"></h2>
+
+                <p id="ml-explanation"></p>
+
+            </div>
+
+            <button type="button" id="ml-reset">
+
+                Reset Lab
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- QUICK COMPARISON -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Which Method Should You Use?</h2>
+
+        <div class="ml-reminder rates-lavender">
+
+            <h3>Slow Step First?</h3>
+
+            <p>
+                Write the rate law directly from
+                the slow elementary step.
+            </p>
+
+        </div>
+
+        <div class="ml-reminder rates-mint">
+
+            <h3>Fast Equilibrium Before the Slow Step?</h3>
+
+            <p>
+                Write the equilibrium expression and
+                substitute to eliminate the intermediate.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Determining the Rate Law</h2>
+
+            <div class="mechanism-step rates-pink">
+
+                <div class="ml-step-header">
+                    <p>Step 1</p>
+                    <span class="ml-slow">Slow</span>
+                </div>
+
+                <h3>2NO<sub>2</sub> → NO<sub>3</sub> + NO</h3>
+
+            </div>
+
+            <div class="mechanism-step rates-mint">
+
+                <div class="ml-step-header">
+                    <p>Step 2</p>
+                    <span class="ml-fast">Fast</span>
+                </div>
+
+                <h3>
+                    NO<sub>3</sub> + CO →
+                    NO<sub>2</sub> + CO<sub>2</sub>
+                </h3>
+
+            </div>
+
+            <h3>Step 1: Identify the rate-determining step</h3>
+
+            <p>
+                The first step is slow, so it determines
+                the overall reaction rate.
+            </p>
+
+            <h3>Step 2: Use the reactant coefficients</h3>
+
+            <p>
+                NO<sub>2</sub> has a coefficient of two
+                in the slow elementary step.
+            </p>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h2>Rate = k[NO<sub>2</sub>]<sup>2</sup></h2>
+
+                <p>Overall reaction order = 2</p>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Eliminating an Intermediate</h2>
+
+            <div class="mechanism-step rates-mint">
+
+                <div class="ml-step-header">
+                    <p>Step 1</p>
+                    <span class="ml-fast">Fast Equilibrium</span>
+                </div>
+
+                <h3>2A ⇌ I</h3>
+
+            </div>
+
+            <div class="mechanism-step rates-pink">
+
+                <div class="ml-step-header">
+                    <p>Step 2</p>
+                    <span class="ml-slow">Slow</span>
+                </div>
+
+                <h3>I + B → C</h3>
+
+            </div>
+
+            <h3>Step 1: Write the slow step's rate law</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate = k<sub>2</sub>[I][B]
+
+            </div>
+
+            <h3>Step 2: Solve for the intermediate</h3>
+
+            <div class="rates-formula rates-intro">
+
+                K =
+
+                <span class="ml-fraction">
+
+                    <span>[I]</span>
+
+                    <span>[A]<sup>2</sup></span>
+
+                </span>
+
+            </div>
+
+            <div class="rates-formula rates-intro">
+
+                [I] = K[A]<sup>2</sup>
+
+            </div>
+
+            <h3>Step 3: Substitute and simplify</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate = k<sub>2</sub>K[A]<sup>2</sup>[B]
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h2>Rate = k[A]<sup>2</sup>[B]</h2>
+
+                <p>Overall reaction order = 3</p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Using coefficients from the overall equation</h4>
+
+                <p>
+                    Use the elementary steps to determine
+                    the predicted rate law.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Leaving an intermediate in the final rate law</h4>
+
+                <p>
+                    Use the preceding fast equilibrium
+                    to express the intermediate in terms
+                    of reactant concentrations.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Forgetting to combine constants</h4>
+
+                <p>
+                    Combine constant factors such as
+                    k<sub>2</sub>K into one overall rate constant.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+
+            REACTION MECHANISM AND RATE LAW
+
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/mechanism-rate-law-lab.js"></script>
+<script src="../questions/mechanism-rate-law-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

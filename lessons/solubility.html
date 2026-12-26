@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solubility | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/solubility.css">
+</head>
+
+<body class="solubility-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.10</p>
+            <h1>Solubility</h1>
+            <p>Explore how intermolecular forces affect solubility.</p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card solubility-intro" id="learn">
+
+        <h2>What Is Solubility?</h2>
+
+        <p>
+            Solubility is the maximum amount of solute that can dissolve in a given amount of solvent at a specific temperature and pressure.
+        </p>
+
+        <div class="solubility-white">
+
+            <h3>Like Dissolves Like</h3>
+
+            <p>
+               Polar solutes tend to dissolve in polar solvents, while nonpolar solutes tend to dissolve in nonpolar solvents because of favorable intermolecular attractions.
+            </p>
+
+            <p>
+                This is due to favorable intermolecular
+                attractions between the solute and solvent particles.
+            </p>
+
+        </div>
+
+        <div class="solubility-grid">
+
+            <div class="solubility-lavender">
+
+                <h3>Polar + Polar</h3>
+
+                <p>
+                    Polar substances can dissolve in polar solvents through dipole–dipole attractions or hydrogen bonding.
+                </p>
+
+                <strong>Example: Sugar and water</strong>
+
+            </div>
+
+            <div class="solubility-pink">
+
+                <h3>Nonpolar + Nonpolar</h3>
+
+                <p>
+                    Nonpolar substances tend to dissolve in nonpolar solvents because of London dispersion forces.
+                </p>
+
+                <strong>Example: Oil and a nonpolar solvent</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card">
+
+        <h2>Why Don't Oil and Water Mix?</h2>
+
+        <div class="solubility-grid">
+
+            <div class="solubility-model-box">
+
+                <svg id="sugar-water-model"
+                    viewBox="0 0 260 190"
+                    class="solubility-model">
+                </svg>
+
+                <h3>Sugar + Water</h3>
+
+                <p>Homogeneous solution</p>
+
+            </div>
+
+            <div class="solubility-model-box">
+
+                <svg id="oil-water-model"
+                    viewBox="0 0 260 190"
+                    class="solubility-model">
+                </svg>
+
+                <h3>Oil + Water</h3>
+
+                <p>Separate liquid layers</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            Water is polar and forms hydrogen bonds.
+            Oil is nonpolar and cannot form sufficiently
+            favorable attractions with water to replace
+            the strong attractions between water molecules.
+        </p>
+
+    </section>
+
+    <!-- IONIC SOLUBILITY -->
+
+    <section class="lesson-card solubility-ionic">
+
+        <h2>Solubility of Ionic Compounds</h2>
+
+        <p>
+            When soluble ionic compounds dissolve in water,
+            ion-dipole attractions form between the ions
+            and polar water molecules.
+        </p>
+
+        <div class="solubility-white">
+
+            <svg id="ionic-solubility-model"
+                viewBox="0 0 260 190"
+                class="solubility-model">
+            </svg>
+
+            <div class="solubility-equation">
+
+                NaCl(s) → Na⁺(aq) + Cl⁻(aq)
+
+            </div>
+
+            <p>
+                Dissolution depends on the balance between
+                attractions within the ionic lattice,
+                attractions between ions and water molecules,
+                and changes in entropy.
+            </p>
+
+        </div>
+
+        <div class="solubility-reminder">
+
+            <strong>Remember!</strong>
+
+            <p>
+                Not all ionic compounds are soluble in water.
+                The presence of ions does not guarantee solubility.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SOLUBILITY LAB -->
+
+    <section class="lesson-card solubility-lab" id="lab">
+
+        <h2>Solubility Explorer</h2>
+
+        <p>
+            Select a solute and solvent to explore
+            how their intermolecular interactions
+            influence solubility.
+        </p>
+
+        <div class="solubility-white">
+
+            <h3>Select a Solute</h3>
+
+            <div class="solubility-buttons solute-buttons">
+
+                <button class="solute-choice active"
+                    data-solute="sugar">
+
+                    Sugar
+
+                </button>
+
+                <button class="solute-choice"
+                    data-solute="oil">
+
+                    Oil
+
+                </button>
+
+                <button class="solute-choice"
+                    data-solute="salt">
+
+                    NaCl
+
+                </button>
+
+            </div>
+
+            <h3>Select a Solvent</h3>
+
+            <div class="solubility-buttons solvent-buttons">
+
+                <button class="solvent-choice active"
+                    data-solvent="water">
+
+                    Water (Polar)
+
+                </button>
+
+                <button class="solvent-choice"
+                    data-solvent="nonpolar">
+
+                    Nonpolar Solvent
+
+                </button>
+
+            </div>
+
+            <svg id="solubility-explorer"
+                viewBox="0 0 260 190"
+                class="solubility-model explorer-beaker">
+            </svg>
+
+            <div class="solubility-observation"
+                id="solubility-observation"
+                aria-live="polite">
+
+                <h3 id="solubility-result-title">
+                    Favorable Interactions
+                </h3>
+
+                <p id="solubility-result-text">
+                    Sugar and water form favorable
+                    intermolecular attractions,
+                    allowing sugar to dissolve.
+                </p>
+
+            </div>
+
+        
+
+        </div>
+
+    </section>
+
+    <!-- SATURATION -->
+
+    <section class="lesson-card">
+
+        <h2>Types of Solutions</h2>
+
+        <div class="saturation-types">
+
+            <div class="solubility-blue">
+
+                <h3>Unsaturated</h3>
+
+                <p>
+                    Contains less dissolved solute than
+                    the maximum amount that can dissolve
+                    under the given conditions.
+                </p>
+
+            </div>
+
+            <div class="solubility-lavender">
+
+                <h3>Saturated</h3>
+
+                <p>
+                    Contains the maximum equilibrium
+                    amount of dissolved solute
+                    under the given conditions.
+                </p>
+
+            </div>
+
+            <div class="solubility-pink">
+
+                <h3>Supersaturated</h3>
+
+                <p>
+                    Contains more dissolved solute than its
+                    equilibrium solubility. This state is
+                    unstable or metastable.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SATURATION LAB -->
+
+    <section class="lesson-card saturation-lab">
+
+        <h2>Saturation Mini Lab</h2>
+
+        <p>
+            Explore a hypothetical solution that
+            can dissolve a maximum of 10 particle
+            units at a constant temperature.
+        </p>
+
+        <div class="solubility-white">
+
+            <div class="saturation-layout">
+
+                <div>
+
+                    <div class="saturation-slider-label">
+
+                        <label for="saturation-slider">
+                            Solute Added
+                        </label>
+
+                        <strong id="saturation-value">
+                            8 units
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="saturation-slider"
+                        min="0"
+                        max="20"
+                        step="1"
+                        value="8">
+
+                    <div class="saturation-range">
+                        <span>0 units</span>
+                        <span>20 units</span>
+                    </div>
+
+                    <div class="solubility-grid">
+
+                        <div class="solubility-lavender saturation-count">
+
+                            <p>Dissolved</p>
+
+                            <h2 id="dissolved-count">
+                                8
+                            </h2>
+
+                        </div>
+
+                        <div class="solubility-blue saturation-count">
+
+                            <p>Undissolved</p>
+
+                            <h2 id="undissolved-count">
+                                0
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+                    <div class="solubility-reminder">
+
+                        <strong id="saturation-status"
+                            aria-live="polite">
+
+                            Unsaturated Solution
+
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                <div>
+
+                    <svg id="saturation-model"
+                        viewBox="0 0 260 190"
+                        class="solubility-model">
+                    </svg>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FACTORS AFFECTING SOLUBILITY -->
+
+    <section class="lesson-card solubility-factors">
+
+        <h2>Factors Affecting Solubility</h2>
+
+        <div class="solubility-white">
+
+            <h3>Temperature</h3>
+
+            <div class="solubility-grid">
+
+                <div class="solubility-lavender">
+
+                    <h3>Solid Solutes</h3>
+
+                    <p>
+                        The solubility of most solid
+                        solutes increases as temperature
+                        increases.
+                    </p>
+
+                    <div class="solubility-trend">
+                        Temperature ↑
+                        <br>
+                        Solubility generally ↑
+                    </div>
+
+                </div>
+
+                <div class="solubility-blue">
+
+                    <h3>Gaseous Solutes</h3>
+
+                    <p>
+                        The solubility of most gases
+                        decreases as temperature increases.
+                    </p>
+
+                    <div class="solubility-trend">
+                        Temperature ↑
+                        <br>
+                        Solubility generally ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="solubility-white pressure-card">
+
+            <h3>Pressure</h3>
+
+            <p>
+                Increasing the partial pressure of a gas
+                above a solution increases its solubility
+                at a constant temperature.
+            </p>
+
+            <div class="solubility-trend">
+
+                Gas partial pressure ↑
+                <br>
+                Gas solubility ↑
+
+            </div>
+
+            <p>
+                Pressure generally has little effect
+                on the solubility of solids and liquids.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="solubility-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Predicting Solubility</h3>
+
+            <p>
+                Which substance is more soluble in water:
+                CH₃OH or CH₄?
+            </p>
+
+            <div class="solubility-grid">
+
+                <div class="solubility-lavender">
+
+                    <h2>CH₃OH</h2>
+
+                    <p>Polar molecule</p>
+
+                    <strong>Hydrogen bonding</strong>
+
+                </div>
+
+                <div class="solubility-pink">
+
+                    <h2>CH₄</h2>
+
+                    <p>Nonpolar molecule</p>
+
+                    <strong>London dispersion forces</strong>
+
+                </div>
+
+            </div>
+
+            <h3>Explanation</h3>
+
+            <p>
+                CH₃OH can form hydrogen bonds with water.
+                CH₄ is nonpolar and does not form
+                hydrogen bonds with water.
+            </p>
+
+            <div class="solubility-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>CH₃OH</h2>
+
+                <p>
+                    Methanol forms more favorable
+                    intermolecular attractions with water.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="solubility-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Determining Saturation</h3>
+
+            <p>
+                At a specific temperature, a maximum
+                of 35.0 g of a solute can dissolve in
+                100 g of water.
+            </p>
+
+            <p>
+                If 50.0 g of solute is present in
+                100 g of water at equilibrium, how
+                much solute remains undissolved?
+            </p>
+
+            <div class="solubility-grid">
+
+                <div class="solubility-lavender">
+
+                    <p>Solute present</p>
+
+                    <h2>50.0 g</h2>
+
+                </div>
+
+                <div class="solubility-mint">
+
+                    <p>Maximum dissolved</p>
+
+                    <h2>35.0 g</h2>
+
+                </div>
+
+            </div>
+
+            <div class="solubility-equation">
+
+                50.0 g − 35.0 g = 15.0 g
+
+            </div>
+
+            <div class="solubility-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>15.0 g</h2>
+
+                <p>
+                    The solution is saturated, with
+                    15.0 g of undissolved solute.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Common Mistakes</h2>
+                <p>Milli's tips!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Assuming all ionic compounds dissolve</h4>
+
+                <p>
+                    Solubility depends on multiple
+                    interactions and energetic factors.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Confusing solubility with concentration</h4>
+
+                <p>
+                    Concentration describes how much
+                    solute is present per amount of solution.
+                    Solubility describes the maximum
+                    equilibrium amount that can dissolve.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Confusing saturated and supersaturated</h4>
+
+                <p>
+                    Excess undissolved solid does not
+                    make a solution supersaturated.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            SOLUBILITY
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/solubility-lab.js"></script>
+<script src="../questions/solubility-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermolecular Forces | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/intermolecular-forces.css">
+</head>
+
+<body class="imf-page"
+      data-world-link="../worlds/molecular.html"
+      data-world-name="Molecular Lagoon">
+
+<a href="../worlds/molecular.html" class="back-link">
+    ← Back to Molecular Lagoon
+</a>
+
+<section class="unit-banner imf-banner">
+    <p>MOLECULAR LAGOON · TOPIC 3.1</p>
+    <h1>Intermolecular Forces</h1>
+    <p>Discover what attracts molecules to one another.</p>
+</section>
+
+<nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<!-- LEARN -->
+
+<section class="lesson-card imf-intro" id="learn">
+
+    <h2>What Are Intermolecular Forces?</h2>
+
+    <p>
+        Intermolecular forces (IMFs) are attractions
+        between particles. They affect boiling points,
+        melting points, and other physical properties.
+    </p>
+
+    <div class="imf-types">
+
+        <div class="imf-type imf-lavender">
+            <h3>London Dispersion Forces</h3>
+            <p>Temporary attractions present in all atoms and molecules.</p>
+            <strong>Example: CH₄</strong>
+        </div>
+
+        <div class="imf-type imf-pink">
+            <h3>Dipole–Dipole Forces</h3>
+            <p>Attractions between polar molecules.</p>
+            <strong>Example: HCl</strong>
+        </div>
+
+        <div class="imf-type imf-mint">
+            <h3>Hydrogen Bonding</h3>
+            <p>
+                Hydrogen bonded to N, O, or F attracts
+                a nearby lone pair on N, O, or F.
+            </p>
+            <strong>Example: H₂O</strong>
+        </div>
+
+        <div class="imf-type imf-blue">
+            <h3>Ion–Dipole Forces</h3>
+            <p>Attractions between ions and polar molecules.</p>
+            <strong>Example: Na⁺ in water</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- IDENTIFYING IMFS -->
+
+<section class="lesson-card imf-identification">
+
+    <h2>How to Identify Intermolecular Forces</h2>
+
+    <div class="imf-identify-card imf-lavender">
+
+        <h3>Is the molecule nonpolar?</h3>
+
+        <p>London dispersion forces.</p>
+
+        <strong>Examples: CH₄, CO₂, Br₂</strong>
+
+    </div>
+
+    <div class="imf-identify-card imf-pink">
+
+        <h3>Is the molecule polar?</h3>
+
+        <p>London dispersion and dipole–dipole forces.</p>
+
+        <strong>Examples: HCl, SO₂</strong>
+
+    </div>
+
+    <div class="imf-identify-card imf-mint">
+
+        <h3>Can the molecules hydrogen bond?</h3>
+
+        <p>
+            London dispersion, dipole–dipole,
+            and hydrogen bonding.
+        </p>
+
+        <strong>Examples: H₂O, NH₃, HF</strong>
+
+    </div>
+
+    <div class="imf-identify-card imf-blue">
+
+        <h3>Are ions interacting with polar molecules?</h3>
+
+        <p>Ion–dipole attractions occur.</p>
+
+        <strong>Example: Na⁺ in water</strong>
+
+    </div>
+
+</section>
+
+<!-- ION-DIPOLE MODEL -->
+
+<section class="lesson-card imf-ion">
+
+    <h2>Understanding Ion–Dipole Forces</h2>
+
+    <p>
+        When an ion interacts with a polar molecule,
+        opposite charges attract.
+    </p>
+
+    <div class="imf-visual">
+
+        <svg viewBox="0 0 320 230">
+
+            <defs>
+
+                <g id="hydration-water">
+
+                    <line x1="0" y1="-32"
+                        x2="0" y2="-48"
+                        stroke="#BBA0DD"
+                        stroke-width="3"
+                        stroke-dasharray="4 4"/>
+
+                    <line x1="0" y1="-65"
+                        x2="-20" y2="-85"
+                        stroke="#806A92"
+                        stroke-width="4"/>
+
+                    <line x1="0" y1="-65"
+                        x2="20" y2="-85"
+                        stroke="#806A92"
+                        stroke-width="4"/>
+
+                    <circle cx="0" cy="-65" r="18"
+                        fill="#F4B9D0"/>
+
+                    <circle cx="-20" cy="-85" r="11"
+                        fill="#E5D5FA"/>
+
+                    <circle cx="20" cy="-85" r="11"
+                        fill="#E5D5FA"/>
+
+                </g>
+
+            </defs>
+
+            <use href="#hydration-water"
+                transform="translate(160 115) rotate(0)"/>
+
+            <use href="#hydration-water"
+                transform="translate(160 115) rotate(90)"/>
+
+            <use href="#hydration-water"
+                transform="translate(160 115) rotate(180)"/>
+
+            <use href="#hydration-water"
+                transform="translate(160 115) rotate(270)"/>
+
+            <circle cx="160" cy="115" r="29"
+                fill="#BBA0DD"/>
+
+            <text x="160" y="122"
+                text-anchor="middle"
+                font-size="22"
+                font-weight="bold"
+                fill="#59466C">Na⁺</text>
+
+        </svg>
+
+        <div class="imf-atom-legend">
+
+            <span>
+                <i style="background: #F4B9D0;"></i>
+                Oxygen (δ−)
+            </span>
+
+            <span>
+                <i style="background: #E5D5FA;"></i>
+                Hydrogen (δ+)
+            </span>
+
+        </div>
+
+        <p>
+            The partially negative oxygen ends of
+            water molecules are attracted to the
+            positive sodium ion.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- POLARIZABILITY -->
+
+<section class="lesson-card imf-polarizability">
+
+    <h2>Why Does Size Matter?</h2>
+
+    <p>
+        Polarizability describes how easily an
+        electron cloud can be distorted.
+    </p>
+
+    <div class="imf-visual">
+
+        <svg viewBox="0 0 320 160">
+
+            <!-- Fluorine -->
+
+            <ellipse cx="75" cy="65"
+                rx="42" ry="28"
+                fill="#E5D5FA"
+                stroke="#BBA0DD"
+                stroke-dasharray="4 4"/>
+
+            <circle cx="62" cy="65" r="17"
+                fill="#BBA0DD"/>
+
+            <circle cx="88" cy="65" r="17"
+                fill="#BBA0DD"/>
+
+            <text x="75" y="118"
+                text-anchor="middle"
+                font-size="18"
+                font-weight="bold"
+                fill="#59466C">F₂</text>
+
+            <text x="75" y="140"
+                text-anchor="middle"
+                font-size="12"
+                fill="#806A92">Less polarizable</text>
+
+            <!-- Iodine -->
+
+            <ellipse cx="240" cy="65"
+                rx="66" ry="43"
+                fill="#DCE8FA"
+                stroke="#A9C7ED"
+                stroke-dasharray="4 4"/>
+
+            <circle cx="218" cy="65" r="26"
+                fill="#A9C7ED"/>
+
+            <circle cx="262" cy="65" r="26"
+                fill="#A9C7ED"/>
+
+            <text x="240" y="118"
+                text-anchor="middle"
+                font-size="18"
+                font-weight="bold"
+                fill="#59466C">I₂</text>
+
+            <text x="240" y="140"
+                text-anchor="middle"
+                font-size="12"
+                fill="#806A92">More polarizable</text>
+
+        </svg>
+
+        <p>
+            I₂ has a larger, more easily distorted
+            electron cloud than F₂, resulting in
+            stronger London dispersion forces.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PHYSICAL PROPERTIES -->
+
+<section class="lesson-card imf-properties">
+
+    <h2>How Do IMFs Affect Physical Properties?</h2>
+
+    <p>
+        When intermolecular attractions become stronger,
+        several physical properties can change.
+    </p>
+
+    <div class="imf-trend">
+
+        <strong>Boiling Point</strong>
+        <span>↑ Higher</span>
+
+    </div>
+
+    <div class="imf-trend">
+
+        <strong>Vapor Pressure</strong>
+        <span>↓ Lower</span>
+
+    </div>
+
+    <div class="imf-trend">
+
+        <strong>Viscosity</strong>
+        <span>↑ Generally higher</span>
+
+    </div>
+
+    <div class="imf-trend">
+
+        <strong>Surface Tension</strong>
+        <span>↑ Generally higher</span>
+
+    </div>
+
+    <div class="imf-property-note">
+
+        <strong>Why?</strong>
+
+        <p>
+            Stronger attractions make particles
+            harder to separate and move past one another.
+        </p>
+
+        <p>
+            These trends generally apply when comparing
+            similar substances under comparable conditions.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="lesson-card imf-properties">
+
+    <h2>Weak vs. Strong IMFs</h2>
+
+    <div class="imf-comparison">
+
+        <div class="imf-lavender">
+
+            <h3>Weak IMFs</h3>
+            <svg class="imf-compare-picture" viewBox="0 0 180 135">
+
+    <rect x="12" y="8" width="156" height="118"
+        rx="14" fill="#F8F4FC"
+        stroke="#BBA0DD" stroke-width="2"/>
+
+    <!-- Liquid -->
+
+    <rect x="14" y="78" width="152" height="46"
+        rx="5" fill="#E5D5FA"/>
+
+    <g fill="#BBA0DD">
+
+        <!-- Liquid particles -->
+
+        <circle cx="48" cy="95" r="8"/>
+        <circle cx="78" cy="95" r="8"/>
+        <circle cx="108" cy="95" r="8"/>
+        <circle cx="63" cy="113" r="8"/>
+        <circle cx="93" cy="113" r="8"/>
+        <circle cx="123" cy="113" r="8"/>
+
+        <!-- Vapor particles -->
+
+        <circle cx="35" cy="30" r="7"/>
+        <circle cx="85" cy="25" r="7"/>
+        <circle cx="140" cy="32" r="7"/>
+        <circle cx="55" cy="58" r="7"/>
+        <circle cx="112" cy="55" r="7"/>
+        <circle cx="145" cy="65" r="7"/>
+
+    </g>
+
+</svg>
+
+            <p>Molecules escape into the vapor phase more easily.</p>
+
+            <p><strong>↓ Lower boiling point</strong></p>
+
+            <p><strong>↑ Higher vapor pressure</strong></p>
+
+        </div>
+
+        <div class="imf-blue">
+
+            <h3>Strong IMFs</h3>
+
+            <svg class="imf-compare-picture" viewBox="0 0 180 135">
+
+    <rect x="12" y="8" width="156" height="118"
+        rx="14" fill="#F4F7FC"
+        stroke="#A9C7ED" stroke-width="2"/>
+
+    <!-- Liquid -->
+
+    <rect x="14" y="78" width="152" height="46"
+        rx="5" fill="#DCE8FA"/>
+
+    <g fill="#A9C7ED">
+
+        <!-- Liquid particles -->
+
+        <circle cx="40" cy="92" r="8"/>
+        <circle cx="65" cy="92" r="8"/>
+        <circle cx="90" cy="92" r="8"/>
+        <circle cx="115" cy="92" r="8"/>
+        <circle cx="140" cy="92" r="8"/>
+
+        <circle cx="40" cy="113" r="8"/>
+        <circle cx="65" cy="113" r="8"/>
+        <circle cx="90" cy="113" r="8"/>
+        <circle cx="115" cy="113" r="8"/>
+        <circle cx="140" cy="113" r="8"/>
+
+        <!-- Vapor particles -->
+
+        <circle cx="55" cy="35" r="7"/>
+        <circle cx="125" cy="55" r="7"/>
+
+    </g>
+
+</svg>
+
+            <p>More energy is needed to separate molecules.</p>
+
+            <p><strong>↑ Higher boiling point</strong></p>
+
+            <p><strong>↓ Lower vapor pressure</strong></p>
+
+        </div>
+
+    </div>
+
+    <p>
+        Compare vapor pressures at the same temperature
+        and boiling points at the same external pressure.
+    </p>
+
+</section>
+
+<!-- LAB -->
+
+<section class="lesson-card imf-lab" id="lab">
+
+    <h2>IMF Explorer</h2>
+
+    <p>Choose a molecule to explore its attractions.</p>
+
+    <div class="imf-buttons">
+        <button type="button" data-molecule="CH4">CH₄</button>
+        <button type="button" data-molecule="HCl">HCl</button>
+        <button type="button" data-molecule="H2O">H₂O</button>
+    </div>
+
+    <div class="imf-display">
+
+        <div id="imf-model"></div>
+
+        <h3 id="imf-name"></h3>
+
+        <p id="imf-description"></p>
+
+        <div class="imf-boiling">
+            <p>NORMAL BOILING POINT</p>
+            <h2 id="imf-temperature"></h2>
+        </div>
+
+    </div>
+
+    <p class="imf-reminder">
+        Stronger intermolecular attractions generally
+        require more energy to overcome.
+    </p>
+
+</section>
+
+<!-- IMF CHALLENGE -->
+
+<section class="lesson-card imf-challenge">
+
+    <h2>IMF Challenge</h2>
+
+    <p>Select all the intermolecular forces that apply.</p>
+
+    <div class="imf-challenge-panel">
+
+        <h2 id="imf-challenge-molecule">H₂O</h2>
+
+        <p id="imf-challenge-prompt"></p>
+
+        <div class="imf-check-options">
+
+            <label>
+                <input type="checkbox" value="dispersion">
+                London dispersion
+            </label>
+
+            <label>
+                <input type="checkbox" value="dipole">
+                Dipole–dipole
+            </label>
+
+            <label>
+                <input type="checkbox" value="hydrogen">
+                Hydrogen bonding
+            </label>
+
+            <label>
+                <input type="checkbox" value="ion">
+                Ion–dipole
+            </label>
+
+        </div>
+
+        <p id="imf-challenge-feedback" aria-live="polite"></p>
+
+        <div class="imf-challenge-buttons">
+
+            <button id="imf-check" type="button">
+                Check answers
+            </button>
+
+            <button id="imf-next" type="button">
+                Next molecule →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE -->
+
+<section class="pastel-example" id="examples">
+
+    <span class="example-tag">WORKED EXAMPLE 01</span>
+
+    <h2>Comparing Boiling Points</h2>
+
+    <p>Which has a higher boiling point, CH₄ or H₂O?</p>
+
+    <div class="imf-comparison">
+
+        <div class="imf-lavender">
+            <h2>CH₄</h2>
+            <p>London dispersion</p>
+            <strong>−162°C</strong>
+        </div>
+
+        <div class="imf-mint">
+            <h2>H₂O</h2>
+            <p>Hydrogen bonding</p>
+            <strong>100°C</strong>
+        </div>
+
+    </div>
+
+    <h3>Answer: H₂O</h3>
+
+    <p>
+        Water has stronger intermolecular attractions
+        because of hydrogen bonding. More energy is
+        needed to separate its molecules.
+    </p>
+
+</section>
+
+<!-- WORKED EXAMPLE 02 -->
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 02</span>
+
+    <h2>Comparing Dispersion Forces</h2>
+
+    <p>
+        Why does Br₂ have a higher boiling point
+        than Cl₂ if both molecules are nonpolar?
+    </p>
+
+    <div class="imf-comparison">
+
+        <div class="imf-lavender">
+
+            <h2>Cl₂</h2>
+
+            <p>Smaller electron cloud</p>
+
+            <strong>−34°C</strong>
+
+        </div>
+
+        <div class="imf-blue">
+
+            <h2>Br₂</h2>
+
+            <p>Larger electron cloud</p>
+
+            <strong>59°C</strong>
+
+        </div>
+
+    </div>
+
+    <h3>Answer: Br₂</h3>
+
+    <p>
+        Br₂ has a larger, more polarizable electron
+        cloud than Cl₂. This results in stronger
+        London dispersion forces.
+    </p>
+
+    <p>
+        Therefore, more energy is required to separate
+        Br₂ molecules, resulting in a higher boiling point.
+    </p>
+
+</section>
+
+<!-- MILLI'S TIPS -->
+
+<section class="common-mistakes" id="tips">
+
+    <div class="mistakes-header">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <h2>Common Mistakes</h2>
+            <p>Milli's tips!</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">1</span>
+
+        <div>
+            <h4>Forgetting London dispersion forces</h4>
+            <p>All atoms and molecules have dispersion forces.</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">2</span>
+
+        <div>
+            <h4>Assuming every molecule with hydrogen can hydrogen bond</h4>
+            <p>Hydrogen must be bonded to N, O, or F to act as the donor.</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">3</span>
+
+        <div>
+            <h4>Ignoring electron cloud size</h4>
+            <p>
+                Larger, more polarizable electron clouds
+                generally produce stronger dispersion forces.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRACTICE -->
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">INTERMOLECULAR FORCES</p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+
+        <button class="answer-option">
+            <span class="answer-letter">A</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>Check answer</button>
+
+</section>
+
+<script src="../js/labs/imf-lab.js"></script>
+<script src="../questions/imf-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

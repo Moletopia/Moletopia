@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Introduction to Titration | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/titration.css">
+</head>
+
+<body class="titration-page"
+      data-world-link="../worlds/reactions.html"
+      data-world-name="Reaction Realm">
+
+<main class="lesson-page">
+
+<a href="../worlds/reactions.html" class="back-link">
+    ← Back to Reaction Realm
+</a>
+
+<section class="unit-banner">
+    <div>
+        <p>REACTION REALM · TOPIC 4.6</p>
+        <h1>Introduction to Titration</h1>
+        <p>Explore how chemical reactions reveal unknown concentrations.</p>
+    </div>
+</section>
+
+<nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<!-- INTRODUCTION -->
+
+<section class="lesson-card titration-intro" id="learn">
+
+    <h2>What Is Titration?</h2>
+
+    <p>
+        Titration is a technique used to determine
+        the unknown concentration of a solution
+        by reacting it with a solution of known concentration.
+    </p>
+
+    <div class="titration-white">
+
+        <svg viewBox="0 0 360 290"
+             class="titration-model"
+             role="img"
+             aria-label="A burette containing a titrant above a flask containing an analyte">
+
+            <!-- Burette -->
+
+            <rect x="156" y="15" width="28" height="135"
+                  rx="5" fill="#FFF7F0"
+                  stroke="#806A92" stroke-width="2"/>
+
+            <rect x="159" y="35" width="22" height="112"
+                  fill="#BBD2EF"/>
+
+            <g stroke="#806A92">
+
+                <path d="M175 28 H183
+                         M175 43 H183
+                         M175 58 H183
+                         M175 73 H183
+                         M175 88 H183
+                         M175 103 H183
+                         M175 118 H183
+                         M175 133 H183"/>
+
+            </g>
+
+            <path d="M170 150 V172 M156 155 H184"
+                  stroke="#806A92" stroke-width="3"
+                  stroke-linecap="round"/>
+
+            <!-- Drop -->
+
+            <path d="M170 180 C158 193 164 198 170 198
+                     C176 198 182 193 170 180 Z"
+                  fill="#A9C5E5"/>
+
+            <!-- Flask -->
+
+            <path d="M153 207 V224 L110 267
+                     Q104 282 120 282 H220
+                     Q236 282 230 267 L187 224 V207 Z"
+                  fill="#FFF7F0"/>
+
+            <path d="M136 242 H204 L229 267
+                     Q234 280 220 280 H120
+                     Q106 280 112 267 Z"
+                  fill="#DCE8FA"/>
+
+            <path d="M153 207 V224 L110 267
+                     Q104 282 120 282 H220
+                     Q236 282 230 267 L187 224 V207"
+                  fill="none" stroke="#806A92"
+                  stroke-width="2" stroke-linejoin="round"/>
+
+            <!-- Labels -->
+
+            <path d="M185 65 H215 M111 258 H85"
+                  stroke="#806A92"/>
+
+            <g fill="#59466C" font-size="13">
+
+                <text x="220" y="58" font-weight="bold">
+                    Burette
+                </text>
+
+                <text x="220" y="76">Titrant</text>
+
+                <text x="220" y="92" font-size="11">
+                    Known concentration
+                </text>
+
+                <text x="8" y="226" font-weight="bold">
+                    Flask
+                </text>
+
+                <text x="8" y="244">Analyte</text>
+
+                <text x="8" y="260" font-size="11">
+                    Unknown
+                </text>
+
+                <text x="8" y="273" font-size="11">
+                    concentration
+                </text>
+
+            </g>
+
+        </svg>
+
+        <div class="titration-two">
+
+            <div class="titration-mini titration-lavender">
+
+                <h3>Titrant</h3>
+
+                <p>The solution with a known concentration.</p>
+
+            </div>
+
+            <div class="titration-mini titration-pink">
+
+                <h3>Analyte</h3>
+
+                <p>
+                    The substance being analyzed, usually
+                    with an unknown concentration.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EQUIVALENCE AND ENDPOINT -->
+
+<section class="lesson-card titration-points">
+
+    <h2>Equivalence Point vs. Endpoint</h2>
+
+    <div class="titration-two">
+
+        <div class="titration-mini titration-lavender">
+
+            <h3>Equivalence Point</h3>
+
+            <p>
+                The point at which the reactants have reacted
+                in the exact mole ratio required by the
+                balanced equation.
+            </p>
+
+        </div>
+
+        <div class="titration-mini titration-pink">
+
+            <h3>Endpoint</h3>
+
+            <p>
+                An observable change, such as an indicator
+                changing color, that signals the titration
+                is near the equivalence point.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="titration-white">
+
+        <h3>What Is an Indicator?</h3>
+
+        <p>
+            An indicator is a substance that changes color
+            under certain chemical conditions.
+        </p>
+
+        <div class="titration-two">
+
+            <div class="titration-mini titration-blue">
+
+                <svg viewBox="0 0 140 110"
+                     class="indicator-model">
+
+                    <path d="M52 8 V35 L15 90
+                             Q10 102 25 102 H115
+                             Q130 102 125 90 L88 35 V8"
+                          fill="#FFF7F0"
+                          stroke="#806A92"
+                          stroke-width="2"/>
+
+                    <path d="M34 64 H106 L123 90
+                             Q128 100 115 100 H25
+                             Q12 100 17 90 Z"
+                          fill="#EAF1FC"/>
+
+                </svg>
+
+                <h3>Before Color Change</h3>
+
+            </div>
+
+            <div class="titration-mini titration-pink">
+
+                <svg viewBox="0 0 140 110"
+                     class="indicator-model">
+
+                    <path d="M52 8 V35 L15 90
+                             Q10 102 25 102 H115
+                             Q130 102 125 90 L88 35 V8"
+                          fill="#FFF7F0"
+                          stroke="#806A92"
+                          stroke-width="2"/>
+
+                    <path d="M34 64 H106 L123 90
+                             Q128 100 115 100 H25
+                             Q12 100 17 90 Z"
+                          fill="#F5C7DA"/>
+
+                </svg>
+
+                <h3>After Color Change</h3>
+
+            </div>
+
+        </div>
+
+        <p class="titration-note">
+            The color change depends on the indicator used.
+            The endpoint may differ slightly from the equivalence point.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MOLARITY -->
+
+<section class="lesson-card titration-calculations">
+
+    <h2>Calculations in Titration</h2>
+
+    <p>
+        Titration calculations use molarity,
+        volume, and mole ratios.
+    </p>
+
+    <div class="titration-two">
+
+        <div class="titration-mini titration-lavender">
+
+            <h3>Finding Moles</h3>
+
+            <div class="titration-equation">
+                n = M × V
+            </div>
+
+        </div>
+
+        <div class="titration-mini titration-mint">
+
+            <h3>Finding Molarity</h3>
+
+            <div class="titration-equation">
+
+                <span>M =</span>
+
+                <span class="titration-fraction">
+                    <span>n</span>
+                    <span>V</span>
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="titration-white">
+
+        <p><strong>M</strong> = Molarity (mol/L)</p>
+
+        <p><strong>n</strong> = Number of moles (mol)</p>
+
+        <p><strong>V</strong> = Volume (L)</p>
+
+    </div>
+
+    <div class="milli-tip">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <strong>Milli's little reminder</strong>
+            <p>
+                Convert milliliters into liters
+                before using n = MV.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE LAB -->
+
+<section class="lesson-card titration-lab" id="lab">
+
+    <h2>Titration Explorer</h2>
+
+    <p>
+        Move the slider to explore how the amounts
+        of acid and base change in this virtual model.
+    </p>
+
+    <div class="titration-white">
+
+        <div class="titration-equation">
+            H⁺(aq) + OH⁻(aq) → H₂O(l)
+        </div>
+
+        <div class="titration-two">
+
+            <div class="titration-mini titration-pink">
+                <p>Initial Acid Amount</p>
+                <h3>2.50 mmol</h3>
+            </div>
+
+            <div class="titration-mini titration-blue">
+                <p>Titrant Concentration</p>
+                <h3>0.100 M</h3>
+            </div>
+
+        </div>
+
+        <!-- INTERACTIVE SVG -->
+
+        <svg viewBox="0 0 300 255"
+             class="titration-model"
+             role="img"
+             aria-label="Virtual titration model">
+
+            <defs>
+
+                <clipPath id="titration-flask-clip">
+
+                    <path d="M134 151 V173 L86 229
+                             Q81 243 98 243 H202
+                             Q219 243 214 229
+                             L166 173 V151 Z"/>
+
+                </clipPath>
+
+            </defs>
+
+            <!-- Burette -->
+
+            <rect x="138" y="7" width="24" height="100"
+                  rx="4" fill="#FFF7F0"
+                  stroke="#806A92" stroke-width="2"/>
+
+            <rect id="burette-liquid"
+                  x="141" y="30" width="18" height="74"
+                  fill="#BBD2EF"/>
+
+            <g stroke="#806A92">
+
+                <path d="M152 19 H161
+                         M152 30 H161
+                         M152 41 H161
+                         M152 52 H161
+                         M152 63 H161
+                         M152 74 H161
+                         M152 85 H161
+                         M152 96 H161"/>
+
+            </g>
+
+            <path d="M150 107 V123 M138 111 H162"
+                  stroke="#806A92" stroke-width="3"
+                  stroke-linecap="round"/>
+
+            <path d="M150 132 C140 144 145 148 150 148
+                     C155 148 160 144 150 132 Z"
+                  fill="#A9C5E5"/>
+
+            <!-- Flask background -->
+
+            <path d="M134 151 V173 L86 229
+                     Q81 243 98 243 H202
+                     Q219 243 214 229
+                     L166 173 V151 Z"
+                  fill="#FFF7F0"/>
+
+            <!-- Liquid stays inside the flask -->
+
+            <g clip-path="url(#titration-flask-clip)">
+
+                <rect id="flask-liquid"
+                      x="80" y="204"
+                      width="140" height="100"
+                      fill="#DCE8FA"/>
+
+            </g>
+
+            <!-- Flask outline -->
+
+            <path d="M134 151 V173 L86 229
+                     Q81 243 98 243 H202
+                     Q219 243 214 229
+                     L166 173 V151"
+                  fill="none" stroke="#806A92"
+                  stroke-width="2"
+                  stroke-linejoin="round"/>
+
+            <!-- Label centered inside flask -->
+
+            <text id="flask-label"
+                  x="150" y="226"
+                  text-anchor="middle"
+                  font-size="11"
+                  font-weight="bold"
+                  fill="#59466C">
+                Excess acid
+            </text>
+
+            <text x="177" y="53"
+                  font-size="12" fill="#806A92">
+                Titrant
+            </text>
+
+        </svg>
+
+        <div class="titration-slider-heading">
+
+            <label for="titration-slider">
+                <strong>Volume of Titrant Added</strong>
+            </label>
+
+            <strong id="titration-volume">10.0 mL</strong>
+
+        </div>
+
+        <input type="range"
+               id="titration-slider"
+               min="0" max="40" step="1" value="10">
+
+        <div class="titration-slider-labels">
+            <span>0 mL</span>
+            <span>40 mL</span>
+        </div>
+
+        <div class="titration-two">
+
+            <div class="titration-mini titration-pink">
+
+                <p>ACID REMAINING</p>
+
+                <h2 id="acid-remaining">1.50 mmol</h2>
+
+            </div>
+
+            <div class="titration-mini titration-blue">
+
+                <p>BASE REMAINING</p>
+
+                <h2 id="base-remaining">0.00 mmol</h2>
+
+            </div>
+
+        </div>
+
+        <div id="titration-status" aria-live="polite">
+
+            <h3 id="titration-stage">
+                Before the Equivalence Point
+            </h3>
+
+            <p id="titration-description">
+                Unreacted acid remains in the solution.
+            </p>
+
+        </div>
+
+        <p class="titration-note">
+            This is an idealized simulation. The indicator
+            color is simplified and does not represent
+            an exact experimental endpoint.
+        </p>
+
+        <button id="titration-reset">Reset</button>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLES -->
+
+<div id="examples">
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 01</span>
+
+    <h2>Finding an Unknown Concentration</h2>
+
+    <p>
+        A 20.0 mL HCl sample has an equivalence volume
+        of 30.0 mL of 0.100 M NaOH.
+        Calculate the concentration of HCl.
+    </p>
+
+    <div class="titration-equation">
+        HCl + NaOH → NaCl + H₂O
+    </div>
+
+    <div class="titration-two">
+
+        <div class="titration-mini titration-lavender">
+            <p>HCl Volume</p>
+            <h3>20.0 mL</h3>
+        </div>
+
+        <div class="titration-mini titration-blue">
+            <p>NaOH Concentration</p>
+            <h3>0.100 M</h3>
+        </div>
+
+    </div>
+
+    <div class="titration-mini titration-mint">
+        <p>NaOH Volume at Equivalence</p>
+        <h3>30.0 mL</h3>
+    </div>
+
+    <h3>Step 1: Calculate moles of NaOH</h3>
+
+    <p>Convert 30.0 mL into 0.0300 L.</p>
+
+    <div class="titration-equation">
+        0.100 mol/L × 0.0300 L
+    </div>
+
+    <div class="titration-mini titration-lavender">
+        <strong>0.00300 mol NaOH</strong>
+    </div>
+
+    <h3>Step 2: Apply the mole ratio</h3>
+
+    <p>
+        The balanced equation has a 1:1 mole ratio.
+    </p>
+
+    <div class="titration-equation">
+
+        <span>
+            0.00300 <s class="titration-cancel">mol NaOH</s>
+        </span>
+
+        <span>×</span>
+
+        <span class="titration-fraction">
+            <span>1 mol HCl</span>
+            <span>1 <s class="titration-cancel">mol NaOH</s></span>
+        </span>
+
+    </div>
+
+    <p>0.00300 mol HCl</p>
+
+    <h3>Step 3: Calculate molarity</h3>
+
+    <div class="titration-equation">
+
+        <span>M =</span>
+
+        <span class="titration-fraction">
+            <span>0.00300 mol</span>
+            <span>0.0200 L</span>
+        </span>
+
+    </div>
+
+    <div class="example-final">
+        <p>FINAL ANSWER</p>
+        <h2>0.150 M HCl</h2>
+    </div>
+
+</section>
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 02</span>
+
+    <h2>Using a Different Mole Ratio</h2>
+
+    <p>
+        A 25.0 mL sample of Ca(OH)₂ has an equivalence
+        volume of 15.0 mL of 0.0200 M HCl.
+        Calculate the concentration of Ca(OH)₂.
+    </p>
+
+    <div class="titration-equation">
+        Ca(OH)₂ + 2HCl → CaCl₂ + 2H₂O
+    </div>
+
+    <h3>Step 1: Calculate moles of HCl</h3>
+
+    <div class="titration-equation">
+        0.0200 × 0.0150 = 0.000300 mol
+    </div>
+
+    <h3>Step 2: Apply the mole ratio</h3>
+
+    <p>
+        Two moles of HCl react with one mole of Ca(OH)₂.
+    </p>
+
+    <div class="titration-equation">
+
+        <span>
+            0.000300 <s class="titration-cancel">mol HCl</s>
+        </span>
+
+        <span>×</span>
+
+        <span class="titration-fraction">
+            <span>1 mol Ca(OH)₂</span>
+            <span>2 <s class="titration-cancel">mol HCl</s></span>
+        </span>
+
+    </div>
+
+    <p>0.000150 mol Ca(OH)₂</p>
+
+    <h3>Step 3: Calculate molarity</h3>
+
+    <div class="titration-equation">
+
+        <span>M =</span>
+
+        <span class="titration-fraction">
+            <span>0.000150 mol</span>
+            <span>0.0250 L</span>
+        </span>
+
+    </div>
+
+    <div class="example-final">
+        <p>FINAL ANSWER</p>
+        <h2>0.00600 M Ca(OH)₂</h2>
+    </div>
+
+</section>
+
+</div>
+
+<!-- TIPS -->
+
+<section class="common-mistakes" id="tips">
+
+    <div class="mistakes-header">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <h2>Watch out with Milli!</h2>
+            <p>Common titration mistakes.</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">1</span>
+        <div>
+            <h4>Forgetting to Convert Volume</h4>
+            <p>Use liters when calculating moles with molarity.</p>
+        </div>
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">2</span>
+        <div>
+            <h4>Assuming Every Reaction Has a 1:1 Ratio</h4>
+            <p>Always use the coefficients in the balanced equation.</p>
+        </div>
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">3</span>
+        <div>
+            <h4>Confusing Endpoint and Equivalence Point</h4>
+            <p>
+                The endpoint is observed, while the equivalence
+                point is determined by stoichiometry.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<!-- PRACTICE -->
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">
+        INTRODUCTION TO TITRATION
+    </p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+
+        <button class="answer-option">
+            <span class="answer-letter">A</span><span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span><span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span><span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span><span></span>
+        </button>
+
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>
+        Check answer
+    </button>
+
+</section>
+
+</main>
+
+<script src="../js/labs/titration-lab.js"></script>
+<script src="../questions/titration-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

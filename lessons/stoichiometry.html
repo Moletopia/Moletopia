@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Stoichiometry | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/stoichiometry.css">
+</head>
+
+<body class="stoichiometry-page"
+      data-world-link="../worlds/reactions.html"
+      data-world-name="Reaction Realm">
+
+<main class="lesson-page">
+
+<a href="../worlds/reactions.html" class="back-link">
+    ← Back to Reaction Realm
+</a>
+
+<section class="unit-banner">
+    <div>
+        <p>REACTION REALM · TOPIC 4.5</p>
+        <h1>Stoichiometry</h1>
+        <p>Calculate the amounts of reactants and products in chemical reactions.</p>
+    </div>
+</section>
+
+<nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<!-- INTRODUCTION -->
+
+<section class="lesson-card stoich-intro" id="learn">
+
+    <h2>What Is Stoichiometry?</h2>
+
+    <p>
+        Stoichiometry uses a balanced chemical equation
+        to calculate the amounts of reactants consumed
+        and products formed.
+    </p>
+
+    <div class="stoich-white">
+
+        <h3>Understanding Mole Ratios</h3>
+
+        <div class="stoich-equation">
+            2Mg + O₂ → 2MgO
+        </div>
+
+        <div class="stoich-three">
+
+            <div class="stoich-mini stoich-lavender">
+                <h2>2 mol</h2>
+                <strong>Mg</strong>
+            </div>
+
+            <div class="stoich-mini stoich-blue">
+                <h2>1 mol</h2>
+                <strong>O₂</strong>
+            </div>
+
+            <div class="stoich-mini stoich-mint">
+                <h2>2 mol</h2>
+                <strong>MgO</strong>
+            </div>
+
+        </div>
+
+        <p>
+            The coefficients in a balanced equation
+            provide the mole ratios between substances.
+        </p>
+
+        <h3>Possible Conversion Factors</h3>
+
+        <div class="stoich-equation">
+
+            <span class="stoich-fraction">
+                <span>2 mol MgO</span>
+                <span>2 mol Mg</span>
+            </span>
+
+            <span class="stoich-fraction">
+                <span>1 mol O₂</span>
+                <span>2 mol Mg</span>
+            </span>
+
+        </div>
+
+        <p>
+            Choose the conversion factor that cancels
+            the unwanted unit and leaves the desired unit.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ROADMAP -->
+
+<section class="lesson-card stoich-roadmap">
+
+    <h2>The Stoichiometry Roadmap</h2>
+
+    <p>
+        When converting between the masses of two
+        substances, always use moles and the mole ratio.
+    </p>
+
+    <div class="stoich-white">
+
+        <div class="stoich-path">
+
+            <div class="stoich-node stoich-lavender">
+                Grams of Substance A
+            </div>
+
+            <div class="stoich-arrow">
+                ↓ Divide by molar mass of A
+            </div>
+
+            <div class="stoich-node stoich-blue">
+                Moles of Substance A
+            </div>
+
+            <div class="stoich-arrow">
+                ↓ Multiply by mole ratio
+            </div>
+
+            <div class="stoich-node stoich-mint">
+                Moles of Substance B
+            </div>
+
+            <div class="stoich-arrow">
+                ↓ Multiply by molar mass of B
+            </div>
+
+            <div class="stoich-node stoich-pink">
+                Grams of Substance B
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="milli-tip">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <strong>Milli's little reminder</strong>
+            <p>
+                A mole ratio converts moles of one substance
+                into moles of another, not grams into grams.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LIMITING REACTANTS -->
+
+<section class="lesson-card stoich-limiting">
+
+    <h2>Limiting and Excess Reactants</h2>
+
+    <p>
+        When reactants are not present in the exact
+        mole ratio, one reactant may be consumed
+        before the others.
+    </p>
+
+    <div class="stoich-two">
+
+        <div class="stoich-mini stoich-pink">
+
+            <h3>Limiting Reactant</h3>
+
+            <p>
+                The reactant that is consumed first
+                and determines the maximum amount
+                of product formed.
+            </p>
+
+        </div>
+
+        <div class="stoich-mini stoich-blue">
+
+            <h3>Excess Reactant</h3>
+
+            <p>
+                The reactant that remains after the
+                limiting reactant has been completely consumed.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="stoich-white">
+
+        <h3>How to Find the Limiting Reactant</h3>
+
+        <ol class="stoich-steps">
+
+            <li>Write a balanced chemical equation.</li>
+
+            <li>Convert the amount of each reactant into moles.</li>
+
+            <li>
+                Calculate how much of the same product
+                each reactant can form.
+            </li>
+
+            <li>
+                The reactant that produces less product
+                is the limiting reactant.
+            </li>
+
+        </ol>
+
+        <p>
+            If both reactants produce the same amount,
+            they are present in the exact mole ratio.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE LAB -->
+
+<section class="lesson-card stoich-lab" id="lab">
+
+    <h2>Limiting Reactant Explorer</h2>
+
+    <p>
+        Adjust the amount of each reactant and observe
+        how the amount of product changes.
+    </p>
+
+    <div class="stoich-white">
+
+        <div class="stoich-equation">
+            MgCl₂ + 2NaOH → Mg(OH)₂ + 2NaCl
+        </div>
+
+        <div class="stoich-two">
+
+            <div class="stoich-mini stoich-lavender">
+
+                <label for="mg-slider">
+                    <strong>MgCl₂</strong>
+                </label>
+
+                <h2 id="mg-value">3.0 mol</h2>
+
+                <input type="range" id="mg-slider"
+                       min="1" max="8" value="3" step="1">
+
+            </div>
+
+            <div class="stoich-mini stoich-blue">
+
+                <label for="naoh-slider">
+                    <strong>NaOH</strong>
+                </label>
+
+                <h2 id="naoh-value">4.0 mol</h2>
+
+                <input type="range" id="naoh-slider"
+                       min="1" max="8" value="4" step="1">
+
+            </div>
+
+        </div>
+
+        <h3>Possible Mg(OH)₂ Produced</h3>
+
+        <div class="stoich-bar-heading">
+            <span>From MgCl₂</span>
+            <strong id="mg-possible">3.0 mol</strong>
+        </div>
+
+        <div class="stoich-bar-track">
+
+            <div class="stoich-bar purple-bar"
+                 id="mg-product-bar"></div>
+
+        </div>
+
+        <div class="stoich-bar-heading">
+            <span>From NaOH</span>
+            <strong id="naoh-possible">2.0 mol</strong>
+        </div>
+
+        <div class="stoich-bar-track">
+
+            <div class="stoich-bar blue-bar"
+                 id="naoh-product-bar"></div>
+
+        </div>
+
+        <div class="stoich-two">
+
+            <div class="stoich-mini stoich-pink">
+                <p>LIMITING REACTANT</p>
+                <h2 id="limiting-result">NaOH</h2>
+            </div>
+
+            <div class="stoich-mini stoich-mint">
+                <p>PRODUCT FORMED</p>
+                <h2 id="product-result">2.0 mol</h2>
+            </div>
+
+        </div>
+
+        <div class="stoich-remaining">
+
+            <h3>Reactants Remaining</h3>
+
+            <div class="stoich-bar-heading">
+                <span>MgCl₂</span>
+                <strong id="mg-remaining">1.0 mol</strong>
+            </div>
+
+            <div class="stoich-bar-heading">
+                <span>NaOH</span>
+                <strong id="naoh-remaining">0.0 mol</strong>
+            </div>
+
+        </div>
+
+        <p class="stoich-note">
+            This model assumes the reaction goes
+            to completion.
+        </p>
+
+        <button id="stoich-reset">Reset</button>
+
+    </div>
+
+</section>
+
+<!-- PERCENT YIELD -->
+
+<section class="lesson-card stoich-yield">
+
+    <h2>Percent Yield</h2>
+
+    <div class="stoich-two">
+
+        <div class="stoich-mini stoich-lavender">
+
+            <h3>Theoretical Yield</h3>
+
+            <p>
+                The maximum amount of product predicted
+                using stoichiometric calculations.
+            </p>
+
+        </div>
+
+        <div class="stoich-mini stoich-mint">
+
+            <h3>Actual Yield</h3>
+
+            <p>
+                The amount of product obtained
+                experimentally.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="stoich-equation">
+
+        <span>Percent yield =</span>
+
+        <span class="stoich-fraction">
+            <span>Actual yield</span>
+            <span>Theoretical yield</span>
+        </span>
+
+        <span>× 100</span>
+
+    </div>
+
+    <div class="stoich-white">
+
+        <div class="stoich-bar-heading">
+            <span>Theoretical yield</span>
+            <strong>20.0 g</strong>
+        </div>
+
+        <div class="stoich-bar-track">
+            <div class="stoich-bar purple-bar"
+                 style="width:100%;"></div>
+        </div>
+
+        <div class="stoich-bar-heading">
+            <span>Actual yield</span>
+            <strong>17.0 g</strong>
+        </div>
+
+        <div class="stoich-bar-track">
+            <div class="stoich-bar green-bar"
+                 style="width:85%;"></div>
+        </div>
+
+        <div class="stoich-equation">
+
+            <span class="stoich-fraction">
+                <span>17.0 g</span>
+                <span>20.0 g</span>
+            </span>
+
+            <span>× 100 = 85.0%</span>
+
+        </div>
+
+    </div>
+
+    <p>
+        Actual yield may be lower than theoretical yield
+        because of incomplete reactions, side reactions,
+        or product loss.
+    </p>
+
+</section>
+
+<!-- WORKED EXAMPLES -->
+
+<div id="examples">
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 01</span>
+
+    <h2>Mass-to-Mass Stoichiometry</h2>
+
+    <p>
+        How many grams of CO₂ can form from 25.0 g of CaCO₃?
+    </p>
+
+    <div class="stoich-equation">
+        CaCO₃ → CaO + CO₂
+    </div>
+
+    <div class="stoich-two">
+
+        <div class="stoich-mini stoich-lavender">
+            <p>Molar mass of CaCO₃</p>
+            <h3>100.09 g/mol</h3>
+        </div>
+
+        <div class="stoich-mini stoich-mint">
+            <p>Molar mass of CO₂</p>
+            <h3>44.01 g/mol</h3>
+        </div>
+
+    </div>
+
+    <div class="example-step">
+
+        <span class="step-number">1</span>
+
+        <div>
+
+            <h4>Convert grams to moles</h4>
+
+            <div class="stoich-equation">
+
+                <span>25.0 <s class="stoich-cancel">g</s></span>
+
+                <span>×</span>
+
+                <span class="stoich-fraction">
+
+                    <span>1 mol CaCO₃</span>
+
+                    <span>
+                        100.09 <s class="stoich-cancel">g</s>
+                    </span>
+
+                </span>
+
+            </div>
+
+            <p>0.2498 mol CaCO₃</p>
+
+        </div>
+
+    </div>
+
+    <div class="example-step">
+
+        <span class="step-number">2</span>
+
+        <div>
+
+            <h4>Use the mole ratio</h4>
+
+            <div class="stoich-equation">
+
+                <span>
+                    0.2498
+                    <s class="stoich-cancel">mol CaCO₃</s>
+                </span>
+
+                <span>×</span>
+
+                <span class="stoich-fraction">
+
+                    <span>1 mol CO₂</span>
+
+                    <span>
+                        1 <s class="stoich-cancel">mol CaCO₃</s>
+                    </span>
+
+                </span>
+
+            </div>
+
+            <p>0.2498 mol CO₂</p>
+
+        </div>
+
+    </div>
+
+    <div class="example-step">
+
+        <span class="step-number">3</span>
+
+        <div>
+
+            <h4>Convert moles to grams</h4>
+
+            <div class="stoich-equation">
+
+                <span>
+                    0.2498 <s class="stoich-cancel">mol</s>
+                </span>
+
+                <span>×</span>
+
+                <span class="stoich-fraction">
+
+                    <span>44.01 g CO₂</span>
+
+                    <span>
+                        1 <s class="stoich-cancel">mol</s>
+                    </span>
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="example-final">
+        <p>FINAL ANSWER</p>
+        <h2>11.0 g CO₂</h2>
+    </div>
+
+</section>
+
+<!-- LIMITING EXAMPLE -->
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 02</span>
+
+    <h2>Finding the Limiting Reactant</h2>
+
+    <p>
+        If 3.0 mol of CaCl₂ and 2.0 mol of Na₂CO₃
+        react, which substance is limiting?
+    </p>
+
+    <div class="stoich-equation">
+        CaCl₂ + Na₂CO₃ → CaCO₃ + 2NaCl
+    </div>
+
+    <h3>Step 1: Calculate product from CaCl₂</h3>
+
+    <div class="stoich-equation">
+
+        <span>
+            3.0 <s class="stoich-cancel">mol CaCl₂</s>
+        </span>
+
+        <span>×</span>
+
+        <span class="stoich-fraction">
+
+            <span>1 mol CaCO₃</span>
+
+            <span>
+                1 <s class="stoich-cancel">mol CaCl₂</s>
+            </span>
+
+        </span>
+
+    </div>
+
+    <div class="stoich-mini stoich-lavender">
+        <strong>3.0 mol CaCO₃</strong>
+    </div>
+
+    <h3>Step 2: Calculate product from Na₂CO₃</h3>
+
+    <div class="stoich-equation">
+
+        <span>
+            2.0 <s class="stoich-cancel">mol Na₂CO₃</s>
+        </span>
+
+        <span>×</span>
+
+        <span class="stoich-fraction">
+
+            <span>1 mol CaCO₃</span>
+
+            <span>
+                1 <s class="stoich-cancel">mol Na₂CO₃</s>
+            </span>
+
+        </span>
+
+    </div>
+
+    <div class="stoich-mini stoich-blue">
+        <strong>2.0 mol CaCO₃</strong>
+    </div>
+
+    <h3>Step 3: Compare the amounts</h3>
+
+    <p>
+        Sodium carbonate produces less calcium carbonate,
+        so it is the limiting reactant.
+    </p>
+
+    <div class="example-final">
+        <p>LIMITING REACTANT</p>
+        <h2>Na₂CO₃</h2>
+        <h3>2.0 mol CaCO₃ formed</h3>
+    </div>
+
+</section>
+
+<!-- PERCENT YIELD EXAMPLE -->
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 03</span>
+
+    <h2>Calculating Percent Yield</h2>
+
+    <p>
+        The theoretical yield of magnesium oxide is
+        15.0 g, but the actual yield is 12.6 g.
+        Calculate the percent yield.
+    </p>
+
+    <div class="stoich-two">
+
+        <div class="stoich-mini stoich-lavender">
+            <p>Theoretical Yield</p>
+            <h2>15.0 g</h2>
+        </div>
+
+        <div class="stoich-mini stoich-mint">
+            <p>Actual Yield</p>
+            <h2>12.6 g</h2>
+        </div>
+
+    </div>
+
+    <div class="stoich-equation">
+
+        <span class="stoich-fraction">
+            <span>12.6 g</span>
+            <span>15.0 g</span>
+        </span>
+
+        <span>× 100</span>
+
+    </div>
+
+    <div class="example-final">
+        <p>FINAL ANSWER</p>
+        <h2>84.0%</h2>
+    </div>
+
+</section>
+
+</div>
+
+<!-- TIPS -->
+
+<section class="common-mistakes" id="tips">
+
+    <div class="mistakes-header">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <h2>Watch out with Milli!</h2>
+            <p>Common stoichiometry mistakes.</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">1</span>
+        <div>
+            <h4>Using an Unbalanced Equation</h4>
+            <p>Balance the equation before using its coefficients.</p>
+        </div>
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">2</span>
+        <div>
+            <h4>Applying Mole Ratios Directly to Grams</h4>
+            <p>Convert grams into moles before applying the mole ratio.</p>
+        </div>
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">3</span>
+        <div>
+            <h4>Choosing the Reactant With the Smallest Mass</h4>
+            <p>
+                The limiting reactant is determined by the
+                amount of product it can form, not its mass alone.
+            </p>
+        </div>
+    </div>
+
+    <div class="mistake">
+        <span class="mistake-number">4</span>
+        <div>
+            <h4>Reversing the Percent Yield Formula</h4>
+            <p>Actual yield belongs in the numerator.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- PRACTICE -->
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">STOICHIOMETRY</p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+
+        <button class="answer-option">
+            <span class="answer-letter">A</span><span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span><span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span><span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span><span></span>
+        </button>
+
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>
+        Check answer
+    </button>
+
+</section>
+
+</main>
+
+<script src="../js/labs/stoichiometry-lab.js"></script>
+<script src="../questions/stoichiometry-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Rate Law | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/rate-law.css">
+</head>
+
+<body class="rate-law-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.2</p>
+        <h1>Introduction to Rate Law</h1>
+        <p>Discover how concentration affects reaction rate.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is a Rate Law?</h2>
+
+        <p>
+            A rate law describes the relationship
+            between reactant concentrations and
+            the reaction rate.
+        </p>
+
+        <div class="rates-formula">
+            Rate = k[A]<sup>m</sup>[B]<sup>n</sup>
+        </div>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-lavender">
+                <h3>k</h3>
+                <p>Rate constant</p>
+            </div>
+
+            <div class="rates-mini rates-mint">
+                <h3>[A] and [B]</h3>
+                <p>Reactant concentrations</p>
+            </div>
+
+            <div class="rates-mini rates-pink">
+                <h3>m and n</h3>
+                <p>Individual reaction orders</p>
+            </div>
+
+            <div class="rates-mini law-butter">
+                <h3>m + n</h3>
+                <p>Overall reaction order</p>
+            </div>
+
+        </div>
+
+        <p>
+            Reaction orders are determined experimentally,
+            not from the coefficients of the overall
+            balanced equation.
+        </p>
+
+    </section>
+
+    <section class="lesson-card rates-white">
+
+        <h2>Understanding Reaction Order</h2>
+
+        <p>
+            Reaction order tells us how changing a
+            reactant's concentration affects the rate.
+        </p>
+
+        <div class="law-order rates-intro">
+
+            <div class="law-order-header">
+                <h3>Zero Order</h3>
+                <strong>1×</strong>
+            </div>
+
+            <div class="rates-formula">
+                Rate = k
+            </div>
+
+            <p>
+                Doubling the concentration does not
+                change the reaction rate.
+            </p>
+
+        </div>
+
+        <div class="law-order rates-mint">
+
+            <div class="law-order-header">
+                <h3>First Order</h3>
+                <strong>2×</strong>
+            </div>
+
+            <div class="rates-formula">
+                Rate = k[A]
+            </div>
+
+            <p>
+                Doubling the concentration doubles
+                the reaction rate.
+            </p>
+
+        </div>
+
+        <div class="law-order rates-lavender">
+
+            <div class="law-order-header">
+                <h3>Second Order</h3>
+                <strong>4×</strong>
+            </div>
+
+            <div class="rates-formula">
+                Rate = k[A]<sup>2</sup>
+            </div>
+
+            <p>
+                Doubling the concentration increases
+                the reaction rate by a factor of four.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Reaction Order Explorer</h2>
+
+        <p>
+            Change the reaction order and concentration
+            to observe how the rate changes.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="law-tabs">
+
+                <button data-order="0">Zero Order</button>
+
+                <button data-order="1">First Order</button>
+
+                <button data-order="2" class="active">
+                    Second Order
+                </button>
+
+            </div>
+
+            <div class="rates-slider-label">
+                <strong>Concentration Multiplier</strong>
+                <strong id="law-concentration">2.0×</strong>
+            </div>
+
+            <input type="range" id="law-slider"
+                min="1" max="3" step="0.5" value="2">
+
+            <div class="law-chart">
+
+                <div class="law-column">
+
+                    <strong>1×</strong>
+
+                    <div class="law-bar original-rate"></div>
+
+                    <p>Original Rate</p>
+
+                </div>
+
+                <div class="law-column">
+
+                    <strong id="law-rate-label">4×</strong>
+
+                    <div class="law-bar new-rate"
+                        id="law-rate-bar">
+                    </div>
+
+                    <p>New Rate</p>
+
+                </div>
+
+            </div>
+
+            <div class="rates-formula rates-lavender"
+                id="law-calculation">
+                2² = 4
+            </div>
+
+            <p id="law-explanation">
+                The reaction rate becomes four times
+                the original rate.
+            </p>
+
+            <button type="button" id="law-reset">
+                Reset Lab
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIMENTAL DATA -->
+
+    <section class="lesson-card rates-intro">
+
+        <h2>Determining Reaction Order</h2>
+
+        <p>
+            Compare experiments where only one reactant's
+            concentration changes.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <table class="law-table">
+
+                <thead>
+                    <tr>
+                        <th>Trial</th>
+                        <th>[A] (M)</th>
+                        <th>[B] (M)</th>
+                        <th>Rate (M/s)</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>0.10</td>
+                        <td>0.10</td>
+                        <td>0.020</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>0.20</td>
+                        <td>0.10</td>
+                        <td>0.080</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>0.20</td>
+                        <td>0.20</td>
+                        <td>0.160</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <div class="rates-mini rates-lavender">
+
+                <h3>Step 1: Compare Trials 1 and 2</h3>
+
+                <p>
+                    [A] doubles while [B] remains constant.
+                    The rate increases by a factor of four.
+                </p>
+
+                <div class="rates-formula">
+                    2<sup>m</sup> = 4 → m = 2
+                </div>
+
+                <strong>Second order with respect to A.</strong>
+
+            </div>
+
+            <div class="rates-mini rates-intro">
+
+                <h3>Step 2: Compare Trials 2 and 3</h3>
+
+                <p>
+                    [B] doubles while [A] remains constant.
+                    The rate doubles.
+                </p>
+
+                <div class="rates-formula">
+                    2<sup>n</sup> = 2 → n = 1
+                </div>
+
+                <strong>First order with respect to B.</strong>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Rate Law</strong>
+
+                <h2>
+                    Rate = k[A]<sup>2</sup>[B]
+                </h2>
+
+                <p>Overall order: 2 + 1 = 3</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RATE CONSTANT -->
+
+    <section class="lesson-card rates-lavender">
+
+        <h2>The Rate Constant (k)</h2>
+
+        <p>
+            The rate constant is the proportionality
+            constant in a rate law. For a given reaction
+            and mechanism, it changes with temperature.
+        </p>
+
+        <div class="rates-formula">
+            k = Rate / ([A]<sup>m</sup>[B]<sup>n</sup>)
+        </div>
+
+        <div class="rates-white rates-panel">
+
+            <h3>Units of k</h3>
+
+            <p>
+                The units of k depend on the overall
+                reaction order.
+            </p>
+
+            <table class="law-table">
+
+                <thead>
+                    <tr>
+                        <th>Overall Order</th>
+                        <th>Units of k</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Zero</td>
+                        <td>M·s<sup>−1</sup></td>
+                    </tr>
+
+                    <tr>
+                        <td>First</td>
+                        <td>s<sup>−1</sup></td>
+                    </tr>
+
+                    <tr>
+                        <td>Second</td>
+                        <td>M<sup>−1</sup>·s<sup>−1</sup></td>
+                    </tr>
+
+                    <tr>
+                        <td>Third</td>
+                        <td>M<sup>−2</sup>·s<sup>−1</sup></td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Determining Reaction Order</h2>
+
+            <p>
+                When the concentration of A triples,
+                the reaction rate increases by a factor
+                of nine. What is the reaction order
+                with respect to A?
+            </p>
+
+            <h3>Step 1: Set up the relationship</h3>
+
+            <div class="rates-formula rates-lavender">
+                3<sup>m</sup> = 9
+            </div>
+
+            <h3>Step 2: Solve for the exponent</h3>
+
+            <div class="rates-formula rates-lavender">
+                3<sup>2</sup> = 9
+            </div>
+
+            <div class="example-final">
+                <strong>Final Answer</strong>
+                <h2>Second Order</h2>
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Calculating the Rate Constant</h2>
+
+            <p>
+                A reaction has the following rate law:
+            </p>
+
+            <div class="rates-formula rates-lavender">
+                Rate = k[A]<sup>2</sup>[B]
+            </div>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+                    <p>Concentration of A</p>
+                    <h3>0.10 M</h3>
+                </div>
+
+                <div class="rates-mini rates-mint">
+                    <p>Concentration of B</p>
+                    <h3>0.10 M</h3>
+                </div>
+
+            </div>
+
+            <p>Initial rate = 0.020 M/s</p>
+
+            <h3>Step 1: Rearrange the rate law</h3>
+
+            <div class="rates-formula rates-lavender">
+                k = Rate / ([A]<sup>2</sup>[B])
+            </div>
+
+            <h3>Step 2: Substitute the values</h3>
+
+            <div class="rates-formula rates-lavender">
+                k = 0.020 / (0.10<sup>2</sup> × 0.10)
+            </div>
+
+            <div class="example-final">
+                <strong>Final Answer</strong>
+                <h2>
+                    20. M<sup>−2</sup>·s<sup>−1</sup>
+                </h2>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Using coefficients as reaction orders</h4>
+                <p>
+                    Reaction orders must generally
+                    be determined experimentally.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Comparing the wrong trials</h4>
+                <p>
+                    Choose trials where only one
+                    reactant concentration changes.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Forgetting the units of k</h4>
+                <p>
+                    The units of k depend on the
+                    overall reaction order.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            INTRODUCTION TO RATE LAW
+        </p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/rate-law-lab.js"></script>
+<script src="../questions/rate-law-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

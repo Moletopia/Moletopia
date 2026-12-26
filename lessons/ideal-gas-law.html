@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ideal Gas Law | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/ideal-gas-law.css">
+</head>
+
+<body class="gas-page"
+      data-world-link="../worlds/molecular.html"
+      data-world-name="Molecular Lagoon">
+
+<a href="../worlds/molecular.html" class="back-link">
+    ← Back to Molecular Lagoon
+</a>
+
+<section class="unit-banner gas-banner">
+
+    <p>MOLECULAR LAGOON · TOPIC 3.4</p>
+
+    <h1>Ideal Gas Law</h1>
+
+    <p>
+        Discover how pressure, volume, temperature,
+        and moles are connected.
+    </p>
+
+</section>
+
+<nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<!-- LEARN -->
+
+<section class="lesson-card gas-intro" id="learn">
+
+    <h2>The Ideal Gas Law</h2>
+
+    <p>
+        The ideal gas law describes how the pressure,
+        volume, temperature, and amount of a gas
+        relate to one another.
+    </p>
+
+    <div class="gas-formula-panel">
+
+        <div class="gas-main-equation">PV = nRT</div>
+
+        <div class="gas-variable-grid">
+
+            <div class="gas-variable gas-lavender">
+                <h3>P — Pressure</h3>
+                <p>Atmospheres (atm)</p>
+            </div>
+
+            <div class="gas-variable gas-blue">
+                <h3>V — Volume</h3>
+                <p>Liters (L)</p>
+            </div>
+
+            <div class="gas-variable gas-mint">
+                <h3>n — Amount</h3>
+                <p>Moles (mol)</p>
+            </div>
+
+            <div class="gas-variable gas-pink">
+                <h3>T — Temperature</h3>
+                <p>Kelvin (K)</p>
+            </div>
+
+        </div>
+
+        <div class="gas-constant">
+
+            <h3>Ideal Gas Constant (R)</h3>
+
+            <div class="gas-equation">
+
+                <span>0.08206</span>
+
+                <span class="fraction">
+
+                    <span>L · atm</span>
+
+                    <span>mol · K</span>
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONVERSIONS -->
+
+<section class="lesson-card gas-conversions">
+
+    <h2>Preparing Your Units</h2>
+
+    <div class="gas-variable-grid">
+
+        <div class="gas-variable gas-lavender">
+
+            <h3>Temperature</h3>
+
+            <p>Convert Celsius into Kelvin.</p>
+
+            <div class="gas-small-formula">
+                K = °C + 273.15
+            </div>
+
+            <p>25°C ≈ 298 K</p>
+
+        </div>
+
+        <div class="gas-variable gas-blue">
+
+            <h3>Pressure</h3>
+
+            <p>Use compatible pressure units.</p>
+
+            <div class="gas-small-formula">
+                1 atm = 101.325 kPa
+            </div>
+
+            <div class="gas-small-formula">
+                1 atm = 760 torr
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="gas-note">
+
+        <strong>Remember!</strong>
+
+        <p>
+            If pressure is measured in kPa, you can
+            use R = 8.314 L·kPa/(mol·K) instead.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- REARRANGING -->
+
+<section class="lesson-card gas-rearrange">
+
+    <h2>Rearranging the Ideal Gas Law</h2>
+
+    <div class="gas-variable-grid">
+
+        <div class="gas-variable gas-lavender">
+
+            <h3>Find Pressure</h3>
+
+            <div class="gas-equation">
+
+                <span>P =</span>
+
+                <span class="fraction">
+                    <span>nRT</span>
+                    <span>V</span>
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="gas-variable gas-blue">
+
+            <h3>Find Volume</h3>
+
+            <div class="gas-equation">
+
+                <span>V =</span>
+
+                <span class="fraction">
+                    <span>nRT</span>
+                    <span>P</span>
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="gas-variable gas-mint">
+
+            <h3>Find Moles</h3>
+
+            <div class="gas-equation">
+
+                <span>n =</span>
+
+                <span class="fraction">
+                    <span>PV</span>
+                    <span>RT</span>
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="gas-variable gas-pink">
+
+            <h3>Find Temperature</h3>
+
+            <div class="gas-equation">
+
+                <span>T =</span>
+
+                <span class="fraction">
+                    <span>PV</span>
+                    <span>nR</span>
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GAS RELATIONSHIPS -->
+
+<section class="lesson-card gas-relationships">
+
+    <h2>Understanding Gas Relationships</h2>
+
+    <div class="gas-relation gas-lavender">
+
+        <h3>Boyle's Law</h3>
+
+        <strong>Pressure and Volume</strong>
+
+        <p>
+            As volume decreases, pressure increases
+            when temperature and moles remain constant.
+        </p>
+
+        <div class="gas-small-formula">
+            P₁V₁ = P₂V₂
+        </div>
+
+    </div>
+
+    <div class="gas-relation gas-blue">
+
+        <h3>Charles's Law</h3>
+
+        <strong>Volume and Temperature</strong>
+
+        <p>
+            As Kelvin temperature increases, volume
+            increases when pressure and moles remain constant.
+        </p>
+
+        <div class="gas-equation">
+
+            <span class="fraction">
+                <span>V₁</span>
+                <span>T₁</span>
+            </span>
+
+            <span>=</span>
+
+            <span class="fraction">
+                <span>V₂</span>
+                <span>T₂</span>
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="gas-relation gas-pink">
+
+        <h3>Pressure–Temperature Relationship</h3>
+
+        <p>
+            As Kelvin temperature increases, pressure
+            increases when volume and moles remain constant.
+        </p>
+
+        <div class="gas-equation">
+
+            <span class="fraction">
+                <span>P₁</span>
+                <span>T₁</span>
+            </span>
+
+            <span>=</span>
+
+            <span class="fraction">
+                <span>P₂</span>
+                <span>T₂</span>
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="gas-relation gas-mint">
+
+        <h3>Avogadro's Law</h3>
+
+        <strong>Volume and Moles</strong>
+
+        <p>
+            Adding more gas particles increases volume
+            when pressure and temperature remain constant.
+        </p>
+
+        <div class="gas-equation">
+
+            <span class="fraction">
+                <span>V₁</span>
+                <span>n₁</span>
+            </span>
+
+            <span>=</span>
+
+            <span class="fraction">
+                <span>V₂</span>
+                <span>n₂</span>
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE LAB -->
+
+<section class="lesson-card gas-lab" id="lab">
+
+    <h2>Interactive Gas Lab</h2>
+
+    <p>
+        Move the sliders and observe the pressure
+        inside the container.
+    </p>
+
+    <div class="gas-lab-panel">
+
+        <div id="gas-piston"></div>
+
+        <div class="gas-slider-header">
+
+            <label for="gas-volume">Volume</label>
+
+            <strong id="gas-volume-value">2.5 L</strong>
+
+        </div>
+
+        <input type="range"
+            id="gas-volume"
+            class="gas-slider"
+            min="1"
+            max="5"
+            step="0.1"
+            value="2.5">
+
+        <div class="gas-slider-labels">
+
+            <span>1.0 L</span>
+
+            <span>5.0 L</span>
+
+        </div>
+
+        <div class="gas-slider-header">
+
+            <label for="gas-temperature">Temperature</label>
+
+            <strong id="gas-temperature-value">300 K</strong>
+
+        </div>
+
+        <input type="range"
+            id="gas-temperature"
+            class="gas-slider"
+            min="200"
+            max="600"
+            step="10"
+            value="300">
+
+        <div class="gas-slider-labels">
+
+            <span>200 K</span>
+
+            <span>600 K</span>
+
+        </div>
+
+        <div class="gas-variable-grid">
+
+            <div class="gas-variable gas-mint">
+
+                <p>AMOUNT OF GAS</p>
+
+                <h2>0.100 mol</h2>
+
+            </div>
+
+            <div class="gas-variable gas-lavender">
+
+                <p>PRESSURE</p>
+
+                <h2 id="gas-pressure">0.98 atm</h2>
+
+            </div>
+
+        </div>
+
+        <div class="gas-calculation">
+
+            <p>THE CALCULATION</p>
+
+            <div class="gas-equation">
+
+                <span>P =</span>
+
+                <span class="fraction">
+
+                    <span id="gas-numerator"></span>
+
+                    <span id="gas-denominator"></span>
+
+                </span>
+
+            </div>
+
+            <h2 id="gas-calculation-answer"></h2>
+
+        </div>
+
+        <button id="reset-gas" type="button">
+            Reset experiment
+        </button>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE 01 -->
+
+<section class="pastel-example" id="examples">
+
+    <span class="example-tag">WORKED EXAMPLE 01</span>
+
+    <h2>Calculating Pressure</h2>
+
+    <p>
+        A 2.00 L container holds 0.500 mol of gas
+        at 300. K. What is its pressure?
+    </p>
+
+    <div class="gas-example-data">
+
+        <div class="gas-variable gas-blue">
+
+            <p>Volume</p>
+
+            <h3>2.00 L</h3>
+
+        </div>
+
+        <div class="gas-variable gas-mint">
+
+            <p>Amount</p>
+
+            <h3>0.500 mol</h3>
+
+        </div>
+
+        <div class="gas-variable gas-pink">
+
+            <p>Temperature</p>
+
+            <h3>300. K</h3>
+
+        </div>
+
+    </div>
+
+    <h3>Step 1: Rearrange the equation</h3>
+
+    <div class="gas-small-formula">
+
+        <div class="gas-equation">
+
+            <span>P =</span>
+
+            <span class="fraction">
+                <span>nRT</span>
+                <span>V</span>
+            </span>
+
+        </div>
+
+    </div>
+
+    <h3>Step 2: Substitute the values</h3>
+
+    <div class="gas-small-formula">
+
+        <div class="gas-equation">
+
+            <span>P =</span>
+
+            <span class="fraction">
+                <span>(0.500)(0.08206)(300.)</span>
+                <span>2.00</span>
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="gas-final-answer">
+
+        <p>FINAL ANSWER</p>
+
+        <h2>6.15 atm</h2>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE 02 -->
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 02</span>
+
+    <h2>Calculating Volume</h2>
+
+    <p>
+        What volume does 0.250 mol of gas occupy
+        at 298 K and 0.950 atm?
+    </p>
+
+    <div class="gas-example-data">
+
+        <div class="gas-variable gas-lavender">
+
+            <p>Pressure</p>
+
+            <h3>0.950 atm</h3>
+
+        </div>
+
+        <div class="gas-variable gas-mint">
+
+            <p>Amount</p>
+
+            <h3>0.250 mol</h3>
+
+        </div>
+
+        <div class="gas-variable gas-pink">
+
+            <p>Temperature</p>
+
+            <h3>298 K</h3>
+
+        </div>
+
+    </div>
+
+    <h3>Step 1: Rearrange the equation</h3>
+
+    <div class="gas-small-formula">
+
+        <div class="gas-equation">
+
+            <span>V =</span>
+
+            <span class="fraction">
+                <span>nRT</span>
+                <span>P</span>
+            </span>
+
+        </div>
+
+    </div>
+
+    <h3>Step 2: Substitute the values</h3>
+
+    <div class="gas-small-formula">
+
+        <div class="gas-equation">
+
+            <span>V =</span>
+
+            <span class="fraction">
+                <span>(0.250)(0.08206)(298)</span>
+                <span>0.950</span>
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="gas-final-answer">
+
+        <p>FINAL ANSWER</p>
+
+        <h2>6.44 L</h2>
+
+    </div>
+
+</section>
+
+<!-- MILLI'S TIPS -->
+
+<section class="common-mistakes" id="tips">
+
+    <div class="mistakes-header">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <h2>Common Mistakes</h2>
+            <p>Milli's tips!</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">1</span>
+
+        <div>
+
+            <h4>Using Celsius instead of Kelvin</h4>
+
+            <p>Always convert temperature before using PV = nRT.</p>
+
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">2</span>
+
+        <div>
+
+            <h4>Using the wrong units</h4>
+
+            <p>
+                Make sure your pressure and volume
+                units are compatible with your value of R.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">3</span>
+
+        <div>
+
+            <h4>Forgetting which variables stay constant</h4>
+
+            <p>
+                A gas law relationship only applies
+                under its stated conditions.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRACTICE -->
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">IDEAL GAS LAW</p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+
+        <button class="answer-option">
+            <span class="answer-letter">A</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>
+        Check answer
+    </button>
+
+</section>
+
+<script src="../js/labs/ideal-gas-lab.js"></script>
+<script src="../questions/ideal-gas-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

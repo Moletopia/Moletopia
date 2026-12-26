@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chromatography | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/chromatography.css">
+</head>
+
+<body class="chromatography-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.9</p>
+            <h1>Separation of Solutions and Mixtures</h1>
+            <p>Explore how chromatography separates substances.</p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card chromatography-intro" id="learn">
+
+        <h2>What Is Chromatography?</h2>
+
+        <p>
+            Chromatography is a technique used to separate
+            components of a mixture based on differences
+            in their attractions to a stationary phase
+            and a mobile phase.
+        </p>
+
+        <div class="chromatography-grid">
+
+            <div class="chromatography-lavender">
+
+                <h3>Stationary Phase</h3>
+
+                <p>The phase that remains in place.</p>
+
+                <strong>Example: Chromatography paper</strong>
+
+            </div>
+
+            <div class="chromatography-mint">
+
+                <h3>Mobile Phase</h3>
+
+                <p>
+                    The phase that moves through
+                    the stationary phase.
+                </p>
+
+                <strong>Example: Solvent</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card">
+
+        <h2>Paper Chromatography</h2>
+
+        <p>
+            As the solvent moves through the paper,
+            dissolved substances travel different
+            distances depending on their interactions
+            with the stationary and mobile phases.
+        </p>
+
+        <div class="chromatography-diagram">
+
+            <svg viewBox="0 0 320 280">
+
+                <rect x="45" y="15"
+                    width="120" height="230"
+                    rx="6" fill="#FFF7F0"
+                    stroke="#C4B0CF"
+                    stroke-width="1.5"/>
+
+                <rect x="25" y="226"
+                    width="160" height="35"
+                    rx="5" fill="#DCE6F8"
+                    opacity="0.8"/>
+
+                <line x1="46" y1="207"
+                    x2="164" y2="207"
+                    stroke="#806A92"
+                    stroke-dasharray="5 4"/>
+
+                <line x1="46" y1="40"
+                    x2="164" y2="40"
+                    stroke="#806A92"
+                    stroke-dasharray="5 4"/>
+
+                <ellipse cx="105" cy="73"
+                    rx="14" ry="9"
+                    fill="#B69BD7"/>
+
+                <ellipse cx="105" cy="125"
+                    rx="14" ry="9"
+                    fill="#E7A8B8"/>
+
+                <ellipse cx="105" cy="177"
+                    rx="14" ry="9"
+                    fill="#99C5AF"/>
+
+                <g stroke="#806A92" stroke-width="1">
+
+                    <line x1="165" y1="40"
+                        x2="185" y2="40"/>
+
+                    <line x1="120" y1="73"
+                        x2="185" y2="73"/>
+
+                    <line x1="165" y1="207"
+                        x2="185" y2="207"/>
+
+                    <line x1="185" y1="240"
+                        x2="195" y2="240"/>
+
+                </g>
+
+                <g fill="#59466C" font-size="11">
+
+                    <text x="190" y="44">
+                        Solvent front
+                    </text>
+
+                    <text x="190" y="77">
+                        Separated solute
+                    </text>
+
+                    <text x="190" y="211">
+                        Origin line
+                    </text>
+
+                    <text x="200" y="244">
+                        Solvent
+                    </text>
+
+                </g>
+
+            </svg>
+
+        </div>
+
+        <div class="chromatography-grid">
+
+            <div class="chromatography-lavender">
+
+                <h3>Stronger Stationary Phase Attraction</h3>
+
+                <p>
+                    The substance interacts more strongly
+                    with the stationary phase and travels
+                    a shorter distance.
+                </p>
+
+            </div>
+
+            <div class="chromatography-mint">
+
+                <h3>Stronger Mobile Phase Attraction</h3>
+
+                <p>
+                    The substance interacts more favorably
+                    with the mobile phase and generally
+                    travels farther.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- POLARITY -->
+
+    <section class="lesson-card chromatography-polarity">
+
+        <h2>How Does Polarity Affect Separation?</h2>
+
+        <p>
+            The polarity of a substance influences
+            its intermolecular attractions to the
+            stationary and mobile phases.
+        </p>
+
+        <div class="chromatography-white">
+
+            <h3>Polar Stationary Phase</h3>
+
+            <p>
+                Polar substances often interact more strongly
+                with a polar stationary phase, causing them
+                to travel shorter distances when the mobile
+                phase is relatively nonpolar.
+            </p>
+
+            <div class="chromatography-reminder">
+
+                Always consider the polarity of both
+                the stationary phase and the mobile phase
+                when predicting movement.
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CHROMATOGRAPHY LAB -->
+
+    <section class="lesson-card chromatography-lab" id="lab">
+
+        <h2>Chromatography Lab</h2>
+
+        <p>
+            Explore how solvent movement and solvent polarity
+            affect the separation of three hypothetical solutes.
+        </p>
+
+        <div class="chromatography-white">
+
+            <div class="chromatography-buttons">
+
+                <button class="solvent-option active"
+                    data-solvent="less-polar">
+                    Less Polar Solvent
+                </button>
+
+                <button class="solvent-option"
+                    data-solvent="more-polar">
+                    More Polar Solvent
+                </button>
+
+            </div>
+
+            <div class="chromatography-lab-layout">
+
+                <div class="chromatography-controls">
+
+                    <h3>Solvent Movement</h3>
+
+                    <div class="chromatography-slider-label">
+
+                        <label for="solvent-slider">
+                            Progress
+                        </label>
+
+                        <strong id="solvent-progress">
+                            100%
+                        </strong>
+
+                    </div>
+
+                    <input type="range"
+                        id="solvent-slider"
+                        min="0"
+                        max="100"
+                        value="100">
+
+                    <div class="solvent-range">
+                        <span>Start</span>
+                        <span>Finish</span>
+                    </div>
+
+                    <div class="solvent-front-result">
+
+                        <p>SOLVENT FRONT</p>
+
+                        <h2 id="solvent-front-distance">
+                            8.00 cm
+                        </h2>
+
+                    </div>
+
+                    <div class="solute-results">
+
+                        <div class="solute-result">
+
+                            <span>
+                                <i class="solute-a"></i>
+                                Solute A
+                            </span>
+
+                            <strong id="solute-a-distance">
+                                1.20 cm
+                            </strong>
+
+                        </div>
+
+                        <div class="solute-result">
+
+                            <span>
+                                <i class="solute-b"></i>
+                                Solute B
+                            </span>
+
+                            <strong id="solute-b-distance">
+                                2.80 cm
+                            </strong>
+
+                        </div>
+
+                        <div class="solute-result">
+
+                            <span>
+                                <i class="solute-c"></i>
+                                Solute C
+                            </span>
+
+                            <strong id="solute-c-distance">
+                                6.00 cm
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <button id="chromatography-reset">
+                        Reset
+                    </button>
+
+                </div>
+
+                <div class="chromatography-model">
+
+                    <svg id="chromatography-explorer"
+                        viewBox="0 0 280 250">
+                    </svg>
+
+                    <p>Polar stationary phase</p>
+
+                </div>
+
+            </div>
+
+            <div class="chromatography-reminder"
+                id="chromatography-observation"
+                aria-live="polite">
+
+                Different attractions cause the
+                three solutes to travel different distances.
+
+            </div>
+
+            <p class="chromatography-note">
+                This simplified model uses hypothetical
+                retention factors rather than experimental data.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- RETENTION FACTOR -->
+
+    <section class="lesson-card chromatography-retention">
+
+        <h2>Retention Factor (R<sub>f</sub>)</h2>
+
+        <p>
+            The retention factor describes the distance
+            traveled by a substance relative to the
+            distance traveled by the solvent front.
+        </p>
+
+        <div class="chromatography-equation">
+
+            <span>R<sub>f</sub> =</span>
+
+            <span class="chromatography-fraction">
+
+                <span>Distance traveled by solute</span>
+
+                <span>Distance traveled by solvent front</span>
+
+            </span>
+
+        </div>
+
+        <div class="chromatography-grid">
+
+            <div class="chromatography-white">
+
+                <h3>Lower R<sub>f</sub></h3>
+
+                <p>
+                    The substance traveled a shorter
+                    distance relative to the solvent front.
+                </p>
+
+            </div>
+
+            <div class="chromatography-white">
+
+                <h3>Higher R<sub>f</sub></h3>
+
+                <p>
+                    The substance traveled a greater
+                    distance relative to the solvent front.
+                </p>
+
+            </div>
+
+        </div>
+
+        <p>
+            <strong>
+                R<sub>f</sub> is unitless and ranges from 0 to 1.
+            </strong>
+        </p>
+
+    </section>
+
+    <!-- OTHER SEPARATION METHODS -->
+
+    <section class="lesson-card">
+
+        <h2>Other Separation Techniques</h2>
+
+        <div class="chromatography-grid">
+
+            <div class="chromatography-lavender">
+
+                <h3>Filtration</h3>
+
+                <p>
+                    Separates an insoluble solid from
+                    a fluid using differences in particle size.
+                </p>
+
+            </div>
+
+            <div class="chromatography-mint">
+
+                <h3>Distillation</h3>
+
+                <p>
+                    Separates substances based on
+                    differences in volatility and boiling point.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="chromatography-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Calculating the Retention Factor</h3>
+
+            <p>
+                A substance travels 3.2 cm from the
+                origin line, while the solvent front
+                travels 8.0 cm. Calculate its retention factor.
+            </p>
+
+            <h3>Step 1: Identify the Given Values</h3>
+
+            <div class="chromatography-grid">
+
+                <div class="chromatography-lavender">
+                    <p>Solute distance</p>
+                    <h3>3.2 cm</h3>
+                </div>
+
+                <div class="chromatography-mint">
+                    <p>Solvent front distance</p>
+                    <h3>8.0 cm</h3>
+                </div>
+
+            </div>
+
+            <h3>Step 2: Calculate R<sub>f</sub></h3>
+
+            <div class="chromatography-equation">
+
+                <span>R<sub>f</sub> =</span>
+
+                <span class="chromatography-fraction">
+
+                    <span>3.2 cm</span>
+
+                    <span>8.0 cm</span>
+
+                </span>
+
+            </div>
+
+            <div class="chromatography-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>0.40</h2>
+
+            </div>
+
+        </div>
+
+        <div class="chromatography-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Comparing Intermolecular Attractions</h3>
+
+            <p>
+                Two substances are separated using the
+                same stationary and mobile phases.
+                Substance X has an R<sub>f</sub> of 0.25,
+                while substance Y has an R<sub>f</sub> of 0.75.
+            </p>
+
+            <p>
+                Which substance is retained more strongly
+                by the stationary phase relative to the mobile phase?
+            </p>
+
+            <div class="chromatography-grid">
+
+                <div class="chromatography-pink comparison-result">
+
+                    <h3>Substance X</h3>
+
+                    <h2>0.25</h2>
+
+                    <p>Shorter distance traveled</p>
+
+                </div>
+
+                <div class="chromatography-lavender comparison-result">
+
+                    <h3>Substance Y</h3>
+
+                    <h2>0.75</h2>
+
+                    <p>Greater distance traveled</p>
+
+                </div>
+
+            </div>
+
+            <div class="chromatography-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h3>Substance X</h3>
+
+                <p>
+                    Substance X travels a shorter distance
+                    because it is retained more strongly
+                    by the stationary phase relative to
+                    the mobile phase.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Common Mistakes</h2>
+                <p>Milli's tips!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Measuring from the bottom of the paper</h4>
+
+                <p>
+                    Measure both distances from
+                    the origin line.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Reversing the retention factor equation</h4>
+
+                <p>
+                    Divide the solute distance by
+                    the solvent front distance.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Assuming Rf is always constant</h4>
+
+                <p>
+                    Retention factors depend on the
+                    stationary phase, mobile phase,
+                    and experimental conditions.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            CHROMATOGRAPHY
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/chromatography-lab.js"></script>
+<script src="../questions/chromatography-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elementary Reactions | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/elementary-reactions.css">
+</head>
+
+<body class="elementary-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.4</p>
+        <h1>Elementary Reactions</h1>
+        <p>Explore the individual steps of a chemical reaction.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is an Elementary Reaction?</h2>
+
+        <p>
+            An elementary reaction is a reaction that
+            occurs in a single step at the molecular level.
+        </p>
+
+        <p>
+            Many chemical reactions occur through
+            multiple elementary steps. Together,
+            these steps make up a reaction mechanism.
+        </p>
+
+        <div class="rates-mini rates-white">
+
+            <h3>Molecularity</h3>
+
+            <p>
+                Molecularity is the number of reacting
+                particles involved in a single elementary step.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- TYPES -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Types of Elementary Reactions</h2>
+
+        <div class="elementary-type rates-lavender">
+
+            <h3>Unimolecular</h3>
+
+            <div class="elementary-model">
+
+                <div class="el-particle el-purple">A</div>
+
+                <span class="el-arrow">→</span>
+
+                <div class="el-particle el-mint">B</div>
+
+                <span>+</span>
+
+                <div class="el-particle el-pink">C</div>
+
+            </div>
+
+            <p>One reactant particle is involved.</p>
+
+            <div class="rates-formula">
+                A → B + C
+            </div>
+
+            <strong>Rate = k[A]</strong>
+
+        </div>
+
+        <div class="elementary-type rates-mint">
+
+            <h3>Bimolecular</h3>
+
+            <div class="elementary-model">
+
+                <div class="el-particle el-purple">A</div>
+
+                <span>+</span>
+
+                <div class="el-particle el-pink">B</div>
+
+                <span class="el-arrow">→</span>
+
+                <div class="el-bonded">
+
+                    <div class="el-particle el-purple">A</div>
+
+                    <div class="el-particle el-pink">B</div>
+
+                </div>
+
+            </div>
+
+            <p>Two reactant particles are involved.</p>
+
+            <div class="rates-formula">
+                A + B → AB
+            </div>
+
+            <strong>Rate = k[A][B]</strong>
+
+        </div>
+
+        <div class="elementary-type rates-pink">
+
+            <h3>Termolecular</h3>
+
+            <div class="elementary-model">
+
+                <div class="el-particle el-purple">A</div>
+
+                <span>+</span>
+
+                <div class="el-particle el-purple">A</div>
+
+                <span>+</span>
+
+                <div class="el-particle el-pink">B</div>
+
+            </div>
+
+            <p>Three reactant particles are involved.</p>
+
+            <div class="rates-formula">
+                2A + B → A<sub>2</sub>B
+            </div>
+
+            <strong>Rate = k[A]<sup>2</sup>[B]</strong>
+
+            <p>
+                Termolecular reactions are rare because
+                three particles must interact at the same time.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- RATE LAWS -->
+
+    <section class="lesson-card rates-intro">
+
+        <h2>Elementary Steps and Rate Laws</h2>
+
+        <p>
+            For an elementary reaction, the coefficients
+            of the reactants become the exponents
+            in the rate law.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="rates-formula rates-lavender">
+                2A + B → Products
+            </div>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <h3>2A</h3>
+
+                    <p>Second order in A</p>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <h3>1B</h3>
+
+                    <p>First order in B</p>
+
+                </div>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Rate Law</strong>
+
+                <h2>Rate = k[A]<sup>2</sup>[B]</h2>
+
+                <p>Overall order = 3</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            <strong>Remember:</strong>
+            This rule only applies when the reaction
+            is identified as an elementary step.
+        </p>
+
+    </section>
+
+    <!-- LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Elementary Reaction Explorer</h2>
+
+        <p>
+            Select an elementary reaction to compare
+            molecularity and its rate law.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="el-tabs">
+
+                <button data-el-type="uni" class="active">
+                    Unimolecular
+                </button>
+
+                <button data-el-type="bi">
+                    Bimolecular
+                </button>
+
+                <button data-el-type="tri">
+                    Termolecular
+                </button>
+
+            </div>
+
+            <div id="el-lab-model"
+                class="elementary-model el-lab-model">
+            </div>
+
+            <div class="rates-formula rates-lavender"
+                id="el-equation">
+            </div>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <p>Molecularity</p>
+
+                    <h3 id="el-molecularity">1</h3>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <p>Overall Order</p>
+
+                    <h3 id="el-overall-order">1</h3>
+
+                </div>
+
+            </div>
+
+            <div class="rates-formula rates-mint"
+                id="el-rate-law">
+            </div>
+
+            <p id="el-description"></p>
+
+            <button id="el-reset" type="button">
+                Reset Lab
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Writing an Elementary Rate Law</h2>
+
+            <p>
+                Consider the following elementary reaction:
+            </p>
+
+            <div class="rates-formula rates-lavender">
+                NO + O<sub>3</sub> → NO<sub>2</sub> + O<sub>2</sub>
+            </div>
+
+            <h3>Step 1: Identify the reactant coefficients</h3>
+
+            <p>Both reactants have a coefficient of one.</p>
+
+            <h3>Step 2: Write the rate law</h3>
+
+            <div class="rates-formula rates-lavender">
+                Rate = k[NO][O<sub>3</sub>]
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h3>Overall order = 2</h3>
+
+                <p>Bimolecular elementary reaction</p>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Changing Reactant Concentration</h2>
+
+            <div class="rates-formula rates-lavender">
+                2A → A<sub>2</sub>
+            </div>
+
+            <p>
+                If this is an elementary reaction,
+                how does doubling [A] affect the reaction rate?
+            </p>
+
+            <h3>Step 1: Write the rate law</h3>
+
+            <div class="rates-formula rates-lavender">
+                Rate = k[A]<sup>2</sup>
+            </div>
+
+            <h3>Step 2: Apply the concentration change</h3>
+
+            <div class="rates-formula rates-lavender">
+                2<sup>2</sup> = 4
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h2>The rate quadruples.</h2>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Using coefficients for every reaction</h4>
+
+                <p>
+                    Only elementary reactions allow you
+                    to directly determine reaction orders
+                    from reactant coefficients.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Counting product molecules</h4>
+
+                <p>
+                    Molecularity depends on the number
+                    of reacting particles, not products.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Counting atoms instead of molecules</h4>
+
+                <p>
+                    A molecule containing several atoms
+                    still counts as one reacting particle.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">ELEMENTARY REACTIONS</p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/elementary-reactions-lab.js"></script>
+<script src="../questions/elementary-reactions-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

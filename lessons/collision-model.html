@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Collision Model | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/collision-model.css">
+</head>
+
+<body class="collision-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.5</p>
+        <h1>Collision Model</h1>
+        <p>Explore what makes particles react when they collide.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>Collision Theory</h2>
+
+        <p>
+            Reactant particles must collide for a chemical
+            reaction to occur. However, not every collision
+            produces a reaction.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <h3>A successful collision requires:</h3>
+
+            <div class="rates-mini rates-lavender">
+
+                <h3>Sufficient Energy</h3>
+
+                <p>
+                    Particles must collide with enough
+                    energy to overcome the activation energy.
+                </p>
+
+            </div>
+
+            <div class="rates-mini rates-mint">
+
+                <h3>Proper Orientation</h3>
+
+                <p>
+                    Particles must collide in an arrangement
+                    that allows bonds to break and form.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COLLISION MODELS -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Effective vs. Ineffective Collisions</h2>
+
+        <div class="collision-type rates-mint">
+
+            <h3>Effective Collision</h3>
+
+            <div class="collision-diagram">
+
+                <div class="collision-molecule">
+                    <span class="collision-atom atom-purple">A</span>
+                    <span class="collision-atom atom-pink">B</span>
+                </div>
+
+                <span>+</span>
+
+                <span class="collision-atom atom-mint">C</span>
+
+                <span class="collision-arrow">→</span>
+
+                <div class="collision-molecule">
+                    <span class="collision-atom atom-purple">A</span>
+                    <span class="collision-atom atom-mint">C</span>
+                </div>
+
+                <span>+</span>
+
+                <span class="collision-atom atom-pink">B</span>
+
+            </div>
+
+            <p>
+                Particles collide with sufficient energy
+                and proper orientation.
+            </p>
+
+            <strong>Products form.</strong>
+
+        </div>
+
+        <div class="collision-type rates-pink">
+
+            <h3>Ineffective Collision</h3>
+
+            <div class="collision-diagram">
+
+                <div class="collision-molecule">
+                    <span class="collision-atom atom-purple">A</span>
+                    <span class="collision-atom atom-pink">B</span>
+                </div>
+
+                <span>+</span>
+
+                <span class="collision-atom atom-mint">C</span>
+
+                <span class="collision-arrow">→</span>
+
+                <div class="collision-molecule">
+                    <span class="collision-atom atom-purple">A</span>
+                    <span class="collision-atom atom-pink">B</span>
+                </div>
+
+                <span>+</span>
+
+                <span class="collision-atom atom-mint">C</span>
+
+            </div>
+
+            <p>
+                Particles collide without sufficient energy
+                or proper orientation.
+            </p>
+
+            <strong>No reaction occurs.</strong>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Particle Collision Explorer</h2>
+
+        <p>
+            Change the temperature and concentration
+            to observe how particle motion changes.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="rates-slider-label">
+
+                <strong>Temperature</strong>
+
+                <strong id="collision-temp-label">300 K</strong>
+
+            </div>
+
+            <input type="range"
+                id="collision-temp"
+                min="200" max="600" step="50" value="300">
+
+            <div class="rates-slider-label">
+
+                <strong>Number of Particles</strong>
+
+                <strong id="collision-count-label">12</strong>
+
+            </div>
+
+            <input type="range"
+                id="collision-count"
+                min="6" max="24" step="2" value="12">
+
+            <canvas id="collision-canvas"
+                width="600" height="300"
+                aria-label="Animated particle collision model">
+            </canvas>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <p>Relative Particle Speed</p>
+
+                    <h2 id="collision-speed">1.00×</h2>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <p>Relative Concentration</p>
+
+                    <h2 id="collision-concentration">1.00×</h2>
+
+                </div>
+
+            </div>
+
+            <div class="collision-buttons">
+
+                <button id="collision-pause" type="button">
+                    Pause
+                </button>
+
+                <button id="collision-reset" type="button">
+                    Reset Lab
+                </button>
+
+            </div>
+
+            <p class="collision-note">
+                This simplified model shows particle motion
+                and collisions, not actual chemical reactions.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- FACTORS -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Factors Affecting Reaction Rate</h2>
+
+        <div class="collision-type rates-pink">
+
+            <h3>Higher Temperature</h3>
+
+            <p>
+                Particles have greater average kinetic energy.
+                A larger fraction of collisions have enough
+                energy to overcome the activation energy.
+            </p>
+
+        </div>
+
+        <div class="collision-type rates-lavender">
+
+            <h3>Higher Concentration</h3>
+
+            <p>
+                More reactant particles occupy the same
+                volume, increasing the frequency of collisions.
+            </p>
+
+        </div>
+
+        <div class="collision-type rates-intro">
+
+            <h3>Greater Surface Area</h3>
+
+            <p>
+                More particles of a solid reactant are
+                exposed and available for collisions.
+            </p>
+
+        </div>
+
+        <div class="collision-type rates-mint">
+
+            <h3>Catalyst</h3>
+
+            <p>
+                A catalyst provides an alternative reaction
+                pathway with a lower activation energy.
+            </p>
+
+            <p>
+                A larger fraction of collisions can therefore
+                result in a reaction.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Temperature and Reaction Rate</h2>
+
+            <p>
+                Two identical reaction mixtures are at
+                300 K and 350 K. All other conditions
+                are the same.
+            </p>
+
+            <p>
+                Explain why the reaction mixture at
+                350 K generally reacts faster.
+            </p>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-intro">
+
+                    <h3>300 K</h3>
+
+                    <p>Lower average kinetic energy</p>
+
+                </div>
+
+                <div class="rates-mini rates-pink">
+
+                    <h3>350 K</h3>
+
+                    <p>Higher average kinetic energy</p>
+
+                </div>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>AP-Style Explanation</strong>
+
+                <p>
+                    At 350 K, particles have greater average
+                    kinetic energy. A larger fraction of
+                    collisions have sufficient energy to
+                    overcome the activation energy,
+                    increasing the reaction rate.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Surface Area and Reaction Rate</h2>
+
+            <p>
+                Two samples contain equal masses of the
+                same solid. One sample consists of large
+                pieces, while the other consists of
+                smaller pieces.
+            </p>
+
+            <p>
+                Which sample would generally react faster
+                with a surrounding reactant?
+            </p>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <div class="surface-model">
+                        <div class="large-solid"></div>
+                    </div>
+
+                    <h3>Large Piece</h3>
+
+                    <p>Less exposed surface area</p>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <div class="surface-model">
+
+                        <div class="small-solids">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+                    <h3>Small Pieces</h3>
+
+                    <p>More exposed surface area</p>
+
+                </div>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>AP-Style Explanation</strong>
+
+                <p>
+                    The smaller pieces have a greater total
+                    exposed surface area, allowing more
+                    collisions between reactant particles
+                    per unit time.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Thinking every collision causes a reaction</h4>
+
+                <p>
+                    Particles need sufficient energy
+                    and proper orientation.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Thinking temperature lowers activation energy</h4>
+
+                <p>
+                    Increasing temperature raises average
+                    kinetic energy, not lowers activation energy.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Only mentioning more frequent collisions</h4>
+
+                <p>
+                    When explaining temperature, also mention
+                    the increased fraction of collisions with
+                    sufficient energy.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">COLLISION MODEL</p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/collision-model-lab.js"></script>
+<script src="../questions/collision-model-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

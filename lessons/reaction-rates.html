@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaction Rates | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+</head>
+
+<body class="rates-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.1</p>
+        <h1>Reaction Rates</h1>
+        <p>Explore how concentration changes over time.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is a Reaction Rate?</h2>
+
+        <p>
+            Reaction rate measures how quickly reactants
+            are consumed or products are formed.
+        </p>
+
+        <div class="rates-formula">
+            Rate = Δ Concentration / Δ Time
+            <p>Units: M/s</p>
+        </div>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-lavender">
+                <h3>Reactants ↓</h3>
+                <p>Concentration decreases over time.</p>
+            </div>
+
+            <div class="rates-mini rates-mint">
+                <h3>Products ↑</h3>
+                <p>Concentration increases over time.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card rates-white">
+
+        <h2>Measuring Reaction Rates</h2>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-lavender">
+                <h3>Disappearance of a Reactant</h3>
+                <div class="rates-formula">
+                    −Δ[A] / Δt
+                </div>
+                <p>
+                    The negative sign makes the rate positive
+                    because reactant concentration decreases.
+                </p>
+            </div>
+
+            <div class="rates-mini rates-mint">
+                <h3>Appearance of a Product</h3>
+                <div class="rates-formula">
+                    Δ[B] / Δt
+                </div>
+                <p>
+                    Product concentration increases,
+                    so the rate is positive.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-card rates-intro">
+
+        <h2>Average and Instantaneous Rates</h2>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-white">
+                <h3>Average Rate</h3>
+                <p>
+                    The change in concentration over
+                    a specific time interval.
+                </p>
+                <strong>Slope between two points.</strong>
+            </div>
+
+            <div class="rates-mini rates-white">
+                <h3>Instantaneous Rate</h3>
+                <p>
+                    The reaction rate at a specific
+                    moment in time.
+                </p>
+                <strong>Slope of a tangent line.</strong>
+            </div>
+
+        </div>
+
+        <div class="rates-mini rates-lavender">
+            <h3>Initial Rate</h3>
+            <p>
+                The instantaneous rate at the beginning
+                of the reaction, when t = 0.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="lesson-card rates-white">
+
+        <h2>Rates and Stoichiometry</h2>
+
+        <p>
+            Reactants and products may be consumed or
+            formed at different rates depending on their
+            coefficients.
+        </p>
+
+        <div class="rates-formula rates-lavender">
+            N<sub>2</sub> + 3H<sub>2</sub>
+            → 2NH<sub>3</sub>
+        </div>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-pink">
+                <h3>Hydrogen</h3>
+                <p>3 moles consumed</p>
+            </div>
+
+            <div class="rates-mini rates-mint">
+                <h3>Ammonia</h3>
+                <p>2 moles formed</p>
+            </div>
+
+        </div>
+
+        <div class="rates-formula rates-lavender">
+            Rate = −Δ[N<sub>2</sub>]/Δt
+            = −⅓ Δ[H<sub>2</sub>]/Δt
+            = ½ Δ[NH<sub>3</sub>]/Δt
+        </div>
+
+        <p>
+            Divide each concentration change by its
+            coefficient to obtain the same reaction rate.
+        </p>
+
+    </section>
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Reaction Rate Explorer</h2>
+
+        <p>
+            Move the slider to calculate the average
+            rate of disappearance of reactant A.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <canvas id="rates-graph" width="660" height="440"
+                aria-label="Reactant concentration versus time">
+            </canvas>
+
+            <div class="rates-slider-label">
+                <strong>Time</strong>
+                <strong id="rates-time">20 s</strong>
+            </div>
+
+            <input type="range" id="rates-slider"
+                min="1" max="5" step="1" value="2">
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+                    <p>Concentration</p>
+                    <h2 id="rates-concentration">0.52 M</h2>
+                </div>
+
+                <div class="rates-mini rates-mint">
+                    <p>Average Rate</p>
+                    <h2 id="rates-result">0.024 M/s</h2>
+                </div>
+
+            </div>
+
+            <div class="rates-formula rates-lavender"
+                id="rates-calculation">
+            </div>
+
+            <button id="rates-reset" type="button">
+                Reset Lab
+            </button>
+
+        </div>
+
+    </section>
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Average Reaction Rate</h2>
+
+            <p>
+                A reactant decreases from 0.80 M to
+                0.50 M in 15.0 seconds.
+                Calculate its average rate of disappearance.
+            </p>
+
+            <h3>Step 1: Calculate the change</h3>
+
+            <div class="rates-formula rates-lavender">
+                Δ[A] = 0.50 − 0.80 = −0.30 M
+            </div>
+
+            <h3>Step 2: Divide by time</h3>
+
+            <div class="rates-formula rates-lavender">
+                Rate = −(−0.30) / 15.0
+            </div>
+
+            <div class="example-final">
+                <strong>Final Answer</strong>
+                <h2>0.020 M/s</h2>
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Comparing Reaction Rates</h2>
+
+            <div class="rates-formula rates-lavender">
+                2A → B
+            </div>
+
+            <p>
+                If A disappears at a rate of 0.60 M/s,
+                how quickly does B form?
+            </p>
+
+            <h3>Step 1: Identify the mole ratio</h3>
+
+            <p>Two moles of A produce one mole of B.</p>
+
+            <h3>Step 2: Calculate the formation rate</h3>
+
+            <div class="rates-formula rates-lavender">
+                0.60 × ½ = 0.30 M/s
+            </div>
+
+            <div class="example-final">
+                <strong>Final Answer</strong>
+                <h2>0.30 M/s</h2>
+            </div>
+
+        </section>
+
+    </div>
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">1</span>
+            <div>
+                <h4>Reporting a negative disappearance rate</h4>
+                <p>
+                    Use a negative sign before the reactant's
+                    concentration change to obtain a positive rate.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">2</span>
+            <div>
+                <h4>Ignoring coefficients</h4>
+                <p>
+                    Use the balanced equation when comparing
+                    the rates of different substances.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">3</span>
+            <div>
+                <h4>Confusing average and instantaneous rates</h4>
+                <p>
+                    Average rate uses two points.
+                    Instantaneous rate uses a tangent line.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">REACTION RATES</p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/reaction-rates-lab.js"></script>
+<script src="../questions/reaction-rates-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

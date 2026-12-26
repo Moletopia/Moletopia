@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reaction Mechanisms | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/reaction-mechanisms.css">
+</head>
+
+<body class="mechanism-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.7</p>
+        <h1>Introduction to Reaction Mechanisms</h1>
+        <p>Discover how elementary steps form an overall reaction.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is a Reaction Mechanism?</h2>
+
+        <p>
+            A reaction mechanism is a sequence of
+            elementary steps that describes how an
+            overall chemical reaction occurs.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="mechanism-step rates-lavender">
+
+                <p>Step 1</p>
+
+                <h2>A + B → I</h2>
+
+            </div>
+
+            <div class="mechanism-down">↓</div>
+
+            <div class="mechanism-step rates-mint">
+
+                <p>Step 2</p>
+
+                <h2>I + C → D</h2>
+
+            </div>
+
+            <div class="mechanism-overall">
+
+                <p>Overall Reaction</p>
+
+                <h2>A + B + C → D</h2>
+
+            </div>
+
+        </div>
+
+        <p>
+            The intermediate I is produced in the first
+            step and consumed in the second step.
+            It does not appear in the overall reaction.
+        </p>
+
+    </section>
+
+    <!-- INTERMEDIATES AND CATALYSTS -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Intermediate vs. Catalyst</h2>
+
+        <div class="mechanism-type rates-lavender">
+
+            <h3>Intermediate</h3>
+
+            <div class="mechanism-path">
+
+                <span>Produced</span>
+
+                <strong>→</strong>
+
+                <span>Consumed</span>
+
+            </div>
+
+            <p>
+                A substance produced in one elementary
+                step and consumed in a later step.
+            </p>
+
+        </div>
+
+        <div class="mechanism-type rates-mint">
+
+            <h3>Catalyst</h3>
+
+            <div class="mechanism-path">
+
+                <span>Consumed</span>
+
+                <strong>→</strong>
+
+                <span>Produced Again</span>
+
+            </div>
+
+            <p>
+                A substance consumed in an elementary
+                step and produced again in a later step.
+                This is called regeneration.
+            </p>
+
+        </div>
+
+        <div class="rates-mini rates-intro">
+
+            <h3>Remember!</h3>
+
+            <p>
+                Neither intermediates nor catalysts
+                appear in the net overall reaction.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Reaction Mechanism Explorer</h2>
+
+        <p>
+            Select the intermediate and catalyst to
+            cancel them from the overall reaction.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="mechanism-step mechanism-cream">
+
+                <p>Step 1</p>
+
+                <div class="mechanism-equation">
+
+                    A +
+
+                    <span data-species="catalyst"
+                        class="species-catalyst">X</span>
+
+                    →
+
+                    <span data-species="intermediate"
+                        class="species-intermediate">I</span>
+
+                </div>
+
+            </div>
+
+            <div class="mechanism-step mechanism-cream">
+
+                <p>Step 2</p>
+
+                <div class="mechanism-equation">
+
+                    <span data-species="intermediate"
+                        class="species-intermediate">I</span>
+
+                    + B → C +
+
+                    <span data-species="catalyst"
+                        class="species-catalyst">X</span>
+
+                </div>
+
+            </div>
+
+            <div class="mechanism-controls">
+
+                <button id="cancel-intermediate"
+                    type="button" aria-pressed="false">
+
+                    Cancel Intermediate I
+
+                </button>
+
+                <button id="cancel-catalyst"
+                    type="button" aria-pressed="false">
+
+                    Cancel Catalyst X
+
+                </button>
+
+            </div>
+
+            <div id="mechanism-result-box"
+                class="mechanism-overall">
+
+                <p>Resulting Equation</p>
+
+                <h2 id="mechanism-result">
+                    A + B + X + I → C + X + I
+                </h2>
+
+                <p id="mechanism-feedback">
+                    Cancel species that appear on both sides.
+                </p>
+
+            </div>
+
+            <button id="mechanism-reset" type="button">
+
+                Reset Lab
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- RATE-DETERMINING STEP -->
+
+    <section class="lesson-card rates-intro">
+
+        <h2>Rate-Determining Step</h2>
+
+        <p>
+            When one elementary step is much slower
+            than the others, it limits the overall
+            reaction rate.
+        </p>
+
+        <p>
+            This is called the rate-determining step.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="mechanism-speed">
+
+                <div class="rates-mini rates-mint">
+
+                    <p>Step 1</p>
+
+                    <h3>Fast</h3>
+
+                </div>
+
+                <span>→</span>
+
+                <div class="rates-mini rates-pink">
+
+                    <p>Step 2</p>
+
+                    <h3>Slow</h3>
+
+                </div>
+
+                <span>→</span>
+
+                <div class="rates-mini rates-mint">
+
+                    <p>Step 3</p>
+
+                    <h3>Fast</h3>
+
+                </div>
+
+            </div>
+
+            <p class="mechanism-centered">
+
+                <strong>
+                    Step 2 is the rate-determining step.
+                </strong>
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- VALID MECHANISMS -->
+
+    <section class="lesson-card rates-lavender">
+
+        <h2>Checking a Proposed Mechanism</h2>
+
+        <p>
+            For a proposed reaction mechanism to be
+            consistent with experimental observations,
+            it must meet two conditions.
+        </p>
+
+        <div class="mechanism-type rates-white">
+
+            <h3>1. Correct Overall Reaction</h3>
+
+            <p>
+                All elementary steps must add together
+                to produce the balanced overall equation.
+            </p>
+
+        </div>
+
+        <div class="mechanism-type rates-white">
+
+            <h3>2. Correct Rate Law</h3>
+
+            <p>
+                The rate law predicted by the mechanism
+                must agree with the experimentally
+                determined rate law.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Identifying an Intermediate</h2>
+
+            <div class="mechanism-step rates-lavender">
+
+                <p>Step 1</p>
+
+                <h3>
+
+                    NO<sub>2</sub> + NO<sub>2</sub>
+
+                    → NO<sub>3</sub> + NO
+
+                </h3>
+
+            </div>
+
+            <div class="mechanism-step rates-intro">
+
+                <p>Step 2</p>
+
+                <h3>
+
+                    NO<sub>3</sub> + CO
+
+                    → NO<sub>2</sub> + CO<sub>2</sub>
+
+                </h3>
+
+            </div>
+
+            <h3>Part A: Identify the intermediate</h3>
+
+            <p>
+                NO<sub>3</sub> is produced in Step 1
+                and consumed in Step 2.
+            </p>
+
+            <div class="rates-formula rates-lavender">
+
+                Intermediate = NO<sub>3</sub>
+
+            </div>
+
+            <h3>Part B: Write the overall reaction</h3>
+
+            <p>
+                Add both elementary steps and cancel
+                NO<sub>3</sub> and one NO<sub>2</sub>
+                from both sides.
+            </p>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h3>
+
+                    NO<sub>2</sub> + CO
+
+                    → NO + CO<sub>2</sub>
+
+                </h3>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Identifying a Catalyst</h2>
+
+            <div class="mechanism-step rates-lavender">
+
+                <p>Step 1</p>
+
+                <h3>A + X → Y</h3>
+
+            </div>
+
+            <div class="mechanism-step rates-intro">
+
+                <p>Step 2</p>
+
+                <h3>Y → B + X</h3>
+
+            </div>
+
+            <h3>Part A: Identify the catalyst</h3>
+
+            <p>
+
+                X is consumed in Step 1 and produced
+                again in Step 2.
+
+            </p>
+
+            <div class="rates-formula rates-mint">
+
+                Catalyst = X
+
+            </div>
+
+            <h3>Part B: Identify the intermediate</h3>
+
+            <p>
+
+                Y is produced in Step 1 and consumed
+                in Step 2.
+
+            </p>
+
+            <div class="rates-formula rates-lavender">
+
+                Intermediate = Y
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Overall Reaction</strong>
+
+                <h2>A → B</h2>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Confusing intermediates and catalysts</h4>
+
+                <p>
+
+                    Intermediate: produced, then consumed.
+                    Catalyst: consumed, then produced again.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Forgetting to cancel common species</h4>
+
+                <p>
+
+                    Cancel equal amounts of species that
+                    appear on both sides of the equation.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Assuming the first step is always slow</h4>
+
+                <p>
+
+                    The rate-determining step may occur
+                    anywhere in the reaction mechanism.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">REACTION MECHANISMS</p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/reaction-mechanisms-lab.js"></script>
+<script src="../questions/reaction-mechanisms-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

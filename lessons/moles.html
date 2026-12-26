@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moles and Molar Mass | Moletopia</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="moles-page">
+    <a href="../worlds/atomic.html">← Back to Atomic Island</a>
+    <section class="unit-banner">
+        <p>Topic 1.1</p>
+        <h1>Moles and Molar Mass</h1>
+        <p>Learn how chemists count atoms and molecules.</p>
+    </section>
+    <nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+    <section class="lesson-card" id="learn">
+    <h2>What is a mole?</h2>
+    <p>A mole is a unit used to measure the amount
+    of a substance.</p>
+    <p>Just like a dozen represents 12 objects,
+    one mole represents 6.022 × 10²³ particles
+    (approximately).</p>
+    <h3>Avogadro's Number</h3>
+    <p>1 mol ≈ 6.022 × 10²³ particles</p>
+    <p>These particles can be atoms, molecules,
+    ions, or formula units.</p>
+</section>
+<section class="lesson-card molar-mass">
+    <h2>What is molar mass?</h2>
+    <p>Molar mass is the mass of one mole of a
+    substance, expressed in grams per mole (g/mol).</p>
+    <p>We can calculate molar mass using the
+    atomic masses on the periodic table.</p>
+    <h3>Example: Water (H₂O)</h3>
+    <p>Hydrogen: 2 × 1.008 = 2.016 g/mol</p>
+    <p>Oxygen: 1 × 16.00 = 16.00 g/mol</p>
+    <p><strong>Total molar mass: 18.02 g/mol</strong></p>
+</section>
+<section class="lesson-card conversions">
+    <h2>Converting grams and moles</h2>
+    <p>Molar mass allows us to convert between
+    the mass of a substance and its amount in moles.</p>
+    <h3>Grams to moles</h3>
+    <p>Divide the mass by the molar mass.</p>
+    <p class="formula">Moles = Mass ÷ Molar Mass</p>
+    <h3>Moles to grams</h3>
+    <p>Multiply the moles by the molar mass.</p>
+    <p class="formula">Mass = Moles × Molar Mass</p>
+</section>
+<section class="lesson-card particles">
+    <h2>Converting moles and particles</h2>
+    <p>Avogadro's number allows us to convert
+    between moles and individual particles.</p>
+    <h3>Moles to particles</h3>
+    <p>Multiply by Avogadro's number.</p>
+    <p class="formula">
+        Particles = Moles × 6.022 × 10<sup>23</sup>
+    </p>
+    <h3>Particles to moles</h3>
+    <p>Divide by Avogadro's number.</p>
+    <p class="formula">
+        Moles = Particles ÷ (6.022 × 10<sup>23</sup>)
+    </p>
+</section>
+<section class="roadmap">
+    <h2>The Mole Roadmap</h2>
+    <p class="lab-subtitle">
+        Three quantities. Two conversion factors.
+    </p>
+    <div class="roadmap-panel">
+        <div class="roadmap-node grams">
+            <h3>Grams</h3>
+            <p>Mass</p>
+        </div>
+        <div class="roadmap-arrows">
+            <span>↓ Divide by molar mass</span>
+            <span>↑ Multiply by molar mass</span>
+        </div>
+        <div class="roadmap-node moles">
+            <h3>Moles</h3>
+            <p>Amount of substance</p>
+        </div>
+        <div class="roadmap-arrows">
+            <span>↓ Multiply by 6.022 × 10<sup>23</sup></span>
+            <span>↑ Divide by 6.022 × 10<sup>23</sup></span>
+        </div>
+        <div class="roadmap-node particles-node">
+            <h3>Particles</h3>
+            <p>Atoms, molecules, ions or formula units</p>
+        </div>
+    </div>
+    <div class="milli-tip">
+        <img src="../assets/milli.svg" alt="Milli the Mole">
+        <div>
+            <strong>Milli's little reminder</strong>
+            <p>When converting grams to particles,
+            use moles as your bridge!</p>
+        </div>
+    </div>
+</section>
+<section class="mole-lab" id="lab">
+    <h2>🧪 The Mole Lab</h2>
+    <p class="lab-subtitle">Explore mass and moles</p>
+    <div class="lab-panel">
+        <label for="substance">Substance</label>
+        <select id="substance">
+            <option value="18.02">Water · H₂O</option>
+            <option value="44.01">Carbon dioxide · CO₂</option>
+            <option value="58.44">Sodium chloride · NaCl</option>
+        </select>
+        <div class="lab-values">
+            <div class="mass-box">
+                <label for="mass">Mass (g)</label>
+                <input id="mass" type="text"
+                    inputmode="decimal" value="36.0">
+            </div>
+            <div class="amount-box">
+                <p>Amount (mol)</p>
+                <h2 id="mole-result">2.00</h2>
+            </div>
+        </div>
+        <p id="molar-mass-display">
+            Molar mass: 18.02 g/mol
+        </p>
+        <hr>
+        <p class="calculation-label">THE CALCULATION</p>
+        <p id="calculation">
+            36.0 ÷ 18.02 = 2.00 mol
+        </p>
+    </div>
+    <div class="milli-tip">
+        <img src="../assets/milli.svg" alt="Milli the Mole">
+        <div>
+            <strong>Milli's little reminder</strong>
+            <p>Divide by molar mass to convert
+            grams into moles.</p>
+        </div>
+    </div>
+</section>
+<section class="worked-example" id="examples">
+
+    <div class="example-panel compact-example">
+
+        <p class="example-label">WORKED EXAMPLE 01</p>
+
+        <h2>Mass to moles</h2>
+
+        <p>How many moles are in 45.0 g of water?</p>
+
+        <div class="given-values">
+
+            <div class="given-mass">
+                <p>Given mass</p>
+                <h3>45.0 g</h3>
+            </div>
+
+            <div class="given-molar-mass">
+                <p>Molar mass</p>
+                <h3>18.02 g/mol</h3>
+            </div>
+
+        </div>
+
+        <h4>Conversion pathway</h4>
+
+        <div class="conversion-path">
+            <span class="path-grams">Grams</span>
+            <span>→</span>
+            <span class="path-moles">Moles</span>
+        </div>
+
+        <h4>Dimensional analysis</h4>
+
+        <div class="equation">
+
+            <span>
+                45.0 <span class="cancel-unit">g</span>
+            </span>
+
+            <span>×</span>
+
+            <span class="fraction">
+                <span>1 mol</span>
+
+                <span>
+                    18.02 <span class="cancel-unit">g</span>
+                </span>
+            </span>
+
+        </div>
+
+        <p class="equation-note">
+            Cancel grams to obtain moles.
+        </p>
+
+        <hr>
+
+        <div class="compact-answer">
+            <div>
+                <p class="answer-label">FINAL ANSWER</p>
+                <h2>2.50 mol</h2>
+                <p>H₂O · 3 sig figs</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+</section>
+<section class="worked-example">
+    <div class="example-panel compact-example">
+        <p class="example-label">WORKED EXAMPLE 02</p>
+        <h2>Mass to molecules</h2>
+        <p>How many molecules are in 22.0 g of CO<sub>2</sub>?</p>
+        <div class="given-values">
+            <div class="given-mass">
+                <p>Given mass</p>
+                <h3>22.0 g</h3>
+            </div>
+            <div class="given-molar-mass">
+                <p>Molar mass</p>
+                <h3>44.01 g/mol</h3>
+            </div>
+        </div>
+        <h4>Conversion pathway</h4>
+        <div class="conversion-path">
+            <span class="path-grams">Grams</span>
+            <span>→</span>
+            <span class="path-moles">Moles</span>
+            <span>→</span>
+            <span class="path-particles">Molecules</span>
+        </div>
+        <h4>Dimensional analysis</h4>
+        <div class="equation">
+            <span>22.0 <span class="cancel-unit">g</span></span>
+            <span>×</span>
+            <span class="fraction">
+                <span>1 <span class="cancel-unit">mol</span></span>
+                <span>44.01 <span class="cancel-unit">g</span></span>
+            </span>
+            <span>×</span>
+            <span class="fraction">
+                <span>6.022 × 10<sup>23</sup> molecules</span>
+                <span>1 <span class="cancel-unit">mol</span></span>
+            </span>
+        </div>
+        <p class="equation-note">
+            Cancel grams and moles to obtain molecules.
+        </p>
+        <hr>
+        <div class="compact-answer">
+            <div>
+                <p class="answer-label">FINAL ANSWER</p>
+                <h2>3.01 × 10<sup>23</sup></h2>
+                <p>CO<sub>2</sub> molecules · 3 sig figs</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="common-mistakes" id="tips">
+    <div class="mistakes-header">
+        <img src="../assets/milli.svg" alt="Milli">
+        <div>
+            <h2>Watch out with Milli!</h2>
+            <p>Small mistakes can make a big difference.</p>
+        </div>
+    </div>
+    <div class="mistake">
+        <span class="mistake-number">1</span>
+        <div>
+            <h4>Multiplying instead of dividing</h4>
+            <p>Grams → moles? Divide by molar mass.</p>
+        </div>
+    </div>
+    <div class="mistake">
+        <span class="mistake-number">2</span>
+        <div>
+            <h4>Forgetting your units</h4>
+            <p>Arrange conversion factors so unwanted units cancel.</p>
+        </div>
+    </div>
+    <div class="mistake">
+        <span class="mistake-number">3</span>
+        <div>
+            <h4>Rounding too early</h4>
+            <p>Keep extra digits until your final answer.</p>
+        </div>
+    </div>
+</section>
+<section class="practice" id="practice">
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+    <p class="practice-category">MOLES AND MOLAR MASS</p>
+    <h3 id="question-text">
+        How many moles are in 36.0 g of H₂O?
+    </h3>
+    <p id="question-hint">
+        Molar mass of H₂O = 18.0 g/mol
+    </p>
+    <div class="answer-options">
+        <button class="answer-option">
+            <span class="answer-letter">A</span>
+            <span>0.500 mol</span>
+        </button>
+        <button class="answer-option">
+            <span class="answer-letter">B</span>
+            <span>2.00 mol</span>
+        </button>
+        <button class="answer-option">
+            <span class="answer-letter">C</span>
+            <span>18.0 mol</span>
+        </button>
+        <button class="answer-option">
+            <span class="answer-letter">D</span>
+            <span>648 mol</span>
+        </button>
+    </div>
+    <div id="feedback"></div>
+    <button id="check-answer" disabled>
+        Check answer
+    </button>
+</section>
+<script src="../js/labs/script.js"></script>
+<script src="../questions/moles-questions.js"></script>
+<script src="../js/practice.js"></script>
+</body>
+</html>

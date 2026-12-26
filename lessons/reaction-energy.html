@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reaction Energy Profile | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/reaction-energy.css">
+</head>
+
+<body class="energy-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.6</p>
+        <h1>Reaction Energy Profile</h1>
+        <p>Explore how potential energy changes during a reaction.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is a Reaction Energy Profile?</h2>
+
+        <p>
+            A reaction energy profile shows how potential
+            energy changes as reactants are converted
+            into products.
+        </p>
+
+        <div class="energy-graph-box">
+
+            <canvas id="energy-intro-graph"
+                width="720" height="480"
+                aria-label="Reaction energy diagram with activation energy, transition state and enthalpy change">
+            </canvas>
+
+        </div>
+
+        <div class="energy-definition rates-lavender">
+
+            <h3>Activation Energy (E<sub>a</sub>)</h3>
+
+            <p>
+                The energy barrier that must be overcome
+                for a reaction to occur.
+            </p>
+
+        </div>
+
+        <div class="energy-definition rates-pink">
+
+            <h3>Transition State</h3>
+
+            <p>
+                The highest-energy arrangement of particles
+                along an elementary reaction pathway.
+            </p>
+
+        </div>
+
+        <div class="energy-definition rates-mint">
+
+            <h3>Enthalpy Change (ΔH)</h3>
+
+            <p>
+                The difference in enthalpy between
+                products and reactants.
+            </p>
+
+            <div class="rates-formula">
+                ΔH = H<sub>products</sub> − H<sub>reactants</sub>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COMPARISON -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Exothermic vs. Endothermic</h2>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-mint">
+
+                <h3>Exothermic</h3>
+
+                <div class="energy-graph-box">
+
+                    <canvas id="energy-exo-graph"
+                        width="720" height="480"
+                        aria-label="Exothermic reaction with lower-energy products">
+                    </canvas>
+
+                </div>
+
+                <p>
+                    Energy is released to the surroundings.
+                    Products have lower enthalpy than reactants.
+                </p>
+
+                <strong>ΔH &lt; 0</strong>
+
+            </div>
+
+            <div class="rates-mini rates-pink">
+
+                <h3>Endothermic</h3>
+
+                <div class="energy-graph-box">
+
+                    <canvas id="energy-endo-graph"
+                        width="720" height="480"
+                        aria-label="Endothermic reaction with higher-energy products">
+                    </canvas>
+
+                </div>
+
+                <p>
+                    Energy is absorbed from the surroundings.
+                    Products have higher enthalpy than reactants.
+                </p>
+
+                <strong>ΔH &gt; 0</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ACTIVATION ENERGY -->
+
+    <section class="lesson-card rates-lavender">
+
+        <h2>Forward and Reverse Activation Energy</h2>
+
+        <p>
+            Activation energy can be measured for both
+            the forward and reverse reactions.
+        </p>
+
+        <div class="rates-grid">
+
+            <div class="rates-mini rates-white">
+
+                <h3>Forward Reaction</h3>
+
+                <p>
+                    Energy difference between the
+                    reactants and the transition state.
+                </p>
+
+                <div class="rates-formula rates-lavender">
+
+                    E<sub>a</sub> = E<sub>peak</sub> − E<sub>reactants</sub>
+
+                </div>
+
+            </div>
+
+            <div class="rates-mini rates-white">
+
+                <h3>Reverse Reaction</h3>
+
+                <p>
+                    Energy difference between the
+                    products and the transition state.
+                </p>
+
+                <div class="rates-formula rates-mint">
+
+                    E<sub>a</sub> = E<sub>peak</sub> − E<sub>products</sub>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Energy Profile Explorer</h2>
+
+        <p>
+            Change the reaction type and activation energy
+            to observe how the graph changes.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="energy-tabs">
+
+                <button data-energy-type="exo" class="active">
+                    Exothermic
+                </button>
+
+                <button data-energy-type="endo">
+                    Endothermic
+                </button>
+
+            </div>
+
+            <canvas id="energy-lab-graph"
+                width="720" height="480"
+                aria-label="Interactive reaction energy profile">
+            </canvas>
+
+            <div class="rates-slider-label">
+
+                <strong>Activation Energy</strong>
+
+                <strong id="energy-slider-value">
+                    60 kJ/mol
+                </strong>
+
+            </div>
+
+            <input type="range"
+                id="energy-slider"
+                min="30" max="80" step="5" value="60">
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <p>Forward Activation Energy</p>
+
+                    <h3 id="energy-forward">60 kJ/mol</h3>
+
+                </div>
+
+                <div class="rates-mini rates-intro">
+
+                    <p>Reverse Activation Energy</p>
+
+                    <h3 id="energy-reverse">85 kJ/mol</h3>
+
+                </div>
+
+            </div>
+
+            <div class="rates-mini rates-mint"
+                id="energy-enthalpy-box">
+
+                <p>Enthalpy Change (ΔH)</p>
+
+                <h2 id="energy-enthalpy">−25 kJ/mol</h2>
+
+            </div>
+
+            <p id="energy-explanation">
+
+                Products have lower energy than reactants,
+                so the reaction is exothermic.
+
+            </p>
+
+            <button type="button" id="energy-reset">
+                Reset Lab
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Interpreting an Energy Profile</h2>
+
+            <p>
+                A reaction has the following energy values:
+            </p>
+
+            <div class="energy-values">
+
+                <div class="rates-mini rates-lavender">
+
+                    <p>Reactants</p>
+
+                    <h3>40 kJ/mol</h3>
+
+                </div>
+
+                <div class="rates-mini rates-pink">
+
+                    <p>Transition State</p>
+
+                    <h3>100 kJ/mol</h3>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <p>Products</p>
+
+                    <h3>15 kJ/mol</h3>
+
+                </div>
+
+            </div>
+
+            <h3>Part A: Forward activation energy</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                E<sub>a</sub> = 100 − 40 = 60 kJ/mol
+
+            </div>
+
+            <h3>Part B: Enthalpy change</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                ΔH = 15 − 40 = −25 kJ/mol
+
+            </div>
+
+            <h3>Part C: Reverse activation energy</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                E<sub>a</sub> = 100 − 15 = 85 kJ/mol
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Conclusion</strong>
+
+                <p>
+                    The reaction is exothermic because
+                    ΔH is negative.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Comparing Activation Energies</h2>
+
+            <p>
+                Reaction A has an activation energy of
+                45 kJ/mol. Reaction B has an activation
+                energy of 80 kJ/mol.
+            </p>
+
+            <p>
+                Assuming the same temperature and similar
+                pre-exponential factors, which reaction
+                has the larger rate constant?
+            </p>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <h3>Reaction A</h3>
+
+                    <p>45 kJ/mol</p>
+
+                </div>
+
+                <div class="rates-mini rates-pink">
+
+                    <h3>Reaction B</h3>
+
+                    <p>80 kJ/mol</p>
+
+                </div>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>AP-Style Explanation</strong>
+
+                <p>
+                    Reaction A has the larger rate constant
+                    because it has a lower activation energy.
+                    A larger fraction of collisions have
+                    sufficient energy to overcome its
+                    energy barrier.
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Confusing activation energy and ΔH</h4>
+
+                <p>
+                    Activation energy is measured to the
+                    peak. ΔH is measured between reactants
+                    and products.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Mixing up exothermic and endothermic</h4>
+
+                <p>
+                    Exothermic reactions have negative ΔH.
+                    Endothermic reactions have positive ΔH.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Thinking exothermic reactions are always fast</h4>
+
+                <p>
+                    Reaction speed depends on activation
+                    energy and other kinetic factors,
+                    not simply whether energy is released.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            REACTION ENERGY PROFILE
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/reaction-energy-lab.js"></script>
+<script src="../questions/reaction-energy-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

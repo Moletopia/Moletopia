@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Steady-State Approximation | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/reaction-rates.css">
+    <link rel="stylesheet" href="../css/reaction-mechanisms.css">
+    <link rel="stylesheet" href="../css/mechanism-rate-law.css">
+    <link rel="stylesheet" href="../css/steady-state.css">
+</head>
+
+<body class="steady-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 5.9</p>
+        <h1>Steady-State Approximation</h1>
+        <p>Explore how intermediate concentrations remain nearly constant.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card rates-intro" id="learn">
+
+        <h2>What Is the Steady-State Approximation?</h2>
+
+        <p>
+            The steady-state approximation assumes that
+            an intermediate is produced and consumed
+            at approximately equal rates.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="ss-mechanism">
+
+                <div class="ss-species">
+
+                    <div class="ss-circle rates-intro">A</div>
+
+                    <p>Reactant</p>
+
+                </div>
+
+                <div class="ss-arrow">
+
+                    <span>Produced</span>
+
+                    <strong>→</strong>
+
+                </div>
+
+                <div class="ss-species">
+
+                    <div class="ss-circle rates-lavender">I</div>
+
+                    <p>Intermediate</p>
+
+                </div>
+
+                <div class="ss-arrow">
+
+                    <span>Consumed</span>
+
+                    <strong>→</strong>
+
+                </div>
+
+                <div class="ss-species">
+
+                    <div class="ss-circle rates-mint">B</div>
+
+                    <p>Product</p>
+
+                </div>
+
+            </div>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate of Production ≈ Rate of Consumption
+
+            </div>
+
+            <div class="rates-formula rates-lavender">
+
+                <span class="ml-fraction">
+
+                    <span>d[I]</span>
+
+                    <span>dt</span>
+
+                </span>
+
+                ≈ 0
+
+            </div>
+
+            <p>
+                The intermediate is still being produced
+                and consumed, but its concentration
+                changes very little.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- COMPARISON -->
+
+    <section class="lesson-card rates-white">
+
+        <h2>Steady State vs. Equilibrium</h2>
+
+        <div class="ss-definition rates-lavender">
+
+            <h3>Steady State</h3>
+
+            <p>
+                An intermediate is produced and consumed
+                at approximately equal rates while the
+                overall reaction continues.
+            </p>
+
+        </div>
+
+        <div class="ss-definition rates-mint">
+
+            <h3>Equilibrium</h3>
+
+            <p>
+                The forward and reverse reaction rates
+                are equal, with no net change in composition.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card rates-lab" id="lab">
+
+        <h2>Intermediate Explorer</h2>
+
+        <p>
+            Adjust the production rate and consumption
+            rate constant to observe how the steady-state
+            concentration changes.
+        </p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="rates-slider-label">
+
+                <strong>Production Rate</strong>
+
+                <strong id="ss-production-label">0.04 M/s</strong>
+
+            </div>
+
+            <input type="range"
+                id="ss-production"
+                min="1" max="8" step="1" value="4">
+
+            <div class="rates-slider-label">
+
+                <strong>Consumption Rate Constant</strong>
+
+                <strong id="ss-removal-label">8 s⁻¹</strong>
+
+            </div>
+
+            <input type="range"
+                id="ss-removal"
+                min="2" max="10" step="1" value="8">
+
+            <div class="ss-model">
+
+                <div class="ss-model-side">
+
+                    <span>Production</span>
+
+                    <strong>→</strong>
+
+                </div>
+
+                <div class="ss-vessel">
+
+                    <div class="ss-particles"
+                        id="ss-particles">
+                    </div>
+
+                </div>
+
+                <div class="ss-model-side">
+
+                    <span>Consumption</span>
+
+                    <strong>→</strong>
+
+                </div>
+
+            </div>
+
+            <p class="ss-model-caption">Intermediate Particles</p>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <p>Production Rate</p>
+
+                    <h3 id="ss-production-result">
+                        0.04 M/s
+                    </h3>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <p>Consumption Rate at Steady State</p>
+
+                    <h3 id="ss-consumption-result">
+                        0.04 M/s
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="rates-mini rates-intro ss-result">
+
+                <p>Steady-State Intermediate Concentration</p>
+
+                <h2 id="ss-concentration">0.0050 M</h2>
+
+            </div>
+
+            <div class="rates-formula rates-lavender"
+                id="ss-calculation">
+
+                [I] = 0.04 / 8 = 0.0050 M
+
+            </div>
+
+            <button id="ss-reset" type="button">
+
+                Reset Lab
+
+            </button>
+
+            <p class="ss-note">
+                This simplified model assumes a constant
+                production rate and first-order consumption
+                of the intermediate.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- DERIVING RATE LAW -->
+
+    <section class="lesson-card rates-intro">
+
+        <h2>Applying the Approximation</h2>
+
+        <p>Consider the following reaction mechanism.</p>
+
+        <div class="rates-white rates-panel">
+
+            <div class="mechanism-step rates-lavender">
+
+                <p>Step 1</p>
+
+                <h2>A ⇌ I</h2>
+
+                <p>Forward: k₁ · Reverse: k₋₁</p>
+
+            </div>
+
+            <div class="mechanism-step rates-mint">
+
+                <p>Step 2</p>
+
+                <h2>I → B</h2>
+
+                <p>Rate constant: k₂</p>
+
+            </div>
+
+            <h3>Step 1: Identify production and consumption</h3>
+
+            <div class="ss-definition rates-lavender">
+
+                <h3>Production of I</h3>
+
+                <p>Forward reaction of Step 1</p>
+
+                <strong>Rate = k₁[A]</strong>
+
+            </div>
+
+            <div class="ss-definition rates-mint">
+
+                <h3>Consumption of I</h3>
+
+                <p>
+                    Reverse reaction of Step 1
+                    and forward reaction of Step 2.
+                </p>
+
+                <strong>Rate = k₋₁[I] + k₂[I]</strong>
+
+            </div>
+
+            <h3>Step 2: Set the rates approximately equal</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                k₁[A] ≈ k₋₁[I] + k₂[I]
+
+            </div>
+
+            <h3>Step 3: Solve for the intermediate</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                k₁[A] ≈ [I](k₋₁ + k₂)
+
+            </div>
+
+            <div class="rates-formula rates-intro">
+
+                [I] ≈
+
+                <span class="ml-fraction">
+
+                    <span>k₁[A]</span>
+
+                    <span>k₋₁ + k₂</span>
+
+                </span>
+
+            </div>
+
+            <h3>Step 4: Substitute into the product rate</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate = k₂[I]
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Rate Law</strong>
+
+                <h2>
+
+                    Rate ≈
+
+                    <span class="ml-fraction">
+
+                        <span>k₁k₂[A]</span>
+
+                        <span>k₋₁ + k₂</span>
+
+                    </span>
+
+                </h2>
+
+                <p>
+                    The intermediate no longer appears
+                    in the final rate law.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Comparing Production and Consumption</h2>
+
+            <p>
+                An intermediate is produced at a rate of
+                0.030 M/s and consumed at a rate of 0.030 M/s.
+            </p>
+
+            <p>
+                What happens to its concentration?
+            </p>
+
+            <h3>Step 1: Calculate the net change</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                0.030 − 0.030 = 0 M/s
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <p>
+                    The concentration remains constant
+                    because the production and consumption
+                    rates are equal.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Calculating Intermediate Concentration</h2>
+
+            <p>
+                For the mechanism A ⇌ I → B,
+                the following values are given:
+            </p>
+
+            <div class="rates-grid">
+
+                <div class="rates-mini rates-lavender">
+
+                    <p>k₁</p>
+
+                    <h3>0.30 s⁻¹</h3>
+
+                </div>
+
+                <div class="rates-mini rates-intro">
+
+                    <p>k₋₁</p>
+
+                    <h3>4.0 s⁻¹</h3>
+
+                </div>
+
+                <div class="rates-mini rates-mint">
+
+                    <p>k₂</p>
+
+                    <h3>2.0 s⁻¹</h3>
+
+                </div>
+
+                <div class="rates-mini rates-pink">
+
+                    <p>[A]</p>
+
+                    <h3>0.40 M</h3>
+
+                </div>
+
+            </div>
+
+            <h3>Step 1: Choose the equation</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                [I] ≈
+
+                <span class="ml-fraction">
+
+                    <span>k₁[A]</span>
+
+                    <span>k₋₁ + k₂</span>
+
+                </span>
+
+            </div>
+
+            <h3>Step 2: Substitute</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                [I] ≈
+
+                <span class="ml-fraction">
+
+                    <span>(0.30)(0.40)</span>
+
+                    <span>4.0 + 2.0</span>
+
+                </span>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Intermediate Concentration</strong>
+
+                <h2>0.020 M</h2>
+
+            </div>
+
+            <h3>Step 3: Calculate the product formation rate</h3>
+
+            <div class="rates-formula rates-lavender">
+
+                Rate = k₂[I]
+
+                <p>Rate ≈ (2.0)(0.020)</p>
+
+            </div>
+
+            <div class="example-final">
+
+                <strong>Final Answer</strong>
+
+                <h2>0.040 M/s</h2>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Thinking intermediate concentration is zero</h4>
+
+                <p>
+                    Its concentration is nearly constant,
+                    not necessarily zero.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Confusing steady state with equilibrium</h4>
+
+                <p>
+                    The overall reaction can continue
+                    even when an intermediate is in steady state.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Forgetting a consumption pathway</h4>
+
+                <p>
+                    Include every elementary reaction that
+                    produces or consumes the intermediate.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            STEADY-STATE APPROXIMATION
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/steady-state-lab.js"></script>
+<script src="../questions/steady-state-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

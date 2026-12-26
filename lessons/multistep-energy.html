@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multistep Reaction Energy Profile | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/multistep-energy.css">
+</head>
+
+<body class="multistep-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="multi-banner">
+        <p>TOPIC 5.10</p>
+        <h1>Multistep Reaction Energy Profile</h1>
+        <p>Explore how energy changes throughout a reaction mechanism.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card multi-blue" id="learn">
+
+        <h2>Multistep Reaction Energy Profile</h2>
+
+        <p>
+            A multistep reaction occurs through two or more
+            elementary steps. Each step has its own activation
+            energy and transition state.
+        </p>
+
+        <div class="multi-white">
+            <div class="multi-graph" id="learn-graph"></div>
+        </div>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-lavender">
+                <h3>Transition States</h3>
+                <p>
+                    The peaks represent unstable,
+                    high-energy arrangements of atoms.
+                </p>
+            </div>
+
+            <div class="multi-box multi-mint">
+                <h3>Intermediates</h3>
+                <p>
+                    The valleys between peaks represent
+                    substances produced in one step and
+                    consumed in a later step.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="multi-formula">
+            2 peaks = 2 elementary steps
+        </div>
+
+    </section>
+
+    <!-- ACTIVATION ENERGY -->
+
+    <section class="lesson-card multi-lavender">
+
+        <h2>Activation Energy of Each Step</h2>
+
+        <p>
+            Each elementary step has an energy barrier
+            that must be overcome.
+        </p>
+
+        <div class="multi-white">
+
+            <h3>Step 1</h3>
+
+            <p>
+                Subtract the energy of the reactants
+                from the energy of the first transition state.
+            </p>
+
+            <div class="multi-formula">
+                100 − 40 = 60 kJ/mol
+            </div>
+
+            <h3>Step 2</h3>
+
+            <p>
+                Subtract the energy of the intermediate
+                from the energy of the second transition state.
+            </p>
+
+            <div class="multi-formula">
+                85 − 10 = 75 kJ/mol
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RATE-DETERMINING STEP -->
+
+    <section class="lesson-card multi-blue">
+
+        <h2>Rate-Determining Step</h2>
+
+        <p>
+            The rate-determining step is the slowest
+            elementary step in a reaction mechanism.
+        </p>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-lavender">
+
+                <h3>Step 1</h3>
+
+                <span class="multi-energy">60 kJ/mol</span>
+
+                <p>Smaller activation energy</p>
+
+            </div>
+
+            <div class="multi-box multi-pink">
+
+                <h3>Step 2</h3>
+
+                <span class="multi-energy">75 kJ/mol</span>
+
+                <p>Larger activation energy</p>
+
+            </div>
+
+        </div>
+
+        <div class="multi-white">
+
+            <h3>Which step is slower?</h3>
+
+            <p>
+                If other kinetic factors are comparable,
+                Step 2 is expected to be slower because
+                it has a larger activation energy.
+            </p>
+
+            <strong>
+                The highest peak does not always represent
+                the largest activation energy.
+            </strong>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card multi-lavender" id="lab">
+
+        <h2>Energy Profile Explorer</h2>
+
+        <p>
+            Select a step to explore its activation energy.
+        </p>
+
+        <div class="multi-white">
+
+            <div class="multi-controls">
+
+                <button type="button"
+                        data-energy-step="1"
+                        class="active"
+                        aria-pressed="true">
+                    Step 1
+                </button>
+
+                <button type="button"
+                        data-energy-step="2"
+                        aria-pressed="false">
+                    Step 2
+                </button>
+
+                <button type="button"
+                        data-energy-step="overall"
+                        aria-pressed="false">
+                    Overall ΔH
+                </button>
+
+            </div>
+
+            <div class="multi-graph" id="lab-graph"></div>
+
+            <div class="multi-grid">
+
+                <div class="multi-box multi-lavender">
+                    <p id="energy-start-label">Reactants</p>
+                    <h3 id="energy-start">40 kJ/mol</h3>
+                </div>
+
+                <div class="multi-box multi-pink">
+                    <p id="energy-end-label">Transition State 1</p>
+                    <h3 id="energy-end">100 kJ/mol</h3>
+                </div>
+
+            </div>
+
+            <div class="multi-result" aria-live="polite">
+
+                <p id="energy-result-label">Activation Energy</p>
+
+                <h2 id="energy-result">60 kJ/mol</h2>
+
+                <p id="energy-calculation">100 − 40 = 60</p>
+
+            </div>
+
+            <p id="energy-explanation">
+                Step 1 requires 60 kJ/mol to reach its
+                transition state.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLE -->
+
+    <section class="pastel-example" id="examples">
+
+        <span class="example-tag">WORKED EXAMPLE 01</span>
+
+        <h2>Calculating Overall ΔH</h2>
+
+        <p>
+            The reactants have an energy of 40 kJ/mol,
+            and the products have an energy of 20 kJ/mol.
+            Determine the overall enthalpy change.
+        </p>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-lavender">
+                <p>Reactants</p>
+                <h3>40 kJ/mol</h3>
+            </div>
+
+            <div class="multi-box multi-mint">
+                <p>Products</p>
+                <h3>20 kJ/mol</h3>
+            </div>
+
+        </div>
+
+        <h3>Step 1: Write the equation</h3>
+
+        <div class="multi-formula">
+            ΔH = E<sub>products</sub> − E<sub>reactants</sub>
+        </div>
+
+        <h3>Step 2: Substitute</h3>
+
+        <div class="multi-formula">
+            ΔH = 20 − 40
+        </div>
+
+        <div class="example-final">
+            <p>FINAL ANSWER</p>
+            <h2>ΔH = −20 kJ/mol</h2>
+        </div>
+
+        <p>
+            The reaction is exothermic because the products
+            have less energy than the reactants.
+        </p>
+
+    </section>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Counting valleys as reaction steps</h4>
+                <p>Count the peaks to determine the number of steps.</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Choosing the tallest peak</h4>
+                <p>
+                    Compare the activation energy of each step,
+                    measured from its own starting energy.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Confusing ΔH with activation energy</h4>
+                <p>
+                    Overall ΔH only compares the initial
+                    reactants and final products.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            Multistep Reaction Energy Profile
+        </p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/multistep-energy-lab.js"></script>
+<script src="../questions/multistep-energy-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

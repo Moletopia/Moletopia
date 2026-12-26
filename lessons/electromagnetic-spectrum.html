@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Electromagnetic Spectrum | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/electromagnetic-spectrum.css">
+</head>
+
+<body class="spectrum-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.11</p>
+            <h1>Spectroscopy and the Electromagnetic Spectrum</h1>
+            <p>Explore how light interacts with matter.</p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card spectrum-intro" id="learn">
+
+        <h2>What Is Spectroscopy?</h2>
+
+        <p>
+            Spectroscopy is the study of how electromagnetic
+            radiation interacts with matter.
+        </p>
+
+        <p>
+            Atoms and molecules absorb specific amounts
+            of energy depending on their structure.
+        </p>
+
+        <div class="spectrum-white">
+
+            <h3>The Electromagnetic Spectrum</h3>
+
+            <svg id="electromagnetic-diagram"
+                viewBox="0 0 700 220"
+                role="img"
+                aria-label="Electromagnetic spectrum from radio waves to gamma rays">
+            </svg>
+
+            <p class="spectrum-note">
+                Schematic spectrum — not drawn to scale.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WAVELENGTH AND FREQUENCY -->
+
+    <section class="lesson-card">
+
+        <h2>Wavelength and Frequency</h2>
+
+        <div class="wave-diagram">
+
+            <svg viewBox="0 0 340 140">
+
+                <line
+                    x1="10" y1="70"
+                    x2="330" y2="70"
+                    stroke="#B8A8CD"
+                    stroke-dasharray="4 4"/>
+
+                <path
+                    d="M10 70
+                       Q30 0 50 70
+                       T90 70
+                       T130 70
+                       T170 70
+                       T210 70
+                       T250 70
+                       T290 70
+                       T330 70"
+                    fill="none"
+                    stroke="#A88CCB"
+                    stroke-width="3.5"/>
+
+                <line
+                    x1="30" y1="20"
+                    x2="110" y2="20"
+                    stroke="#59466C"
+                    stroke-width="1.5"/>
+
+                <path
+                    d="M35 15 L30 20 L35 25
+                       M105 15 L110 20 L105 25"
+                    stroke="#59466C"
+                    fill="none"/>
+
+                <text
+                    x="70" y="13"
+                    fill="#59466C"
+                    font-size="16"
+                    text-anchor="middle">
+
+                    λ
+
+                </text>
+
+                <text
+                    x="170" y="130"
+                    fill="#59466C"
+                    font-size="11"
+                    text-anchor="middle">
+
+                    Distance between consecutive peaks
+
+                </text>
+
+            </svg>
+
+        </div>
+
+        <div class="spectrum-grid">
+
+            <div class="spectrum-blue">
+
+
+                <h3>Wavelength (λ)</h3>
+
+                <p>
+                    The distance between equivalent
+                    points on consecutive waves.
+                </p>
+
+                <strong>Units: meters (m)</strong>
+
+            </div>
+
+            <div class="spectrum-mint">
+
+                <h3>Frequency (ν)</h3>
+
+                <p>
+                    The number of wave cycles passing
+                    a point per second.
+                </p>
+
+                <strong>Units: Hz or s⁻¹</strong>
+
+            </div>
+
+        </div>
+
+        <div class="spectrum-equation">
+            c = λν
+        </div>
+
+        <p>
+            The speed of light in a vacuum is
+            3.00 × 10⁸ m/s.
+        </p>
+
+        <p>
+            Wavelength and frequency are inversely proportional.
+            As wavelength decreases, frequency increases.
+        </p>
+
+    </section>
+
+    <!-- PHOTON ENERGY -->
+
+    <section class="lesson-card photon-intro">
+
+        <h2>Photon Energy</h2>
+
+        <p>
+            A photon is a discrete packet of
+            electromagnetic energy.
+        </p>
+
+        <div class="spectrum-equation">
+            E = hν
+        </div>
+
+        <div class="spectrum-grid">
+
+            <div class="spectrum-white">
+
+                <h3>Planck's Constant (h)</h3>
+
+                <p>6.626 × 10⁻³⁴ J·s</p>
+
+            </div>
+
+            <div class="spectrum-white">
+
+                <h3>Frequency (ν)</h3>
+
+                <p>Measured in Hz or s⁻¹</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            Photon energy is directly proportional
+            to frequency and inversely proportional
+            to wavelength.
+        </p>
+
+    </section>
+
+    <!-- LIGHT EXPLORER -->
+
+    <section class="lesson-card spectrum-lab" id="lab">
+
+        <h2>Light Explorer</h2>
+
+        <p>
+            Adjust the wavelength of visible light
+            to observe changes in frequency and photon energy.
+        </p>
+
+        <div class="spectrum-white">
+
+            <div class="light-slider-label">
+
+                <label for="light-wavelength">
+                    Wavelength
+                </label>
+
+                <strong id="wavelength-value">
+                    500 nm
+                </strong>
+
+            </div>
+
+            <div class="visible-spectrum-bar">
+
+                <div id="spectrum-marker"></div>
+
+            </div>
+
+            <input type="range"
+                id="light-wavelength"
+                min="380"
+                max="750"
+                step="5"
+                value="500">
+
+            <div class="light-range">
+
+                <span>380 nm</span>
+
+                <span>750 nm</span>
+
+            </div>
+
+            <div class="light-wave-box">
+
+                <svg id="light-wave"
+                    viewBox="0 0 500 120">
+                </svg>
+
+            </div>
+
+            <div class="spectrum-grid">
+
+                <div class="spectrum-lavender light-result">
+
+                    <p>FREQUENCY</p>
+
+                    <h3 id="frequency-result">
+                        6.00 × 10¹⁴
+                    </h3>
+
+                    <span>Hz</span>
+
+                </div>
+
+                <div class="spectrum-mint light-result">
+
+                    <p>PHOTON ENERGY</p>
+
+                    <h3 id="energy-result">
+                        3.98 × 10⁻¹⁹
+                    </h3>
+
+                    <span>J</span>
+
+                </div>
+
+            </div>
+
+            <div class="spectrum-reminder"
+                id="light-observation"
+                aria-live="polite">
+
+                Shorter wavelengths correspond
+                to higher frequencies and photon energies.
+
+            </div>
+
+            <p class="spectrum-note">
+                Wave spacing and visible colors are simplified
+                representations.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- RADIATION INTERACTIONS -->
+
+    <section class="lesson-card">
+
+        <h2>How Radiation Interacts with Matter</h2>
+
+        <p>
+            Different regions of the electromagnetic
+            spectrum can cause different types of
+            energy transitions.
+        </p>
+
+        <div class="radiation-card spectrum-blue">
+
+            <svg viewBox="0 0 110 100">
+
+                <g transform="rotate(-35 55 50)">
+
+                    <line
+                        x1="30" y1="50"
+                        x2="80" y2="50"
+                        stroke="#806A92"
+                        stroke-width="6"/>
+
+                    <circle
+                        cx="30" cy="50"
+                        r="15" fill="#B69BD7"/>
+
+                    <circle
+                        cx="80" cy="50"
+                        r="15" fill="#99C5AF"/>
+
+                </g>
+
+                <path
+                    d="M18 72 A43 43 0 0 0 93 28"
+                    stroke="#806A92"
+                    stroke-width="2"
+                    stroke-dasharray="4 3"
+                    fill="none"/>
+
+                <path
+                    d="M84 30 L93 28 L94 37"
+                    stroke="#806A92"
+                    fill="none"/>
+
+            </svg>
+
+            <div>
+
+                <h3>Microwave Radiation</h3>
+
+                <p>
+                    Causes transitions between molecular
+                    rotational energy levels.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="radiation-card spectrum-lavender">
+
+            <svg viewBox="0 0 110 100">
+
+                <path
+                    d="M24 45 L32 36
+                       L40 54 L48 36
+                       L56 54 L64 36
+                       L86 45"
+                    stroke="#806A92"
+                    stroke-width="3"
+                    fill="none"/>
+
+                <circle
+                    cx="24" cy="45"
+                    r="15" fill="#B69BD7"/>
+
+                <circle
+                    cx="86" cy="45"
+                    r="15" fill="#E7A8B8"/>
+
+                <path
+                    d="M10 78 H36
+                       M10 78 L17 73
+                       M10 78 L17 83
+                       M74 78 H100
+                       M100 78 L93 73
+                       M100 78 L93 83"
+                    stroke="#806A92"
+                    stroke-width="2"
+                    fill="none"/>
+
+            </svg>
+
+            <div>
+
+                <h3>Infrared Radiation</h3>
+
+                <p>
+                    Causes transitions between molecular
+                    vibrational energy levels.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="radiation-card spectrum-pink">
+
+            <svg viewBox="0 0 110 100">
+
+                <line
+                    x1="15" y1="20"
+                    x2="95" y2="20"
+                    stroke="#806A92"
+                    stroke-width="2"/>
+
+                <line
+                    x1="15" y1="80"
+                    x2="95" y2="80"
+                    stroke="#806A92"
+                    stroke-width="2"/>
+
+                <circle
+                    cx="55" cy="73"
+                    r="6" fill="#B69BD7"/>
+
+                <path
+                    d="M55 63 V26
+                       L48 34 M55 26 L62 34"
+                    stroke="#806A92"
+                    stroke-width="2"
+                    fill="none"/>
+
+            </svg>
+
+            <div>
+
+                <h3>Visible and Ultraviolet Radiation</h3>
+
+                <p>
+                    Can cause electrons to transition
+                    to higher electronic energy levels.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="spectrum-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Calculating Frequency</h3>
+
+            <p>
+                Calculate the frequency of light
+                with a wavelength of 600. nm.
+            </p>
+
+            <h3>Step 1: Convert Nanometers to Meters</h3>
+
+            <div class="spectrum-equation">
+
+                600. nm = 6.00 × 10⁻⁷ m
+
+            </div>
+
+            <h3>Step 2: Rearrange the Equation</h3>
+
+            <div class="spectrum-equation">
+
+                <span>ν =</span>
+
+                <span class="spectrum-fraction">
+                    <span>c</span>
+                    <span>λ</span>
+                </span>
+
+            </div>
+
+            <h3>Step 3: Substitute the Values</h3>
+
+            <div class="spectrum-equation">
+
+                <span>ν =</span>
+
+                <span class="spectrum-fraction">
+
+                    <span>3.00 × 10⁸ m/s</span>
+
+                    <span>6.00 × 10⁻⁷ m</span>
+
+                </span>
+
+            </div>
+
+            <div class="spectrum-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>5.00 × 10¹⁴ Hz</h2>
+
+            </div>
+
+        </div>
+
+        <div class="spectrum-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Comparing Photon Energy</h3>
+
+            <p>
+                Which photon has greater energy:
+                one with a wavelength of 450 nm
+                or one with a wavelength of 650 nm?
+            </p>
+
+            <div class="spectrum-grid">
+
+                <div class="spectrum-blue light-result">
+
+                    <svg viewBox="0 0 160 60">
+
+                        <path
+                            d="M5 30 Q15 0 25 30
+                               T45 30 T65 30 T85 30
+                               T105 30 T125 30 T145 30"
+                            stroke="#729BE5"
+                            stroke-width="3"
+                            fill="none"/>
+
+                    </svg>
+
+                    <h2>450 nm</h2>
+
+                    <p>Shorter wavelength</p>
+
+                </div>
+
+                <div class="spectrum-pink light-result">
+
+                    <svg viewBox="0 0 160 60">
+
+                        <path
+                            d="M5 30 Q20 0 35 30
+                               T65 30 T95 30
+                               T125 30 T155 30"
+                            stroke="#D97886"
+                            stroke-width="3"
+                            fill="none"/>
+
+                    </svg>
+
+                    <h2>650 nm</h2>
+
+                    <p>Longer wavelength</p>
+
+                </div>
+
+            </div>
+
+            <div class="spectrum-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>450 nm</h2>
+
+                <p>
+                    A shorter wavelength corresponds
+                    to a higher frequency and greater
+                    photon energy.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Common Mistakes</h2>
+
+                <p>Milli's tips!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Reversing the relationship</h4>
+
+                <p>
+                    Shorter wavelength means higher
+                    frequency and photon energy.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Forgetting to convert nanometers</h4>
+
+                <p>1 nm = 10⁻⁹ m.</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Confusing types of energy transitions</h4>
+
+                <p>
+                    Microwaves are associated with rotation,
+                    infrared with vibration, and visible
+                    and UV radiation with electronic transitions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            ELECTROMAGNETIC SPECTRUM
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/light-explorer.js"></script>
+<script src="../questions/electromagnetic-spectrum-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

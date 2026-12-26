@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kinetic Molecular Theory | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/kinetic-molecular-theory.css">
+</head>
+
+<body class="kmt-page"
+      data-world-link="../worlds/molecular.html"
+      data-world-name="Molecular Lagoon">
+
+<a href="../worlds/molecular.html" class="back-link">
+    ← Back to Molecular Lagoon
+</a>
+
+<section class="unit-banner kmt-banner">
+
+    <p>MOLECULAR LAGOON · TOPIC 3.5</p>
+
+    <h1>Kinetic Molecular Theory</h1>
+
+    <p>Discover how gas particles move and interact.</p>
+
+</section>
+
+<nav class="lesson-nav">
+    <a href="#learn">Learn</a>
+    <a href="#lab">Lab</a>
+    <a href="#examples">Examples</a>
+    <a href="#tips">Tips</a>
+    <a href="#practice">Practice</a>
+</nav>
+
+<!-- LEARN -->
+
+<section class="lesson-card kmt-intro" id="learn">
+
+    <h2>What Is Kinetic Molecular Theory?</h2>
+
+    <p>
+        Kinetic molecular theory uses the motion
+        of particles to explain the behavior
+        of ideal gases.
+    </p>
+
+    <div class="kmt-idea kmt-lavender">
+
+        <h3>Constant Random Motion</h3>
+
+        <p>
+            Gas particles are in constant, random motion, traveling in straight lines until they collide with another particle or the walls of their container.
+        </p>
+
+    </div>
+
+    <div class="kmt-idea kmt-mint">
+
+        <h3>Minimal Particle Volume</h3>
+
+        <p>
+            The volume of individual gas particles is minimal compared to the total volume of their container.
+        </p>
+
+    </div>
+
+    <div class="kmt-idea kmt-pink">
+
+        <h3>Elastic Collisions</h3>
+
+        <p>
+          When gas particles collide, kinetic energy may be transferred between particles, but the total kinetic energy is conserved.
+        </p>
+
+    </div>
+
+    <div class="kmt-idea kmt-blue">
+
+        <h3>Insignificant Attractions</h3>
+
+        <p>
+           Ideal gas particles are assumed to experience no intermolecular forces of attraction or repulsion except during collisions.
+        </p>
+
+    </div>
+
+    <div class="kmt-idea kmt-butter">
+
+        <h3>Temperature and Energy</h3>
+
+        <p>
+        The average kinetic energy of gas particles is directly proportional to their absolute temperature (K). As temperature increases, particles move faster and their average kinetic energy increases.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- GAS PRESSURE -->
+
+<section class="lesson-card kmt-pressure">
+
+    <h2>What Causes Gas Pressure?</h2>
+
+    <p>
+        Gas particles collide with the walls
+        of their container. These collisions
+        produce gas pressure.
+    </p>
+
+    <div class="kmt-visual">
+
+        <svg viewBox="0 0 300 150">
+
+            <rect x="45" y="10"
+                width="210" height="130"
+                rx="12"
+                fill="#F8F4FC"
+                stroke="#806A92"
+                stroke-width="2"/>
+
+            <g fill="#BBA0DD">
+
+                <circle cx="85" cy="35" r="10"/>
+                <circle cx="130" cy="90" r="10"/>
+                <circle cx="185" cy="45" r="10"/>
+                <circle cx="220" cy="105" r="10"/>
+                <circle cx="70" cy="110" r="10"/>
+
+            </g>
+
+            <g stroke="#806A92"
+               stroke-width="3"
+               fill="none"
+               stroke-linecap="round">
+
+                <path d="M85 23 L85 12 M80 17 L85 12 L90 17"/>
+
+                <path d="M231 105 L251 105 M245 100 L251 105 L245 110"/>
+
+                <path d="M59 110 L48 110 M53 105 L48 110 L53 115"/>
+
+            </g>
+
+        </svg>
+
+        <p>
+            At constant volume, higher temperature
+            generally leads to faster, more forceful
+            collisions with the walls.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- TEMPERATURE AND MASS -->
+
+<section class="lesson-card kmt-energy">
+
+    <h2>Temperature vs. Particle Speed</h2>
+
+    <div class="kmt-grid">
+
+        <div class="kmt-idea kmt-lavender">
+
+            <h3>Higher Temperature</h3>
+
+            <p>As temperature increases, the average kinetic energy of gas particles increases, causing particles of the same gas to move faster on average. </p>
+        </div>
+
+        <div class="kmt-idea kmt-blue">
+
+            <h3>Lower Molar Mass</h3>
+
+            <p>At the same temperature, lighter gas particles move faster on average than heavier gas particles. </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE LAB -->
+
+<section class="lesson-card kmt-lab" id="lab">
+
+    <h2>Particle Speed Explorer</h2>
+
+    <p>
+        Compare helium and nitrogen at the same temperature.
+    </p>
+
+    <div class="kmt-lab-panel">
+
+        <div class="kmt-slider-header">
+
+            <label for="kmt-temperature">Temperature</label>
+
+            <strong id="kmt-temperature-value">300 K</strong>
+
+        </div>
+
+        <input type="range"
+            id="kmt-temperature"
+            min="200"
+            max="600"
+            step="10"
+            value="300">
+
+        <div class="kmt-slider-labels">
+
+            <span>200 K</span>
+
+            <span>600 K</span>
+
+        </div>
+
+        <div class="kmt-grid">
+
+            <div class="kmt-gas-card kmt-lavender">
+
+                <h3>Helium</h3>
+
+                <svg id="helium-model"
+                    viewBox="0 0 160 120">
+
+                    <rect x="3" y="3"
+                        width="154" height="114"
+                        rx="10" fill="white"/>
+
+                    <g id="helium-particles"></g>
+
+                </svg>
+
+                <p>Molar mass: 4.00 g/mol</p>
+
+                <h2 id="helium-speed"></h2>
+
+            </div>
+
+            <div class="kmt-gas-card kmt-blue">
+
+                <h3>Nitrogen</h3>
+
+                <svg id="nitrogen-model"
+                    viewBox="0 0 160 120">
+
+                    <rect x="3" y="3"
+                        width="154" height="114"
+                        rx="10" fill="white"/>
+
+                    <g id="nitrogen-particles"></g>
+
+                </svg>
+
+                <p>Molar mass: 28.02 g/mol</p>
+
+                <h2 id="nitrogen-speed"></h2>
+
+            </div>
+
+        </div>
+
+        <p class="kmt-small-label">
+            ROOT-MEAN-SQUARE SPEED
+        </p>
+
+        <div class="kmt-bar-label">Helium</div>
+
+        <div class="kmt-bar-track">
+            <div id="helium-bar"></div>
+        </div>
+
+        <div class="kmt-bar-label">Nitrogen</div>
+
+        <div class="kmt-bar-track">
+            <div id="nitrogen-bar"></div>
+        </div>
+
+        <div class="kmt-energy-result">
+
+            <p>AVERAGE TRANSLATIONAL KINETIC ENERGY PER MOLE</p>
+
+            <h2 id="kmt-energy-value"></h2>
+
+            <strong>Equal for both gases!</strong>
+
+        </div>
+
+        <div class="kmt-actions">
+
+            <button id="pause-kmt" type="button">
+                Pause movement
+            </button>
+
+            <button id="reset-kmt" type="button">
+                Reset experiment
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DISTRIBUTION -->
+
+<section class="lesson-card kmt-distribution">
+
+    <h2>Maxwell–Boltzmann Distribution</h2>
+
+    <p>
+        Not every gas particle moves at the same speed.
+        A distribution shows how particle speeds vary
+        within a sample.
+    </p>
+
+    <div class="kmt-visual">
+
+        <svg id="kmt-distribution-graph"
+            viewBox="0 0 340 190">
+
+        </svg>
+
+        <div class="kmt-legend">
+
+            <span>
+                <i style="background: #A9C7ED;"></i>
+                Lower temperature
+            </span>
+
+            <span>
+                <i style="background: #BBA0DD;"></i>
+                Higher temperature
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="kmt-idea kmt-lavender">
+
+        <h3>What changes as temperature increases?</h3>
+
+        <p>• The distribution shifts toward higher speeds.</p>
+
+        <p>• The distribution becomes broader.</p>
+
+        <p>• The peak becomes lower.</p>
+
+        <p>
+            The total area remains the same when
+            the same number of particles is compared.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE 01 -->
+
+<section class="pastel-example" id="examples">
+
+    <span class="example-tag">WORKED EXAMPLE 01</span>
+
+    <h2>Same Temperature, Different Speeds</h2>
+
+    <p>
+        Helium and nitrogen are both at 300 K.
+        Which gas has a greater average
+        translational kinetic energy?
+    </p>
+
+    <div class="kmt-grid">
+
+        <div class="kmt-gas-card kmt-lavender">
+
+            <h3>He</h3>
+
+            <p>4.00 g/mol</p>
+
+            <strong>Faster particles</strong>
+
+        </div>
+
+        <div class="kmt-gas-card kmt-blue">
+
+            <h3>N₂</h3>
+
+            <p>28.02 g/mol</p>
+
+            <strong>Slower particles</strong>
+
+        </div>
+
+    </div>
+
+    <div class="kmt-answer">
+
+        <h3>Answer: Equal Kinetic Energy</h3>
+
+        <p>
+            Average translational kinetic energy
+            depends on temperature, not molar mass.
+            Helium moves faster on average because
+            it has a smaller molar mass.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- WORKED EXAMPLE 02 -->
+
+<section class="pastel-example">
+
+    <span class="example-tag">WORKED EXAMPLE 02</span>
+
+    <h2>Heating a Gas</h2>
+
+    <p>
+        A gas in a sealed, rigid container is heated
+        from 300 K to 600 K. What happens to its average
+        translational kinetic energy?
+    </p>
+
+    <div class="kmt-grid">
+
+        <div class="kmt-gas-card kmt-blue">
+
+            <h3>300 K</h3>
+
+            <p>Initial temperature</p>
+
+        </div>
+
+        <div class="kmt-gas-card kmt-pink">
+
+            <h3>600 K</h3>
+
+            <p>Final temperature</p>
+
+        </div>
+
+    </div>
+
+    <div class="kmt-answer">
+
+        <h3>Answer: It doubles.</h3>
+
+        <p>
+            Average translational kinetic energy
+            is directly proportional to Kelvin temperature.
+            Pressure also doubles for an ideal gas
+            at constant volume and moles.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MILLI'S TIPS -->
+
+<section class="common-mistakes" id="tips">
+
+    <div class="mistakes-header">
+
+        <img src="../assets/milli.svg" alt="Milli">
+
+        <div>
+            <h2>Common Mistakes</h2>
+            <p>Milli's tips!</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">1</span>
+
+        <div>
+            <h4>Equal temperature does not mean equal speed</h4>
+            <p>Lighter gas particles move faster on average.</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">2</span>
+
+        <div>
+            <h4>Not all gas particles move at the same speed</h4>
+            <p>Particles have a distribution of speeds.</p>
+        </div>
+
+    </div>
+
+    <div class="mistake">
+
+        <span class="mistake-number">3</span>
+
+        <div>
+            <h4>Always compare temperatures in Kelvin</h4>
+            <p>Kinetic energy is proportional to absolute temperature.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRACTICE -->
+
+<section class="practice" id="practice">
+
+    <div class="practice-header">
+        <h2>Practice Lab</h2>
+        <span class="xp-reward">✦ +10 XP</span>
+    </div>
+
+    <div class="practice-progress">
+        <span id="question-counter">Question 1 of 5</span>
+        <span id="progress-percent">20%</span>
+    </div>
+
+    <div class="quiz-progress-bar">
+        <div id="quiz-progress-fill"></div>
+    </div>
+
+    <p class="practice-category">KINETIC MOLECULAR THEORY</p>
+
+    <h3 id="question-text"></h3>
+    <p id="question-hint"></p>
+
+    <div class="answer-options">
+
+        <button class="answer-option">
+            <span class="answer-letter">A</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">B</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">C</span>
+            <span></span>
+        </button>
+
+        <button class="answer-option">
+            <span class="answer-letter">D</span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <div id="feedback"></div>
+
+    <button id="check-answer" disabled>Check answer</button>
+
+</section>
+
+<script src="../js/labs/kmt-lab.js"></script>
+<script src="../questions/kmt-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

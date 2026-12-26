@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catalysis | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/multistep-energy.css">
+    <link rel="stylesheet" href="../css/catalysis.css">
+</head>
+
+<body class="multistep-page"
+      data-world-link="../worlds/kinetics.html"
+      data-world-name="Kinetics Kingdom">
+
+<main class="lesson-page">
+
+    <a href="../worlds/kinetics.html" class="back-link">
+        ← Back to Kinetics Kingdom
+    </a>
+
+    <section class="multi-banner">
+        <p>TOPIC 5.11</p>
+        <h1>Catalysis</h1>
+        <p>Explore how catalysts increase reaction rates.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card multi-blue" id="learn">
+
+        <h2>What Is a Catalyst?</h2>
+
+        <p>
+            A catalyst increases the rate of a reaction
+            by providing an alternative reaction pathway
+            with a lower activation energy.
+        </p>
+
+        <div class="multi-white">
+
+            <div id="catalysis-learn-graph"
+                 class="multi-graph"></div>
+
+            <div class="catalyst-legend">
+
+                <span>
+                    <i class="legend-purple"></i>
+                    Uncatalyzed
+                </span>
+
+                <span>
+                    <i class="legend-green"></i>
+                    Catalyzed
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-lavender">
+                <h3>Without a Catalyst</h3>
+                <p>Higher activation energy.</p>
+                <p>Fewer effective collisions.</p>
+                <strong>Slower reaction</strong>
+            </div>
+
+            <div class="multi-box multi-mint">
+                <h3>With a Catalyst</h3>
+                <p>Lower activation energy.</p>
+                <p>More effective collisions.</p>
+                <strong>Faster reaction</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WHAT CHANGES -->
+
+    <section class="lesson-card multi-lavender">
+
+        <h2>What Does a Catalyst Change?</h2>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-mint">
+
+                <h3>Changes</h3>
+
+                <p>↓ Activation energy</p>
+                <p>↑ Reaction rate</p>
+                <p>Reaction mechanism</p>
+                <p>↓ Time to reach equilibrium</p>
+
+            </div>
+
+            <div class="multi-box multi-pink">
+
+                <h3>Does Not Change</h3>
+
+                <p>Overall enthalpy change (ΔH)</p>
+                <p>Equilibrium constant (K)</p>
+                <p>Equilibrium position</p>
+                <p>Overall chemical equation</p>
+
+            </div>
+
+        </div>
+
+        <div class="multi-white">
+
+            <h3>Why?</h3>
+
+            <p>
+                A catalyst changes the pathway of a reaction,
+                not the initial or final energy of the substances.
+            </p>
+
+            <p>
+                It increases both the forward and reverse
+                reaction rates, allowing equilibrium to be
+                reached more quickly.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- TYPES OF CATALYSTS -->
+
+    <section class="lesson-card multi-blue">
+
+        <h2>Types of Catalysts</h2>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-lavender">
+
+                <h3>Homogeneous Catalyst</h3>
+
+                <div class="catalyst-model homogeneous">
+
+                    <span class="model-reactant"></span>
+                    <span class="model-catalyst"></span>
+                    <span class="model-reactant"></span>
+                    <span class="model-reactant"></span>
+                    <span class="model-catalyst"></span>
+                    <span class="model-reactant"></span>
+
+                </div>
+
+                <p>
+                    The catalyst and reactants are
+                    in the same phase.
+                </p>
+
+                <strong>Example:</strong>
+
+                <p>
+                    A dissolved catalyst in an aqueous reaction.
+                </p>
+
+            </div>
+
+            <div class="multi-box multi-mint">
+
+                <h3>Heterogeneous Catalyst</h3>
+
+                <div class="catalyst-model heterogeneous">
+
+                    <div class="model-gas">
+                        <span class="model-reactant"></span>
+                        <span class="model-reactant"></span>
+                        <span class="model-reactant"></span>
+                    </div>
+
+                    <div class="model-surface">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                </div>
+
+                <p>
+                    The catalyst and reactants are
+                    in different phases.
+                </p>
+
+                <strong>Example:</strong>
+
+                <p>
+                    Gas molecules reacting on a solid catalyst.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="multi-white">
+
+            <h3>Enzymes</h3>
+
+            <p>
+                Enzymes are biological catalysts that
+                speed up chemical reactions in living organisms.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- REACTION MECHANISM -->
+
+    <section class="lesson-card multi-lavender">
+
+        <h2>Catalysts in Reaction Mechanisms</h2>
+
+        <p>
+            A catalyst may be consumed in one elementary
+            step, but it is regenerated in a later step.
+        </p>
+
+        <div class="multi-white">
+
+            <h3>Step 1</h3>
+
+            <div class="multi-formula">
+                A + C → X
+            </div>
+
+            <p>Catalyst C is consumed.</p>
+
+            <h3>Step 2</h3>
+
+            <div class="multi-formula">
+                X + B → AB + C
+            </div>
+
+            <p>Catalyst C is regenerated.</p>
+
+            <div class="multi-result">
+                <p>OVERALL REACTION</p>
+                <h2>A + B → AB</h2>
+            </div>
+
+            <p>
+                C cancels from the overall reaction because
+                it is not consumed overall. X also cancels,
+                but it is a reaction intermediate.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card multi-lavender" id="lab">
+
+        <h2>Catalyst Explorer</h2>
+
+        <p>
+            Add or remove the catalyst to compare
+            activation energies.
+        </p>
+
+        <div class="multi-white">
+
+            <div class="multi-controls">
+
+                <button type="button"
+                        data-catalyst="off"
+                        class="active"
+                        aria-pressed="true">
+                    Without Catalyst
+                </button>
+
+                <button type="button"
+                        data-catalyst="on"
+                        aria-pressed="false">
+                    With Catalyst
+                </button>
+
+            </div>
+
+            <div id="catalysis-lab-graph"
+                 class="multi-graph"></div>
+
+            <div class="multi-grid">
+
+                <div class="multi-box multi-lavender">
+
+                    <p>Activation Energy</p>
+
+                    <h3 id="catalyst-ea">60 kJ/mol</h3>
+
+                </div>
+
+                <div class="multi-box multi-pink">
+
+                    <p>Overall ΔH</p>
+
+                    <h3>−20 kJ/mol</h3>
+
+                </div>
+
+            </div>
+
+            <div class="multi-result">
+
+                <p>RELATIVE REACTION RATE</p>
+
+                <h2 id="catalyst-rate">Slower</h2>
+
+            </div>
+
+            <p id="catalyst-explanation" aria-live="polite">
+                The uncatalyzed pathway has a higher
+                activation energy.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXAMPLE -->
+
+    <section class="pastel-example" id="examples">
+
+        <span class="example-tag">WORKED EXAMPLE 01</span>
+
+        <h2>Comparing Activation Energies</h2>
+
+        <p>
+            A catalyst decreases the activation energy
+            of a reaction from 80 kJ/mol to 35 kJ/mol.
+            Determine the decrease in activation energy.
+        </p>
+
+        <div class="multi-grid">
+
+            <div class="multi-box multi-lavender">
+                <p>Without Catalyst</p>
+                <h3>80 kJ/mol</h3>
+            </div>
+
+            <div class="multi-box multi-mint">
+                <p>With Catalyst</p>
+                <h3>35 kJ/mol</h3>
+            </div>
+
+        </div>
+
+        <h3>Subtract the activation energies</h3>
+
+        <div class="multi-formula">
+            80 − 35 = 45 kJ/mol
+        </div>
+
+        <div class="example-final">
+            <p>FINAL ANSWER</p>
+            <h2>45 kJ/mol decrease</h2>
+        </div>
+
+        <p>
+            At the same temperature, a larger fraction
+            of particles can overcome the lower activation
+            energy, increasing the reaction rate.
+        </p>
+
+    </section>
+
+    <!-- TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Thinking catalysts change ΔH</h4>
+                <p>
+                    Catalysts lower activation energy,
+                    not the overall enthalpy change.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Thinking catalysts are permanently consumed</h4>
+                <p>
+                    Catalysts are regenerated during
+                    the reaction mechanism.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Thinking catalysts increase equilibrium yield</h4>
+                <p>
+                    Catalysts help reactions reach equilibrium
+                    faster without changing its position.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">Catalysis</p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/catalysis-lab.js"></script>
+<script src="../questions/catalysis-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

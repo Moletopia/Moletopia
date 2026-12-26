@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Representations of Solutions | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/representations-of-solutions.css">
+</head>
+
+<body class="solution-particles-page"
+    data-world-link="../worlds/molecular.html"
+    data-world-name="Molecular Lagoon">
+
+<main class="lesson-page">
+
+    <a href="../worlds/molecular.html" class="back-link">
+        ← Back to Molecular Lagoon
+    </a>
+
+    <section class="unit-banner">
+
+        <div>
+            <p>TOPIC 3.8</p>
+            <h1>Representations of Solutions</h1>
+            <p>Explore solutions at the particle level.</p>
+        </div>
+
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card particles-intro" id="learn">
+
+        <h2>Ionic vs. Molecular Solutions</h2>
+
+        <p>
+            Particle diagrams represent the arrangement
+            and relative amounts of particles present
+            in a solution.
+        </p>
+
+        <div class="particles-grid">
+
+            <div class="particles-white">
+
+                <h3>Ionic Compounds</h3>
+
+                <svg id="ionic-solution-model"
+                    viewBox="0 0 300 180"
+                    class="particles-model">
+                </svg>
+
+                <p>
+                    Soluble ionic compounds dissociate
+                    into their individual ions when
+                    dissolved in water.
+                </p>
+
+                <div class="particles-equation">
+                    NaCl(s) → Na⁺(aq) + Cl⁻(aq)
+                </div>
+
+            </div>
+
+            <div class="particles-white">
+
+                <h3>Molecular Compounds</h3>
+
+                <svg id="molecular-solution-model"
+                    viewBox="0 0 300 180"
+                    class="particles-model">
+                </svg>
+
+                <p>
+                    Molecular substances such as glucose
+                    dissolve as intact molecules without
+                    forming ions.
+                </p>
+
+                <div class="particles-equation">
+                    C₆H₁₂O₆(s) → C₆H₁₂O₆(aq)
+                </div>
+
+            </div>
+
+        </div>
+
+        <p class="particles-note">
+            Water molecules are omitted from these
+            simplified particle diagrams.
+        </p>
+
+    </section>
+
+    <!-- HYDRATION -->
+
+    <section class="lesson-card">
+
+        <h2>How Water Surrounds Ions</h2>
+
+        <p>
+            Water is a polar molecule with a partial
+            negative charge on oxygen and partial positive
+            charges on hydrogen.
+        </p>
+
+        <p>
+            When ionic compounds dissolve in water,
+            ion-dipole attractions form between the ions
+            and surrounding water molecules.
+        </p>
+
+        <div class="particles-grid">
+
+            <div class="particles-cream">
+
+                <svg id="cation-hydration"
+                    viewBox="0 0 220 220"
+                    class="hydration-model">
+                </svg>
+
+                <h3>Cation</h3>
+
+                <p>
+                    The partially negative oxygen atom
+                    is attracted to the positive ion.
+                </p>
+
+            </div>
+
+            <div class="particles-cream">
+
+                <svg id="anion-hydration"
+                    viewBox="0 0 220 220"
+                    class="hydration-model">
+                </svg>
+
+                <h3>Anion</h3>
+
+                <p>
+                    The partially positive hydrogen atoms
+                    are attracted to the negative ion.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="water-legend">
+
+            <span>
+                <i class="oxygen-dot"></i>
+                Oxygen (δ−)
+            </span>
+
+            <span>
+                <i class="hydrogen-dot"></i>
+                Hydrogen (δ+)
+            </span>
+
+        </div>
+
+        <div class="particles-reminder">
+
+            Hydration occurs when water molecules
+            surround and interact with dissolved particles.
+
+        </div>
+
+    </section>
+
+    <!-- ELECTROLYTES -->
+
+    <section class="lesson-card particles-electrolytes">
+
+        <h2>Electrolytes and Conductivity</h2>
+
+        <p>
+            A solution conducts electricity when it
+            contains mobile ions that can carry
+            electrical charge.
+        </p>
+
+        <div class="electrolyte-grid">
+
+            <div class="particles-mint">
+
+                <h3>Strong Electrolytes</h3>
+
+                <p>
+                    Dissociate or ionize essentially
+                    completely in water.
+                </p>
+
+                <strong>Example: NaCl</strong>
+
+            </div>
+
+            <div class="particles-lavender">
+
+                <h3>Weak Electrolytes</h3>
+
+                <p>
+                    Ionize only partially in water,
+                    producing both ions and molecules.
+                </p>
+
+                <strong>Example: Acetic acid</strong>
+
+            </div>
+
+            <div class="particles-pink">
+
+                <h3>Nonelectrolytes</h3>
+
+                <p>
+                    Dissolve without producing
+                    significant amounts of ions.
+                </p>
+
+                <strong>Example: Glucose</strong>
+
+            </div>
+
+        </div>
+
+        <div class="particles-white">
+
+            <p>
+                At comparable concentrations, strong
+                electrolyte solutions generally conduct
+                electricity better than weak electrolyte
+                or nonelectrolyte solutions.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- PARTICLE LAB -->
+
+    <section class="lesson-card particles-lab" id="lab">
+
+        <h2>Solution Particle Explorer</h2>
+
+        <p>
+            Select a solute to observe how its particles
+            are represented in an aqueous solution.
+        </p>
+
+        <div class="particles-white">
+
+            <div class="particle-select-buttons">
+
+                <button class="particle-select active"
+                    data-solute="NaCl">
+
+                    NaCl
+
+                </button>
+
+                <button class="particle-select"
+                    data-solute="CaCl2">
+
+                    CaCl₂
+
+                </button>
+
+                <button class="particle-select"
+                    data-solute="glucose">
+
+                    Glucose
+
+                </button>
+
+            </div>
+
+            <svg id="solution-particle-explorer"
+                viewBox="0 0 300 180"
+                class="particles-model explorer-model">
+            </svg>
+
+            <div class="particles-equation"
+                id="particle-equation">
+
+                NaCl(s) → Na⁺(aq) + Cl⁻(aq)
+
+            </div>
+
+            <div class="particles-grid">
+
+                <div class="particles-lavender particle-count">
+
+                    <p>Original Solute Units</p>
+
+                    <h2>3</h2>
+
+                </div>
+
+                <div class="particles-mint particle-count">
+
+                    <p>Dissolved Solute Particles</p>
+
+                    <h2 id="dissolved-particle-count">
+                        6
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div class="particles-reminder"
+                id="particle-explanation"
+                aria-live="polite">
+
+                Each formula unit of NaCl dissociates
+                into one sodium ion and one chloride ion.
+
+            </div>
+
+            <p class="particles-note">
+                Water is omitted to make the
+                dissolved particles easier to identify.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <section class="lesson-card" id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <div class="particles-example">
+
+            <p class="example-tag">WORKED EXAMPLE 01</p>
+
+            <h3>Calculating Ion Concentrations</h3>
+
+            <p>
+                What are the concentrations of calcium
+                and chloride ions in a 0.50 M solution
+                of CaCl₂, assuming complete dissociation?
+            </p>
+
+            <h3>Step 1: Write the Dissociation Equation</h3>
+
+            <div class="particles-equation">
+
+                CaCl₂(s) → Ca²⁺(aq) + 2Cl⁻(aq)
+
+            </div>
+
+            <h3>Step 2: Identify the Mole Ratios</h3>
+
+            <div class="particles-grid">
+
+                <div class="particles-mint particle-count">
+
+                    <h3>Ca²⁺</h3>
+
+                    <p>1 mole of calcium ions</p>
+
+                </div>
+
+                <div class="particles-lavender particle-count">
+
+                    <h3>Cl⁻</h3>
+
+                    <p>2 moles of chloride ions</p>
+
+                </div>
+
+            </div>
+
+            <h3>Step 3: Calculate Each Concentration</h3>
+
+            <div class="particles-grid">
+
+                <div class="particles-mint particle-count">
+
+                    <p>Calcium ions</p>
+
+                    <strong>1 × 0.50 M</strong>
+
+                    <h2>0.50 M</h2>
+
+                </div>
+
+                <div class="particles-lavender particle-count">
+
+                    <p>Chloride ions</p>
+
+                    <strong>2 × 0.50 M</strong>
+
+                    <h2>1.00 M</h2>
+
+                </div>
+
+            </div>
+
+            <div class="particles-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h3>[Ca²⁺] = 0.50 M</h3>
+
+                <h3>[Cl⁻] = 1.0 M</h3>
+
+            </div>
+
+        </div>
+
+        <div class="particles-example">
+
+            <p class="example-tag">WORKED EXAMPLE 02</p>
+
+            <h3>Interpreting a Particle Diagram</h3>
+
+            <p>
+                A solution contains three calcium ions
+                and six chloride ions. What is the
+                formula of the dissolved ionic compound?
+            </p>
+
+            <svg id="particle-example-model"
+                viewBox="0 0 300 180"
+                class="particles-model">
+            </svg>
+
+            <h3>Step 1: Determine the Ratio</h3>
+
+            <div class="particles-equation">
+
+                Ca²⁺ : Cl⁻ = 3 : 6
+
+            </div>
+
+            <h3>Step 2: Simplify the Ratio</h3>
+
+            <div class="particles-equation">
+
+                3 : 6 → 1 : 2
+
+            </div>
+
+            <div class="particles-final">
+
+                <p>FINAL ANSWER</p>
+
+                <h2>CaCl₂</h2>
+
+            </div>
+
+            <p>
+                One calcium ion has a charge of +2,
+                while two chloride ions have a combined
+                charge of −2.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Common Mistakes</h2>
+                <p>Milli's tips!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Ignoring ion ratios</h4>
+
+                <p>
+                    Each formula unit of CaCl₂ produces
+                    one Ca²⁺ ion and two Cl⁻ ions
+                    upon complete dissociation.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Reversing water molecule orientation</h4>
+
+                <p>
+                    Oxygen faces positive ions.
+                    Hydrogen faces negative ions.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Assuming all dissolved substances form ions</h4>
+
+                <p>
+                    Some substances, such as glucose,
+                    dissolve as intact molecules.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            REPRESENTATIONS OF SOLUTIONS
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/solution-particles-lab.js"></script>
+<script src="../questions/solution-particles-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>
