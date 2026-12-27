@@ -35,6 +35,134 @@
     <img src="assets/milli.svg" alt="Milli the Mole" class="mascot">
 </section>
 
+<section class="topic-search-card">
+
+    <label for="topic-search">
+        Find a chemistry topic
+    </label>
+
+    <div class="topic-search-bar">
+
+        <svg width="22" height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#806A92"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true">
+
+            <circle cx="10.5" cy="10.5" r="6.5"/>
+            <path d="M16 16 L21 21"/>
+
+        </svg>
+
+        <input
+            type="search"
+            id="topic-search"
+            placeholder="Search chemistry topics..."
+            autocomplete="off"
+        >
+
+    </div>
+
+    <div id="search-results" aria-live="polite"></div>
+
+</section>
+
+<style>
+
+.topic-search-card {
+    background: white;
+    border: 2px solid #E4D4F5;
+    border-radius: 22px;
+    padding: 22px;
+    margin-bottom: 30px;
+}
+
+.topic-search-card label {
+    display: block;
+    color: #59466C;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.topic-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F5EFFB;
+    border: 2px solid #E4D4F5;
+    border-radius: 14px;
+    padding: 14px;
+}
+
+.topic-search-bar:focus-within {
+    border-color: #B99DDC;
+}
+
+#topic-search {
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 16px;
+    color: #59466C;
+}
+
+#topic-search::placeholder {
+    color: #806A92;
+}
+
+#search-results {
+    display: grid;
+    gap: 10px;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+#search-results:not(:empty) {
+    margin-top: 14px;
+}
+
+.search-result {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #FAF6FD;
+    padding: 14px;
+    border-radius: 12px;
+    color: #59466C;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.search-result:hover {
+    background: #E4D4F5;
+}
+
+.search-topic-number {
+    background: #E4D4F5;
+    padding: 7px 12px;
+    border-radius: 9px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.search-arrow {
+    margin-left: auto;
+}
+
+.no-search-results {
+    color: #806A92;
+    text-align: center;
+    padding: 10px;
+}
+
+</style>
+
 <section class="learning-tools">
 
     <h2>Learning Tools</h2>
@@ -306,5 +434,6 @@
     <p>Version 1.0 · Beta</p>
 
 </footer>
+<script src="js/search.js" defer></script>
 </body>
 </html>
