@@ -1,0 +1,1119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Heat Transfer and Thermal Equilibrium | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/endothermic-exothermic.css">
+    <link rel="stylesheet" href="../css/thermal-equilibrium.css">
+</head>
+
+<body class="thermal-page"
+      data-world-link="../worlds/thermal.html"
+      data-world-name="Thermal Springs">
+
+<main class="lesson-page">
+
+    <a href="../worlds/thermal.html" class="back-link">
+        ← Back to Thermal Springs
+    </a>
+
+    <section class="unit-banner" style="background: transparent;">
+        <p>TOPIC 6.3</p>
+        <h1>Heat Transfer and Thermal Equilibrium</h1>
+        <p>Discover how heat moves and why objects eventually reach the same temperature.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARN -->
+
+    <section class="lesson-card thermal-intro" id="learn">
+
+        <h2>🌡️ Why Does Heat Move?</h2>
+
+        <p>
+            Imagine placing a cold spoon into a warm cup of water.
+            After a while, the spoon becomes warmer and the water
+            becomes slightly cooler.
+        </p>
+
+        <p>
+            This happens because energy is transferred from the
+            warmer water to the cooler spoon.
+        </p>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 340 175" role="img"
+                 aria-label="Heat moves from an object at 80 degrees Celsius to an object at 20 degrees Celsius">
+
+                <rect x="15" y="20" width="115" height="130"
+                      rx="18" fill="#FAD4E2"/>
+
+                <rect x="210" y="20" width="115" height="130"
+                      rx="18" fill="#DCE8FA"/>
+
+                <text x="72.5" y="48" class="equilibrium-label">
+                    Warmer object
+                </text>
+
+                <text x="267.5" y="48" class="equilibrium-label">
+                    Cooler object
+                </text>
+
+                <text x="72.5" y="85" class="equilibrium-temperature">
+                    80°C
+                </text>
+
+                <text x="267.5" y="85" class="equilibrium-temperature">
+                    20°C
+                </text>
+
+                <g fill="#C7758D">
+                    <circle cx="42" cy="110" r="5"/>
+                    <circle cx="70" cy="125" r="5"/>
+                    <circle cx="105" cy="105" r="5"/>
+                    <circle cx="100" cy="135" r="5"/>
+                </g>
+
+                <g fill="#6085B7">
+                    <circle cx="240" cy="110" r="5"/>
+                    <circle cx="267" cy="125" r="5"/>
+                    <circle cx="295" cy="105" r="5"/>
+                    <circle cx="295" cy="135" r="5"/>
+                </g>
+
+                <path d="M142 90 H198 M188 81 L198 90 L188 99"
+                      class="equilibrium-arrow"/>
+
+                <text x="170" y="75" class="equilibrium-label">
+                    Heat
+                </text>
+
+            </svg>
+
+        </div>
+
+        <div class="thermal-formula">
+            Heat flows spontaneously from higher temperature
+            to lower temperature.
+        </div>
+
+        <p>
+            Heat transfer occurs because of a difference in
+            temperature. The greater the temperature difference,
+            the faster heat may transfer under similar conditions.
+        </p>
+
+    </section>
+
+   
+<!-- HEAT VS TEMPERATURE -->
+
+<section class="lesson-card thermal-white">
+
+    <h2>Heat vs. Temperature</h2>
+
+    <p>
+        These two concepts are connected, but they
+        describe different things.
+    </p>
+
+    <!-- HEAT -->
+
+    <div class="equilibrium-concept concept-heat">
+
+        <h3>Heat (q)</h3>
+
+        <svg viewBox="0 0 340 150" role="img"
+             aria-label="Energy transfers from warmer particles to cooler particles">
+
+            <rect x="15" y="20" width="115" height="100"
+                  rx="14" fill="#FAD4E2"/>
+
+            <rect x="210" y="20" width="115" height="100"
+                  rx="14" fill="#DCE8FA"/>
+
+            <!-- Warmer particles -->
+
+            <g fill="#C7758D">
+                <circle cx="35" cy="42" r="6"/>
+                <circle cx="80" cy="40" r="6"/>
+                <circle cx="108" cy="65" r="6"/>
+                <circle cx="50" cy="82" r="6"/>
+                <circle cx="95" cy="100" r="6"/>
+                <circle cx="30" cy="105" r="6"/>
+            </g>
+
+            <!-- Cooler particles -->
+
+            <g fill="#6085B7">
+                <circle cx="230" cy="42" r="6"/>
+                <circle cx="275" cy="40" r="6"/>
+                <circle cx="303" cy="65" r="6"/>
+                <circle cx="245" cy="82" r="6"/>
+                <circle cx="290" cy="100" r="6"/>
+                <circle cx="225" cy="105" r="6"/>
+            </g>
+
+            <!-- Energy transfer arrows -->
+
+            <g class="equilibrium-arrow">
+
+                <path d="M142 55 H197
+                         M188 47 L197 55 L188 63"/>
+
+                <path d="M142 75 H197
+                         M188 67 L197 75 L188 83"/>
+
+            </g>
+
+            <text x="170" y="39"
+                  class="equilibrium-label">
+                Energy
+            </text>
+
+            <text x="72" y="139"
+                  class="equilibrium-label"
+                  style="fill: #AD526D;">
+                Warmer
+            </text>
+
+            <text x="267" y="139"
+                  class="equilibrium-label"
+                  style="fill: #476A9B;">
+                Cooler
+            </text>
+
+        </svg>
+
+        <p>
+            Heat is energy transferred from one object
+            to another because of a temperature difference.
+        </p>
+
+        <p>
+            When warmer and cooler objects interact,
+            energy can be transferred through interactions
+            between their particles.
+        </p>
+
+        <strong>Measured in joules (J)</strong>
+
+    </div>
+
+    <!-- TEMPERATURE -->
+
+    <div class="equilibrium-concept concept-temperature">
+
+        <h3>Temperature (T)</h3>
+
+        <svg viewBox="0 0 340 150" role="img"
+             aria-label="Particles at higher temperatures have greater average kinetic energy">
+
+            <rect x="15" y="10" width="145" height="105"
+                  rx="14" fill="#DCE8FA"/>
+
+            <rect x="180" y="10" width="145" height="105"
+                  rx="14" fill="#FAD4E2"/>
+
+            <!-- Lower temperature particles -->
+
+            <g fill="#6085B7">
+
+                <circle cx="35" cy="35" r="6"/>
+                <circle cx="100" cy="35" r="6"/>
+                <circle cx="65" cy="65" r="6"/>
+                <circle cx="125" cy="85" r="6"/>
+                <circle cx="35" cy="90" r="6"/>
+
+            </g>
+
+            <!-- Short motion arrows -->
+
+            <g stroke="#6085B7"
+               stroke-width="1.8"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               fill="none">
+
+                <path d="M45 35 H55
+                         M51 31 L55 35 L51 39"/>
+
+                <path d="M100 45 V55
+                         M96 51 L100 55 L104 51"/>
+
+                <path d="M55 65 H45
+                         M49 61 L45 65 L49 69"/>
+
+                <path d="M125 75 V65
+                         M121 69 L125 65 L129 69"/>
+
+                <path d="M45 90 H55
+                         M51 86 L55 90 L51 94"/>
+
+            </g>
+
+            <!-- Higher temperature particles -->
+
+            <g fill="#C7758D">
+
+                <circle cx="200" cy="35" r="6"/>
+                <circle cx="265" cy="35" r="6"/>
+                <circle cx="230" cy="65" r="6"/>
+                <circle cx="290" cy="85" r="6"/>
+                <circle cx="200" cy="90" r="6"/>
+
+            </g>
+
+            <!-- Longer motion arrows -->
+
+            <g stroke="#C7758D"
+               stroke-width="1.8"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               fill="none">
+
+                <path d="M210 35 H234
+                         M228 30 L234 35 L228 40"/>
+
+                <path d="M265 45 V69
+                         M260 63 L265 69 L270 63"/>
+
+                <path d="M220 65 H196
+                         M202 60 L196 65 L202 70"/>
+
+                <path d="M290 75 V51
+                         M285 57 L290 51 L295 57"/>
+
+                <path d="M210 90 H234
+                         M228 85 L234 90 L228 95"/>
+
+            </g>
+
+            <text x="87" y="135"
+                  class="equilibrium-label"
+                  style="fill: #476A9B;">
+                Lower average KE
+            </text>
+
+            <text x="252" y="135"
+                  class="equilibrium-label"
+                  style="fill: #AD526D;">
+                Higher average KE
+            </text>
+
+        </svg>
+
+        <p>
+            Temperature is a measure related to the
+            average kinetic energy of particles.
+        </p>
+
+        <p>
+            At higher temperatures, particles have
+            greater average kinetic energy. At lower
+            temperatures, they have less.
+        </p>
+
+        <strong>Measured in °C or K</strong>
+
+    </div>
+
+    <!-- REMEMBER -->
+
+    <div class="equilibrium-reminder">
+
+        <h3>Remember!</h3>
+
+        <p>
+            <strong>Heat</strong> describes energy
+            being transferred.
+        </p>
+
+        <p>
+            <strong>Temperature</strong> describes
+            the thermal state of an object.
+        </p>
+
+    </div>
+
+</section>
+
+
+    <!-- THERMAL EQUILIBRIUM -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>⚖️ What Is Thermal Equilibrium?</h2>
+
+        <p>
+            Heat continues to transfer until the objects
+            reach the same temperature.
+        </p>
+
+        <p>
+            This condition is called
+            <strong>thermal equilibrium.</strong>
+        </p>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 340 290" role="img"
+                 aria-label="Two objects with equal heat capacities reach a final temperature of 50 degrees Celsius">
+
+                <text x="170" y="20" class="equilibrium-label">
+                    Before heat transfer
+                </text>
+
+                <rect x="20" y="35" width="115" height="80"
+                      rx="15" fill="#FAD4E2"/>
+
+                <rect x="205" y="35" width="115" height="80"
+                      rx="15" fill="#DCE8FA"/>
+
+                <text x="77.5" y="83" class="equilibrium-temperature">
+                    80°C
+                </text>
+
+                <text x="262.5" y="83" class="equilibrium-temperature">
+                    20°C
+                </text>
+
+                <path d="M145 75 H195 M185 67 L195 75 L185 83"
+                      class="equilibrium-arrow"/>
+
+                <path d="M170 130 V160 M162 150 L170 160 L178 150"
+                      class="equilibrium-arrow"/>
+
+                <text x="170" y="185" class="equilibrium-label">
+                    At thermal equilibrium
+                </text>
+
+                <rect x="20" y="200" width="115" height="75"
+                      rx="15" fill="#E5D5FA"/>
+
+                <rect x="205" y="200" width="115" height="75"
+                      rx="15" fill="#E5D5FA"/>
+
+                <text x="77.5" y="245" class="equilibrium-temperature">
+                    50°C
+                </text>
+
+                <text x="262.5" y="245" class="equilibrium-temperature">
+                    50°C
+                </text>
+
+                <text x="170" y="245" class="equilibrium-temperature">
+                    =
+                </text>
+
+            </svg>
+
+        </div>
+
+        <div class="thermal-formula thermal-lavender">
+            T<sub>A</sub> = T<sub>B</sub>
+        </div>
+
+        <p>
+            At thermal equilibrium, particles still move
+            and interact. However, there is no net heat
+            transfer between the objects.
+        </p>
+
+        <p>
+            Objects at the same temperature do not necessarily
+            contain the same amount of internal energy.
+        </p>
+
+    </section>
+
+    <!-- CONSERVATION OF ENERGY -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>Where Does the Energy Go?</h2>
+
+        <p>
+            Energy is not created or destroyed during heat transfer.
+            In an insulated system containing two objects,
+            the energy lost by one object equals the energy
+            gained by the other.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-pink">
+                <h3>Warmer Object</h3>
+                <strong>−200 J</strong>
+                <p>Loses 200 J of energy</p>
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>Cooler Object</h3>
+                <strong>+200 J</strong>
+                <p>Gains 200 J of energy</p>
+            </div>
+
+        </div>
+
+        <div class="thermal-formula">
+            q<sub>hot</sub> + q<sub>cold</sub> = 0
+        </div>
+
+        <div class="thermal-formula">
+            q<sub>hot</sub> = −q<sub>cold</sub>
+        </div>
+
+        <p>
+            The signs tell us the direction of energy transfer.
+            A negative q means energy leaves the object,
+            while a positive q means energy enters it.
+        </p>
+
+    </section>
+
+    <!-- FINAL TEMPERATURE -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Is the Final Temperature Always the Average?</h2>
+
+        <p>
+            Not always! The final temperature depends on how
+            much energy each object needs to change its temperature.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-lavender">
+
+                <h3>Equal Heat Capacities</h3>
+
+                <p>80°C and 20°C</p>
+
+                <div class="thermal-formula">
+                    T<sub>f</sub> = 50°C
+                </div>
+
+                <p>
+                    Both objects experience temperature changes
+                    of equal size.
+                </p>
+
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>Different Heat Capacities</h3>
+
+                <p>80°C and 20°C</p>
+
+                <div class="thermal-formula">
+                    T<sub>f</sub> may not be 50°C
+                </div>
+
+                <p>
+                    One object may need more energy than the
+                    other to change its temperature.
+                </p>
+
+            </div>
+
+        </div>
+
+        <p>
+            The final temperature is the average only when the
+            objects have equal, constant heat capacities, exchange
+            heat only with each other, and undergo no phase changes
+            or reactions.
+        </p>
+
+        <p>
+            We'll learn how to calculate heat capacity and
+            more complex final temperatures in Topic 6.4!
+        </p>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card thermal-lab" id="lab">
+
+        <h2>🧪 Thermal Equilibrium Explorer</h2>
+
+        <p>
+            Change the starting temperatures of two objects
+            and explore how heat moves between them.
+        </p>
+
+        <div class="thermal-panel">
+
+            <svg id="equilibrium-diagram" viewBox="0 0 340 200">
+
+                <rect x="10" y="10" width="320" height="180"
+                      rx="18" fill="#F8F4FC" stroke="#BBA0DD"
+                      stroke-dasharray="5 4"/>
+
+                <text x="170" y="30" class="equilibrium-label">
+                    Insulated system
+                </text>
+
+                <rect id="equilibrium-object-a"
+                      x="25" y="50" width="100" height="110"
+                      rx="15" fill="#FAD4E2"/>
+
+                <rect id="equilibrium-object-b"
+                      x="215" y="50" width="100" height="110"
+                      rx="15" fill="#DCE8FA"/>
+
+                <text x="75" y="73" class="equilibrium-label">
+                    Object A
+                </text>
+
+                <text x="265" y="73" class="equilibrium-label">
+                    Object B
+                </text>
+
+                <!-- Thermometer A -->
+
+                <rect x="68" y="85" width="14" height="40"
+                      rx="7" fill="white" stroke="#806A92"/>
+
+                <rect id="equilibrium-mercury-a"
+                      x="72" y="95.4" width="6" height="29.6"
+                      rx="3" fill="#C7758D"/>
+
+                <circle id="equilibrium-bulb-a"
+                        cx="75" cy="125" r="8" fill="#C7758D"/>
+
+                <!-- Thermometer B -->
+
+                <rect x="258" y="85" width="14" height="40"
+                      rx="7" fill="white" stroke="#806A92"/>
+
+                <rect id="equilibrium-mercury-b"
+                      x="262" y="114.6" width="6" height="10.4"
+                      rx="3" fill="#6085B7"/>
+
+                <circle id="equilibrium-bulb-b"
+                        cx="265" cy="125" r="8" fill="#6085B7"/>
+
+                <text id="equilibrium-svg-a"
+                      x="75" y="148"
+                      class="equilibrium-svg-value">
+                    80°C
+                </text>
+
+                <text id="equilibrium-svg-b"
+                      x="265" y="148"
+                      class="equilibrium-svg-value">
+                    20°C
+                </text>
+
+                <g id="equilibrium-heat-group">
+
+                    <path id="equilibrium-heat-arrow"
+                          d="M138 105 H202
+                             M193 97 L202 105 L193 113"
+                          class="equilibrium-arrow"/>
+
+                    <text x="170" y="90"
+                          class="equilibrium-label">
+                        Heat
+                    </text>
+
+                </g>
+
+                <text id="equilibrium-equal"
+                      x="170" y="112"
+                      class="equilibrium-temperature"
+                      style="display: none;">
+                    =
+                </text>
+
+            </svg>
+
+            <div class="equilibrium-control">
+
+                <label for="equilibrium-slider-a">
+                    Object A starting temperature
+                    <span id="equilibrium-start-a">80°C</span>
+                </label>
+
+                <input type="range"
+                       id="equilibrium-slider-a"
+                       class="equilibrium-slider"
+                       min="0" max="100" step="5" value="80">
+
+            </div>
+
+            <div class="equilibrium-control">
+
+                <label for="equilibrium-slider-b">
+                    Object B starting temperature
+                    <span id="equilibrium-start-b">20°C</span>
+                </label>
+
+                <input type="range"
+                       id="equilibrium-slider-b"
+                       class="equilibrium-slider"
+                       min="0" max="100" step="5" value="20">
+
+            </div>
+
+            <div class="equilibrium-control">
+
+                <label for="equilibrium-progress">
+                    Heat transfer progress
+                    <span id="equilibrium-progress-value">0%</span>
+                </label>
+
+                <input type="range"
+                       id="equilibrium-progress"
+                       class="equilibrium-slider"
+                       min="0" max="100" step="10" value="0">
+
+            </div>
+
+            <div class="thermal-grid">
+
+                <div class="thermal-mini thermal-pink"
+                     id="equilibrium-result-a">
+
+                    <p>Object A</p>
+                    <h2 id="equilibrium-current-a">80°C</h2>
+
+                </div>
+
+                <div class="thermal-mini thermal-blue"
+                     id="equilibrium-result-b">
+
+                    <p>Object B</p>
+                    <h2 id="equilibrium-current-b">20°C</h2>
+
+                </div>
+
+            </div>
+
+            <div class="thermal-mini thermal-lavender">
+
+                <p>Final Equilibrium Temperature</p>
+
+                <h2 id="equilibrium-final">50°C</h2>
+
+                <div class="thermal-formula"
+                     id="equilibrium-calculation">
+
+                    T = (80 + 20) ÷ 2 = 50°C
+
+                </div>
+
+            </div>
+
+            <p id="equilibrium-explanation"
+               class="equilibrium-explanation"
+               aria-live="polite">
+
+                Heat flows from Object A to Object B.
+
+            </p>
+
+            <div class="equilibrium-buttons">
+
+                <button id="equilibrium-transfer">
+                    Transfer Heat
+                </button>
+
+                <button id="equilibrium-reset">
+                    Reset Lab
+                </button>
+
+            </div>
+
+            <p class="equilibrium-note">
+                This model assumes equal, constant heat capacities,
+                no phase changes, and no heat exchange with the
+                surroundings. Progress represents the fraction of
+                heat transferred, not elapsed time.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <section id="examples">
+
+        <h2>📝 Worked Examples</h2>
+
+        <!-- Example 1 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 1</span>
+
+            <h2>Direction of Heat Transfer</h2>
+
+            <p class="example-description">
+                A metal object at 75°C is placed in contact
+                with an object at 25°C. Which direction
+                will heat flow?
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-pink">
+                    <p>Object A</p>
+                    <h3>75°C</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Object B</p>
+                    <h3>25°C</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Compare the temperatures</h3>
+                </div>
+
+                <p>
+                    Object A has a higher temperature than Object B.
+                </p>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Determine the direction</h3>
+                </div>
+
+                <p>
+                    Heat flows from the warmer object
+                    to the cooler object.
+                </p>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>Object A → Object B</h2>
+            </div>
+
+        </div>
+
+        <!-- Example 2 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 2</span>
+
+            <h2>Conservation of Energy</h2>
+
+            <p class="example-description">
+                A warm object loses 450 J of energy to a cooler
+                object in an insulated system. How much energy
+                does the cooler object gain?
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-pink">
+                    <p>Warm object</p>
+                    <h3>−450 J</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Cool object</p>
+                    <h3>?</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Use conservation of energy</h3>
+                </div>
+
+                <div class="example-math-box">
+                    q<sub>hot</sub> + q<sub>cold</sub> = 0
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Substitute and solve</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>−450 + q<sub>cold</sub> = 0</p>
+                    <p>q<sub>cold</sub> = +450 J</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>+450 J</h2>
+            </div>
+
+        </div>
+
+        <!-- Example 3 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 3</span>
+
+            <h2>Finding the Final Temperature</h2>
+
+            <p class="example-description">
+                Two objects with equal, constant heat capacities
+                have temperatures of 90°C and 30°C.
+                They exchange heat only with each other and
+                undergo no phase changes. What is their final temperature?
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-pink">
+                    <p>Object A</p>
+                    <h3>90°C</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Object B</p>
+                    <h3>30°C</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Choose the correct equation</h3>
+                </div>
+
+                <p>
+                    The objects have equal heat capacities,
+                    so we can find the average temperature.
+                </p>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+
+                        <span>T<sub>f</sub> =</span>
+
+                        <div class="composition-fraction">
+                            <span>T<sub>A</sub> + T<sub>B</sub></span>
+                            <span>2</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Substitute the temperatures</h3>
+                </div>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+
+                        <span>T<sub>f</sub> =</span>
+
+                        <div class="composition-fraction">
+                            <span>90 + 30</span>
+                            <span>2</span>
+                        </div>
+
+                        <span>= 60°C</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>60°C</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S COMMON MISTAKES -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Thinking heat and temperature are the same</h4>
+                <p>
+                    Heat is energy transferred because of a
+                    temperature difference. Temperature is related
+                    to average particle kinetic energy.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Reversing the direction of heat transfer</h4>
+                <p>
+                    Heat flows spontaneously from higher
+                    temperature to lower temperature.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Thinking particles stop moving at equilibrium</h4>
+                <p>
+                    Particles continue moving. There is simply
+                    no net heat transfer between the objects.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">4</span>
+
+            <div>
+                <h4>Always averaging the temperatures</h4>
+                <p>
+                    The simple average only works under specific
+                    conditions, including equal heat capacities.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            HEAT TRANSFER AND THERMAL EQUILIBRIUM
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/thermal-equilibrium-lab.js"></script>
+<script src="../questions/thermal-equilibrium-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

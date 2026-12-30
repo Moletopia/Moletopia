@@ -1,0 +1,1559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hess's Law | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/endothermic-exothermic.css">
+    <link rel="stylesheet" href="../css/reaction-enthalpy.css">
+    <link rel="stylesheet" href="../css/hess-law.css">
+</head>
+
+<body class="thermal-page"
+      data-world-link="../worlds/thermal.html"
+      data-world-name="Thermal Springs">
+
+<main class="lesson-page">
+
+    <a href="../worlds/thermal.html" class="back-link">
+        ← Back to Thermal Springs
+    </a>
+
+    <section class="unit-banner">
+        <p>THERMAL SPRINGS · TOPIC 6.9</p>
+        <h1>Hess's Law</h1>
+        <p>Different paths, same energy change.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- INTRODUCTION -->
+
+    <section class="lesson-card thermal-white" id="learn">
+
+        <h2>Different Paths, Same Destination</h2>
+
+        <p>
+            Imagine walking up a hill. You could take a
+            direct path or follow a longer, winding trail.
+        </p>
+
+        <div class="hess-visual">
+
+            <svg viewBox="0 0 340 235"
+                 role="img"
+                 aria-label="Two paths leading to the same height">
+
+                <rect width="340" height="235"
+                      rx="16" fill="#F8F4FC"/>
+
+                <circle cx="65" cy="43" r="20"
+                        fill="#FFE8B5"/>
+
+                <!-- Clouds -->
+
+                <g fill="#FFFFFF">
+
+                    <ellipse cx="140" cy="37" rx="22" ry="10"/>
+                    <ellipse cx="126" cy="43" rx="20" ry="9"/>
+                    <ellipse cx="155" cy="44" rx="22" ry="9"/>
+
+                </g>
+
+                <!-- Hill -->
+
+                <path d="M0 188
+                         Q45 170 80 180
+                         Q130 130 170 140
+                         Q230 45 275 57
+                         Q310 90 340 130
+                         V235H0Z"
+                      fill="#D8EEDB"/>
+
+                <path d="M0 205
+                         Q80 190 130 210
+                         T340 195
+                         V235H0Z"
+                      fill="#C7E2CE"/>
+
+                <!-- Direct path -->
+
+                <path d="M42 183L271 65"
+                      stroke="#9673C7"
+                      stroke-width="3.5"
+                      stroke-linecap="round"
+                      stroke-dasharray="7 5"
+                      fill="none"/>
+
+                <!-- Winding path -->
+
+                <path d="M42 183
+                         Q120 200 139 159
+                         T213 128
+                         Q285 123 271 65"
+                      stroke="#6085B7"
+                      stroke-width="3.5"
+                      stroke-linecap="round"
+                      fill="none"/>
+
+                <!-- Start and finish -->
+
+                <circle cx="42" cy="183" r="6"
+                        fill="#59466C"
+                        stroke="white"
+                        stroke-width="2"/>
+
+                <circle cx="271" cy="65" r="6"
+                        fill="#59466C"
+                        stroke="white"
+                        stroke-width="2"/>
+
+                <text x="42" y="168"
+                      class="hess-svg-label">Start</text>
+
+                <text x="271" y="47"
+                      class="hess-svg-label">Finish</text>
+
+                <!-- Height difference -->
+
+                <path d="M310 65V183
+                         M305 65H315
+                         M305 183H315"
+                      stroke="#59466C"
+                      stroke-width="1.5"
+                      fill="none"/>
+
+                <text transform="translate(327 124) rotate(-90)"
+                      class="hess-svg-small">
+                    Same height change
+                </text>
+
+            </svg>
+
+            <div class="hess-legend">
+
+                <span>
+                    <i class="hess-purple-dot"></i>
+                    Direct path
+                </span>
+
+                <span>
+                    <i class="hess-blue-dot"></i>
+                    Longer path
+                </span>
+
+            </div>
+
+        </div>
+
+        <p>
+            No matter which path you take, your change
+            in height is the same.
+        </p>
+
+        <p>
+            Enthalpy works similarly. The overall enthalpy
+            change depends on where a reaction starts and
+            ends, not the path it takes.
+        </p>
+
+    </section>
+
+    <!-- HESS'S LAW -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>What Is Hess's Law?</h2>
+
+        <p>
+            Sometimes, the enthalpy change of a reaction
+            is difficult to measure directly.
+        </p>
+
+        <p>
+            Instead, we can combine other reactions with
+            known enthalpy changes to find the answer.
+        </p>
+
+        <div class="hess-visual">
+
+            <svg viewBox="0 0 340 200"
+                 role="img"
+                 aria-label="Direct and indirect reaction pathways">
+
+                <!-- States -->
+
+                <rect x="12" y="12"
+                      width="78" height="48"
+                      rx="12" fill="#DCE8FA"/>
+
+                <rect x="12" y="130"
+                      width="78" height="48"
+                      rx="12" fill="#FAD4E2"/>
+
+                <rect x="250" y="130"
+                      width="78" height="48"
+                      rx="12" fill="#E5D5FA"/>
+
+                <g class="hess-state-label">
+
+                    <text x="51" y="43">A</text>
+
+                    <text x="51" y="161">B</text>
+
+                    <text x="289" y="161">C</text>
+
+                </g>
+
+                <!-- Indirect path -->
+
+                <g class="hess-arrow">
+
+                    <path d="M51 67V121
+                             M45 114L51 121L57 114"/>
+
+                    <path d="M99 154H241
+                             M234 148L241 154L234 160"/>
+
+                </g>
+
+                <!-- Direct path -->
+
+                <path d="M99 40L242 123"
+                      class="hess-direct-arrow"/>
+
+                <path d="M232 123L242 123L237 114"
+                      class="hess-arrow"/>
+
+                <g class="hess-svg-small">
+
+                    <text x="78" y="98">ΔH₁</text>
+
+                    <text x="170" y="143">ΔH₂</text>
+
+                    <text x="205" y="65">ΔHtotal</text>
+
+                </g>
+
+            </svg>
+
+            <div class="hess-formula">
+
+                ΔH<sub>total</sub> =
+                ΔH<sub>1</sub> +
+                ΔH<sub>2</sub>
+
+            </div>
+
+        </div>
+
+        <p>
+            <strong>Hess's Law</strong> states that the
+            enthalpy change of an overall reaction equals
+            the sum of the enthalpy changes of the reactions
+            that combine to produce it.
+        </p>
+
+        <div class="enthalpy-note">
+
+            <strong>Why does this work?</strong>
+
+            Enthalpy is a state function. Its change depends
+            only on the initial and final states, not the
+            pathway between them.
+
+        </div>
+
+        <details class="enthalpy-quick-check">
+
+            <summary>
+                Quick Check: Does taking more reaction steps
+                change the overall ΔH?
+            </summary>
+
+            <p>
+                No. As long as the initial and final states
+                are identical, the overall enthalpy change
+                remains the same.
+            </p>
+
+        </details>
+
+    </section>
+
+    <!-- THREE RULES -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>The Three Rules of Hess's Law</h2>
+
+        <p>
+            To combine reactions, we sometimes need to
+            reverse them or change their coefficients.
+            Each change also affects ΔH.
+        </p>
+
+        <!-- RULE 1 -->
+
+        <div class="hess-rule hess-soft-lavender">
+
+            <span class="hess-rule-tag">RULE 01</span>
+
+            <h3>Reverse the Reaction</h3>
+
+            <p>
+                When you reverse a reaction,
+                change the sign of ΔH.
+            </p>
+
+            <div class="hess-reaction-card">
+
+                <div class="hess-equation">A → B</div>
+
+                <strong class="hess-negative">
+                    ΔH = −100 kJ
+                </strong>
+
+            </div>
+
+            <div class="hess-transform">
+
+                <svg viewBox="0 0 40 40">
+
+                    <path d="M13 31V9
+                             M7 15L13 9L19 15
+                             M27 9V31
+                             M21 25L27 31L33 25"
+                          class="hess-arrow"/>
+
+                </svg>
+
+                <span>Reverse</span>
+
+            </div>
+
+            <div class="hess-reaction-card">
+
+                <div class="hess-equation">B → A</div>
+
+                <strong class="hess-positive">
+                    ΔH = +100 kJ
+                </strong>
+
+            </div>
+
+            <p>
+                If the forward reaction releases energy,
+                the reverse reaction absorbs the same amount.
+            </p>
+
+        </div>
+
+        <!-- RULE 2 -->
+
+        <div class="hess-rule hess-soft-blue">
+
+            <span class="hess-rule-tag">RULE 02</span>
+
+            <h3>Multiply or Divide the Reaction</h3>
+
+            <p>
+                Whatever factor you multiply the entire
+                equation by, multiply ΔH by the same factor.
+            </p>
+
+            <div class="hess-reaction-card">
+
+                <div class="hess-equation">A → B</div>
+
+                <strong>ΔH = −100 kJ</strong>
+
+            </div>
+
+            <div class="hess-transform">
+
+                <span class="hess-multiplier">× 2</span>
+
+            </div>
+
+            <div class="hess-reaction-card">
+
+                <div class="hess-equation">2A → 2B</div>
+
+                <strong>ΔH = −200 kJ</strong>
+
+            </div>
+
+            <p>
+                Twice the amount of reaction means twice
+                the enthalpy change. Dividing an equation
+                by two also divides ΔH by two.
+            </p>
+
+        </div>
+
+        <!-- RULE 3 -->
+
+        <div class="hess-rule hess-soft-pink">
+
+            <span class="hess-rule-tag">RULE 03</span>
+
+            <h3>Add the Reactions</h3>
+
+            <p>
+                Add the equations together and cancel
+                identical substances on opposite sides.
+            </p>
+
+            <div class="hess-reaction-card">
+
+                <div class="hess-addition-row">
+
+                    <strong>A → <del>B</del></strong>
+
+                    <span>−100 kJ</span>
+
+                </div>
+
+                <div class="hess-addition-row">
+
+                    <strong><del>B</del> → C</strong>
+
+                    <span>+40 kJ</span>
+
+                </div>
+
+                <div class="hess-addition-total">
+
+                    <strong>A → C</strong>
+
+                    <strong>−60 kJ</strong>
+
+                </div>
+
+            </div>
+
+            <p>
+                B cancels because it is produced in one
+                reaction and consumed in another.
+            </p>
+
+        </div>
+
+        <div class="enthalpy-note">
+
+            <strong>Remember:</strong>
+
+            Only identical substances in the same physical
+            state can cancel. If their coefficients are
+            different, subtract the smaller amount from
+            the larger amount.
+
+        </div>
+
+    </section>
+
+    <!-- SOLVING METHOD -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>How to Solve a Hess's Law Problem</h2>
+
+        <div class="hess-method">
+
+            <div class="hess-method-step">
+
+                <span>1</span>
+
+                <div>
+                    <h3>Look at the target reaction</h3>
+                    <p>
+                        Identify the reactants, products,
+                        and their coefficients.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="hess-method-step">
+
+                <span>2</span>
+
+                <div>
+                    <h3>Adjust the given reactions</h3>
+                    <p>
+                        Reverse or scale equations so
+                        they match the target.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="hess-method-step">
+
+                <span>3</span>
+
+                <div>
+                    <h3>Add and cancel</h3>
+                    <p>
+                        Combine the reactions and cancel
+                        identical substances on opposite sides.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="hess-method-step">
+
+                <span>4</span>
+
+                <div>
+                    <h3>Check the final equation</h3>
+                    <p>
+                        Make sure it matches the target
+                        reaction exactly.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="hess-method-step">
+
+                <span>5</span>
+
+                <div>
+                    <h3>Add the adjusted ΔH values</h3>
+                    <p>
+                        Their sum is the enthalpy change
+                        of the target reaction.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <h3>Connecting What We've Learned</h3>
+
+        <p>
+            The formation enthalpy equation from Topic 6.8
+            is an application of Hess's Law.
+        </p>
+
+        <div class="hess-formula">
+
+            ΔH°<sub>rxn</sub> =
+            ΣnΔH°<sub>f</sub>(products)
+            − ΣnΔH°<sub>f</sub>(reactants)
+
+        </div>
+
+        <p>
+            Both methods work because enthalpy changes
+            depend only on the initial and final states.
+        </p>
+
+    </section>
+
+<!-- READING CHEMICAL EQUATIONS -->
+
+<section class="lesson-card thermal-white">
+
+    <h2>Reading Chemical Equations</h2>
+
+    <p>
+        Before solving a Hess's Law problem, let's
+        understand what the symbols in each equation mean.
+    </p>
+
+    <div class="hess-notation-grid">
+
+        <div class="hess-notation-item">
+            <span style="background: #E5D5FA;">(s)</span>
+            <div>
+                <strong>Solid</strong>
+                <p>Example: C(s)</p>
+            </div>
+        </div>
+
+        <div class="hess-notation-item">
+            <span style="background: #DCE8FA;">(l)</span>
+            <div>
+                <strong>Liquid</strong>
+                <p>Example: H₂O(l)</p>
+            </div>
+        </div>
+
+        <div class="hess-notation-item">
+            <span style="background: #FAD4E2;">(g)</span>
+            <div>
+                <strong>Gas</strong>
+                <p>Example: O₂(g)</p>
+            </div>
+        </div>
+
+        <div class="hess-notation-item">
+            <span style="background: #D8EEDB;">(aq)</span>
+            <div>
+                <strong>Aqueous</strong>
+                <p>Dissolved in water</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="hess-rule hess-soft-lavender">
+
+        <h3>What does C(s, graphite) mean?</h3>
+
+        <div class="hess-reaction-card">
+
+            <div class="hess-equation">
+                <span style="color: #476A9B;">C</span><span
+                style="color: #AD526D;">(s,</span>
+                <span style="color: #806A92;">graphite)</span>
+            </div>
+
+            <div class="hess-notation-key">
+
+                <p>
+                    <strong style="color: #476A9B;">C</strong>
+                    = Carbon
+                </p>
+
+                <p>
+                    <strong style="color: #AD526D;">s</strong>
+                    = Solid
+                </p>
+
+                <p>
+                    <strong style="color: #806A92;">graphite</strong>
+                    = The specific form of carbon
+                </p>
+
+            </div>
+
+        </div>
+
+        <p>
+            Graphite is a form of carbon found in pencil
+            cores. Diamond is also made of carbon, but
+            its atoms are arranged differently.
+        </p>
+
+        <p>
+            Graphite is carbon's standard reference form
+            at 25°C and standard pressure, so its standard
+            enthalpy of formation is zero.
+        </p>
+
+    </div>
+
+    <div class="hess-rule hess-soft-blue">
+
+        <h3>What does ½O₂ mean?</h3>
+
+        <div class="hess-reaction-card">
+
+            <div class="hess-equation">½O₂(g)</div>
+
+            <svg viewBox="0 0 300 110"
+                 role="img"
+                 aria-label="Comparing one mole and half a mole of oxygen molecules">
+
+                <rect x="10" y="5"
+                      width="135" height="100"
+                      rx="12" fill="#F0F5FC"/>
+
+                <rect x="155" y="5"
+                      width="135" height="100"
+                      rx="12" fill="#F0F5FC"/>
+
+                <!-- One mole: four representative molecules -->
+
+                <g fill="#FAD4E2"
+                   stroke="#AD526D"
+                   stroke-width="1.2">
+
+                    <circle cx="43" cy="28" r="9"/>
+                    <circle cx="57" cy="28" r="9"/>
+
+                    <circle cx="98" cy="28" r="9"/>
+                    <circle cx="112" cy="28" r="9"/>
+
+                    <circle cx="43" cy="58" r="9"/>
+                    <circle cx="57" cy="58" r="9"/>
+
+                    <circle cx="98" cy="58" r="9"/>
+                    <circle cx="112" cy="58" r="9"/>
+
+                    <!-- Half a mole: two representative molecules -->
+
+                    <circle cx="188" cy="43" r="9"/>
+                    <circle cx="202" cy="43" r="9"/>
+
+                    <circle cx="243" cy="43" r="9"/>
+                    <circle cx="257" cy="43" r="9"/>
+
+                </g>
+
+                <text x="77.5" y="91"
+                      class="hess-svg-label">
+                    1 mol O₂
+                </text>
+
+                <text x="222.5" y="91"
+                      class="hess-svg-label">
+                    ½ mol O₂
+                </text>
+
+            </svg>
+
+            <p class="hess-small-note">
+                Each pair of circles represents an oxygen
+                molecule. The diagram shows relative amounts,
+                not the actual number of molecules.
+            </p>
+
+        </div>
+
+        <p>
+            The coefficient ½ means half a mole of oxygen
+            molecules. It does not mean cutting an individual
+            oxygen molecule in half.
+        </p>
+
+        <p>
+            Fractional coefficients are allowed in
+            thermochemical equations.
+        </p>
+
+    </div>
+
+    <h3>Putting It All Together</h3>
+
+    <div class="hess-formula">
+        C(s, graphite) + ½O₂(g) → CO(g)
+    </div>
+
+    <p>
+        One mole of solid carbon reacts with half a mole
+        of oxygen gas to produce one mole of carbon
+        monoxide gas.
+    </p>
+
+    <div class="enthalpy-note">
+
+        <strong>Remember:</strong>
+
+        Physical states matter in Hess's Law.
+        H₂O(l) and H₂O(g) cannot cancel because they
+        represent different physical states.
+
+    </div>
+
+</section>
+
+<!-- INTERACTIVE LAB -->
+
+<section class="lesson-card thermal-lab" id="lab">
+
+    <h2>Hess's Law Puzzle</h2>
+
+    <p>
+        Learn how to combine reactions, then try
+        solving a puzzle on your own.
+    </p>
+
+    <div class="thermal-panel">
+
+        <!-- MODE SELECTION -->
+
+        <div class="hess-mode-buttons">
+
+            <button id="hess-guided-mode"
+                    class="hess-mode active"
+                    aria-pressed="true">
+                Guided Mode
+            </button>
+
+            <button id="hess-independent-mode"
+                    class="hess-mode"
+                    aria-pressed="false">
+                Independent Mode
+            </button>
+
+        </div>
+
+        <!-- GUIDED MODE -->
+
+        <div id="hess-guided-panel">
+
+            <div class="hess-guide-progress">
+
+                <span id="hess-guide-counter">
+                    Step 1 of 5
+                </span>
+
+                <div class="hess-guide-track">
+
+                    <div id="hess-guide-fill"></div>
+
+                </div>
+
+            </div>
+
+            <h3 id="hess-guide-title"></h3>
+
+            <div class="hess-target">
+
+                <p>TARGET REACTION</p>
+
+                <strong>
+                    CO(g) + ½O₂(g) → CO₂(g)
+                </strong>
+
+            </div>
+
+            <div class="hess-puzzle-card hess-soft-blue">
+
+                <p>REACTION 1</p>
+
+                <div class="hess-puzzle-equation">
+
+                    <div id="hess-guide-reaction-one"
+                         class="hess-adjusted-equation">
+                    </div>
+
+                    <strong id="hess-guide-energy-one">
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <div class="hess-puzzle-card hess-soft-pink">
+
+                <p>REACTION 2</p>
+
+                <div class="hess-puzzle-equation">
+
+                    <div id="hess-guide-reaction-two"
+                         class="hess-adjusted-equation">
+                    </div>
+
+                    <strong>ΔH° = −393.5 kJ</strong>
+
+                </div>
+
+            </div>
+
+            <div class="hess-guide-explanation">
+
+                <h3 id="hess-guide-heading"></h3>
+
+                <p id="hess-guide-text"></p>
+
+            </div>
+
+            <div class="hess-net-card"
+                 id="hess-guide-net"
+                 hidden>
+
+                <p>COMBINED EQUATION</p>
+
+                <div id="hess-guide-net-equation"></div>
+
+            </div>
+
+            <div class="hess-result"
+                 id="hess-guide-result"
+                 hidden>
+
+                <p>FINAL ENTHALPY CHANGE</p>
+
+                <div>ΔH° = +110.5 − 393.5</div>
+
+                <h2>−283.0 kJ</h2>
+
+                <p class="hess-guide-result-note">
+                    Exothermic reaction
+                </p>
+
+            </div>
+
+            <div class="hess-actions">
+
+                <button id="hess-guide-next">
+                    Reverse Reaction 1
+                </button>
+
+                <button id="hess-guide-reset">
+                    Start Over
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- INDEPENDENT MODE -->
+
+        <div id="hess-independent-panel" hidden>
+
+            <p class="hess-small-note">
+                Now try solving a reaction on your own.
+                Reverse and scale the given equations
+                until they match the target.
+            </p>
+
+            <div class="hess-control">
+
+                <label for="hess-puzzle-select">
+                    Choose a puzzle
+                </label>
+
+                <select id="hess-puzzle-select">
+
+                    <option value="0">
+                        Puzzle 1 — Reverse
+                    </option>
+
+                    <option value="1">
+                        Puzzle 2 — Scale
+                    </option>
+
+                    <option value="2">
+                        Puzzle 3 — Combine
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="hess-target">
+
+                <p>TARGET REACTION</p>
+
+                <div id="hess-target-equation"></div>
+
+            </div>
+
+            <div id="hess-reaction-cards"></div>
+
+            <div class="hess-combined">
+
+                <h3>Combining the Reactions</h3>
+
+                <p class="hess-small-note">
+                    Crossed-out amounts cancel from
+                    opposite sides.
+                </p>
+
+                <div id="hess-cancellation"></div>
+
+                <div class="hess-net-card">
+
+                    <p>YOUR COMBINED EQUATION</p>
+
+                    <div id="hess-net-equation"></div>
+
+                </div>
+
+            </div>
+
+            <div class="hess-result">
+
+                <p>COMBINED ENTHALPY CHANGE</p>
+
+                <div id="hess-enthalpy-calculation"></div>
+
+                <h2 id="hess-total"></h2>
+
+            </div>
+
+            <div id="hess-feedback"
+                 aria-live="polite"
+                 hidden>
+            </div>
+
+            <div class="hess-actions">
+
+                <button id="hess-check">
+                    Check Reaction
+                </button>
+
+                <button id="hess-hint">
+                    Show Hint
+                </button>
+
+                <button id="hess-reset">
+                    Reset Puzzle
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- WORKED EXAMPLE 01 -->
+
+    <section class="pastel-example" id="examples">
+
+        <span class="example-tag">WORKED EXAMPLE 01</span>
+
+        <h2>Reversing a Reaction</h2>
+
+        <p class="example-description">
+            The condensation of water has an enthalpy
+            change of −40.7 kJ/mol at its normal boiling
+            point. Find the enthalpy change of vaporization
+            under the same conditions.
+        </p>
+
+        <div class="hess-example-equation">
+
+            H₂O(g) → H₂O(l)
+
+            <p>ΔH = −40.7 kJ</p>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    1
+                </span>
+
+                <h3>Reverse the equation</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>H₂O(l) → H₂O(g)</p>
+
+                <p>ΔH = −(−40.7)</p>
+
+            </div>
+
+        </div>
+
+        <div class="hess-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>ΔH = +40.7 kJ</h2>
+
+        </div>
+
+        <p>
+            Vaporization absorbs the same amount of energy
+            that condensation releases.
+        </p>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 02 -->
+
+    <section class="pastel-example">
+
+        <span class="example-tag">WORKED EXAMPLE 02</span>
+
+        <h2>Scaling a Reaction</h2>
+
+        <p class="example-description">
+            The following reaction produces two moles
+            of ammonia. Find ΔH° when one mole forms.
+        </p>
+
+        <div class="hess-example-equation">
+
+            N₂(g) + 3H₂(g) → 2NH₃(g)
+
+            <p>ΔH° = −92.2 kJ</p>
+
+        </div>
+
+        <div class="example-stage example-blue">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-blue">
+                    1
+                </span>
+
+                <h3>Divide the entire equation by two</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>½N₂(g) + ³⁄₂H₂(g) → NH₃(g)</p>
+
+                <p>ΔH° = −92.2 ÷ 2</p>
+
+            </div>
+
+        </div>
+
+        <div class="hess-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>ΔH° = −46.1 kJ</h2>
+
+        </div>
+
+        <p>
+            Producing half as much ammonia releases
+            half as much energy.
+        </p>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 03 -->
+
+    <section class="pastel-example">
+
+        <span class="example-tag">WORKED EXAMPLE 03</span>
+
+        <h2>Combining Two Reactions</h2>
+
+        <p class="example-description">
+            Use the given reactions to calculate
+            the enthalpy change of the target reaction.
+        </p>
+
+        <div class="hess-target">
+
+            <p>TARGET REACTION</p>
+
+            <strong>
+                C(s, graphite) + O₂(g) → CO₂(g)
+            </strong>
+
+        </div>
+
+        <div class="hess-example-equation">
+
+            C(s, graphite) + ½O₂(g) → CO(g)
+
+            <p>ΔH₁° = −110.5 kJ</p>
+
+        </div>
+
+        <div class="hess-example-equation">
+
+            CO(g) + ½O₂(g) → CO₂(g)
+
+            <p>ΔH₂° = −283.0 kJ</p>
+
+        </div>
+
+        <div class="example-stage example-pink">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-pink">
+                    1
+                </span>
+
+                <h3>Add and cancel</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>
+                    C(s, graphite) + ½O₂(g)
+                    → <del>CO(g)</del>
+                </p>
+
+                <p>
+                    <del>CO(g)</del> + ½O₂(g)
+                    → CO₂(g)
+                </p>
+
+                <hr>
+
+                <strong>
+                    C(s, graphite) + O₂(g) → CO₂(g)
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    2
+                </span>
+
+                <h3>Add the enthalpy changes</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>ΔH° = −110.5 + (−283.0)</p>
+
+            </div>
+
+        </div>
+
+        <div class="hess-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>ΔH° = −393.5 kJ</h2>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 04 -->
+
+    <section class="pastel-example">
+
+        <span class="example-tag">WORKED EXAMPLE 04</span>
+
+        <h2>Solving a Hess's Law Problem</h2>
+
+        <p class="example-description">
+            Determine the enthalpy change for the
+            decomposition of two moles of gaseous
+            hydrogen peroxide into liquid water and oxygen.
+        </p>
+
+        <div class="hess-target">
+
+            <p>TARGET REACTION</p>
+
+            <strong>
+                2H₂O₂(g) → 2H₂O(l) + O₂(g)
+            </strong>
+
+        </div>
+
+        <div class="hess-example-equation">
+
+            H₂(g) + O₂(g) → H₂O₂(g)
+
+            <p>ΔH₁° = −136.1 kJ</p>
+
+        </div>
+
+        <div class="hess-example-equation">
+
+            H₂(g) + ½O₂(g) → H₂O(l)
+
+            <p>ΔH₂° = −285.8 kJ</p>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    1
+                </span>
+
+                <h3>Reverse and double Reaction 1</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>2H₂O₂(g) → 2H₂(g) + 2O₂(g)</p>
+
+                <p>ΔH₁° = 2(+136.1)</p>
+
+                <strong>+272.2 kJ</strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-blue">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-blue">
+                    2
+                </span>
+
+                <h3>Double Reaction 2</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>2H₂(g) + O₂(g) → 2H₂O(l)</p>
+
+                <p>ΔH₂° = 2(−285.8)</p>
+
+                <strong>−571.6 kJ</strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-pink">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-pink">
+                    3
+                </span>
+
+                <h3>Add and cancel</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>
+                    2H₂O₂(g) →
+                    <del>2H₂(g)</del> + 2O₂(g)
+                </p>
+
+                <p>
+                    <del>2H₂(g)</del> + O₂(g)
+                    → 2H₂O(l)
+                </p>
+
+                <hr>
+
+                <p>
+                    Two moles of hydrogen cancel.
+                    One mole of oxygen cancels,
+                    leaving one mole on the product side.
+                </p>
+
+                <strong>
+                    2H₂O₂(g) → 2H₂O(l) + O₂(g)
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    4
+                </span>
+
+                <h3>Add the adjusted enthalpies</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>ΔH° = +272.2 + (−571.6)</p>
+
+            </div>
+
+        </div>
+
+        <div class="hess-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>ΔH° = −299.4 kJ</h2>
+
+        </div>
+
+        <p>
+            The reaction is exothermic because
+            its overall enthalpy change is negative.
+        </p>
+
+    </section>
+
+    <!-- MILLI'S COMMON MISTAKES -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Forgetting to change the sign</h4>
+
+                <p>
+                    Reversing a reaction also reverses
+                    the sign of its enthalpy change.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Forgetting to scale ΔH</h4>
+
+                <p>
+                    If you multiply or divide an equation,
+                    do the same to its enthalpy change.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Canceling the wrong substances</h4>
+
+                <p>
+                    Only identical substances in the same
+                    physical state on opposite sides can
+                    cancel. Liquid water and gaseous water
+                    are not interchangeable.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">4</span>
+
+            <div>
+
+                <h4>Not checking the final equation</h4>
+
+                <p>
+                    Your combined equation must match
+                    the target reaction, including its
+                    coefficients and physical states.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+
+            <div id="quiz-progress-fill"></div>
+
+        </div>
+
+        <p class="practice-category">HESS'S LAW</p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/hess-law-lab.js"></script>
+<script src="../js/labs/hess-guided-lab.js"></script>
+<script src="../questions/hess-law-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>
