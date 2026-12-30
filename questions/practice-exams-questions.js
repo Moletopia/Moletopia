@@ -1242,3 +1242,499 @@ practiceExamBank[5] = {
     ]
 
 };
+
+/* ==================================
+   UNIT 6 — THERMOCHEMISTRY
+================================== */
+
+practiceExamBank[6] = {
+
+    name: "Thermochemistry",
+
+    questions: [
+
+        // 6.1 — Endothermic and Exothermic Processes
+
+        {
+            question:
+                "A reaction takes place in an insulated container. The reacting chemicals are defined as the system, and the surrounding water decreases in temperature. Which statement is correct?",
+
+            options: [
+                "The reaction releases heat and qsystem is negative.",
+                "The reaction absorbs heat and qsystem is positive.",
+                "Both the system and surroundings absorb heat.",
+                "No energy is transferred because the container is insulated."
+            ],
+
+            correct: 1,
+
+            explanation:
+                "The water loses heat, so the reacting chemicals gain heat. The reaction is endothermic and qsystem is positive."
+        },
+
+        {
+            question:
+                "A process transfers 3.20 kJ of heat from the system to the surroundings. Assuming no heat is exchanged elsewhere, which values are correct?",
+
+            options: [
+                "qsystem = +3.20 kJ; qsurroundings = +3.20 kJ",
+                "qsystem = −3.20 kJ; qsurroundings = −3.20 kJ",
+                "qsystem = +3.20 kJ; qsurroundings = −3.20 kJ",
+                "qsystem = −3.20 kJ; qsurroundings = +3.20 kJ"
+            ],
+
+            correct: 3,
+
+            explanation:
+                "Heat leaves the system and enters the surroundings. The two heat values have equal magnitudes and opposite signs."
+        },
+
+        // 6.2 — Energy Diagrams
+
+        {
+            question:
+                "On a reaction energy diagram, the reactants have an energy of 80 kJ/mol, the transition state has an energy of 145 kJ/mol, and the products have an energy of 30 kJ/mol. What is the activation energy of the reverse reaction?",
+
+            options: [
+                "115 kJ/mol",
+                "65 kJ/mol",
+                "50 kJ/mol",
+                "175 kJ/mol"
+            ],
+
+            correct: 0,
+
+            explanation:
+                "For the reverse reaction, the original products become the reactants. Ea = 145 − 30 = 115 kJ/mol."
+        },
+
+        {
+            question:
+                "A reaction has a forward activation energy of 75 kJ/mol and a reverse activation energy of 45 kJ/mol. What is the enthalpy change of the forward reaction?",
+
+            options: [
+                "−120 kJ/mol",
+                "−30 kJ/mol",
+                "+30 kJ/mol",
+                "+120 kJ/mol"
+            ],
+
+            correct: 2,
+
+            explanation:
+                "ΔH = Ea(forward) − Ea(reverse) = 75 − 45 = +30 kJ/mol. The forward reaction is endothermic."
+        },
+
+        // 6.3 — Thermal Equilibrium
+
+        {
+            question:
+                "Two objects at different temperatures are placed in thermal contact inside an insulated container. Object A has a greater heat capacity than Object B. Which statement is true when thermal equilibrium is reached?",
+
+            options: [
+                "Both objects undergo the same temperature change.",
+                "Both objects have the same temperature, but Object A undergoes a smaller temperature change.",
+                "Object A transfers more heat than Object B receives.",
+                "Both objects have identical total internal energies."
+            ],
+
+            correct: 1,
+
+            explanation:
+                "The objects reach the same final temperature and exchange equal amounts of heat. Since q = CΔT, the object with greater heat capacity undergoes a smaller temperature change."
+        },
+
+        {
+            question:
+                "Two water samples are mixed in an insulated container. Sample A contains 200.0 g of water at 20.0°C, and Sample B contains 100.0 g of water at 80.0°C. What is the final temperature?",
+
+            options: [
+                "30.0°C",
+                "50.0°C",
+                "60.0°C",
+                "40.0°C"
+            ],
+
+            correct: 3,
+
+            explanation:
+                "The samples have the same specific heat capacity. The final temperature is the mass-weighted average: [(200 × 20) + (100 × 80)] ÷ 300 = 40.0°C."
+        },
+
+        // 6.4 — Heat Capacity and Calorimetry
+
+        {
+            question:
+                "A 50.0 g metal sample at 90.0°C is placed into 100.0 g of water at 20.0°C. The final temperature is 25.0°C. Assuming negligible heat absorption by the calorimeter, what is the specific heat capacity of the metal? The specific heat capacity of water is 4.184 J/(g·°C).",
+
+            options: [
+                "0.322 J/(g·°C)",
+                "0.644 J/(g·°C)",
+                "1.29 J/(g·°C)",
+                "4.18 J/(g·°C)"
+            ],
+
+            correct: 1,
+
+            explanation:
+                "The water gains (100.0)(4.184)(5.0) = 2092 J. The metal loses 2092 J. Therefore, c = −2092 ÷ [(50.0)(−65.0)] = 0.644 J/(g·°C)."
+        },
+
+        {
+            question:
+                "A reaction increases the temperature of 150.0 g of solution by 4.00°C. The solution has a specific heat capacity of 4.184 J/(g·°C), and the calorimeter has a heat capacity of 50.0 J/°C. How much heat is released by the reaction?",
+
+            options: [
+                "2.71 kJ",
+                "2.51 kJ",
+                "2.31 kJ",
+                "0.200 kJ"
+            ],
+
+            correct: 0,
+
+            explanation:
+                "The solution absorbs 2510.4 J and the calorimeter absorbs 200 J. The reaction releases a total of 2710.4 J, or 2.71 kJ."
+        },
+
+        {
+            question:
+                "During an exothermic reaction in a coffee-cup calorimeter, some heat escapes into the surrounding air. How does this affect the calculated molar enthalpy change if the heat loss is ignored?",
+
+            options: [
+                "The calculated ΔH becomes more negative.",
+                "The calculated ΔH is unaffected.",
+                "The calculated ΔH is less negative than the true value.",
+                "The reaction becomes endothermic."
+            ],
+
+            correct: 2,
+
+            explanation:
+                "Heat loss reduces the measured temperature increase. The calculated amount of heat released is too small, so the calculated ΔH is less negative than the true value."
+        },
+
+        // 6.5 — Energy of Phase Changes
+
+        {
+            question:
+                "A pure substance is heated at a constant rate. During melting, its temperature remains constant even though energy continues to enter the substance. Which explanation is correct?",
+
+            options: [
+                "The particles stop moving during melting.",
+                "The average kinetic energy increases rapidly.",
+                "Chemical bonds within the molecules are broken.",
+                "The added energy increases potential energy by overcoming intermolecular attractions."
+            ],
+
+            correct: 3,
+
+            explanation:
+                "During melting, energy is used to overcome intermolecular attractions. The average kinetic energy and temperature remain constant."
+        },
+
+        {
+            question:
+                "How much energy is required to convert 36.0 g of ice at 0°C into liquid water at 25.0°C? Use a molar mass of 18.0 g/mol, ΔHfus = 6.01 kJ/mol, and cwater = 4.184 J/(g·°C).",
+
+            options: [
+                "15.8 kJ",
+                "12.0 kJ",
+                "3.77 kJ",
+                "27.1 kJ"
+            ],
+
+            correct: 0,
+
+            explanation:
+                "Melting requires (36.0 ÷ 18.0)(6.01) = 12.02 kJ. Heating the liquid requires (36.0)(4.184)(25.0) ÷ 1000 = 3.77 kJ. Total = 15.8 kJ."
+        },
+
+        {
+            question:
+                "Two equal-mass liquid samples are heated using identical constant-power heaters. Neither sample undergoes a phase change. Sample X has a steeper temperature-versus-time graph than Sample Y. Which conclusion is supported?",
+
+            options: [
+                "Sample X has a larger specific heat capacity.",
+                "Sample X has a smaller specific heat capacity.",
+                "Both samples have the same specific heat capacity.",
+                "Sample X receives less energy per second."
+            ],
+
+            correct: 1,
+
+            explanation:
+                "Both samples receive energy at the same rate. The sample with the smaller specific heat capacity undergoes a greater temperature increase per unit time."
+        },
+
+        // 6.6 — Enthalpy of Reaction
+
+        {
+            question:
+                "The thermochemical equation 2A(g) + B(g) → 2C(g) has ΔH = −180 kJ. What is the enthalpy change when 0.750 mol of A reacts completely with excess B?",
+
+            options: [
+                "−135 kJ",
+                "+67.5 kJ",
+                "−240 kJ",
+                "−67.5 kJ"
+            ],
+
+            correct: 3,
+
+            explanation:
+                "The reaction releases 180 kJ for every 2 mol of A consumed. ΔH = (0.750 ÷ 2)(−180) = −67.5 kJ."
+        },
+
+        {
+            question:
+                "The reaction A(g) → 2B(g) has ΔH = +60 kJ. What is ΔH for the reaction 4B(g) → 2A(g)?",
+
+            options: [
+                "−60 kJ",
+                "+120 kJ",
+                "−120 kJ",
+                "+30 kJ"
+            ],
+
+            correct: 2,
+
+            explanation:
+                "Reversing the reaction changes the sign to −60 kJ. Doubling the coefficients doubles the enthalpy change to −120 kJ."
+        },
+
+        // 6.7 — Bond Enthalpies
+
+        {
+            question:
+                "For the gas-phase reaction C₂H₄ + H₂ → C₂H₆, use the following average bond enthalpies: C=C = 614, C–C = 347, H–H = 436, and C–H = 413 kJ/mol. What is the estimated reaction enthalpy?",
+
+            options: [
+                "+123 kJ/mol",
+                "−123 kJ/mol",
+                "−536 kJ/mol",
+                "+267 kJ/mol"
+            ],
+
+            correct: 1,
+
+            explanation:
+                "The net bond changes are breaking one C=C and one H–H bond, and forming one C–C and two C–H bonds. ΔH = (614 + 436) − (347 + 826) = −123 kJ/mol."
+        },
+
+        {
+            question:
+                "A student calculates the enthalpy of a reaction using average bond enthalpies. The result differs slightly from the experimentally measured value, even though the calculations are correct. Which explanation is most appropriate?",
+
+            options: [
+                "Average bond enthalpies vary with the chemical environments of bonds.",
+                "Breaking chemical bonds always releases energy.",
+                "Enthalpy depends on the reaction pathway.",
+                "Average bond enthalpies are exact for every molecule."
+            ],
+
+            correct: 0,
+
+            explanation:
+                "Average bond enthalpies are based on bond energies in different gas-phase molecules. Actual bond energies depend on the surrounding atoms and chemical environment."
+        },
+
+        // 6.8 — Enthalpy of Formation
+
+        {
+            question:
+                "For the reaction CaCO₃(s) → CaO(s) + CO₂(g), the standard enthalpies of formation are CaCO₃ = −1206.9, CaO = −635.1, and CO₂ = −393.5 kJ/mol. What is the standard reaction enthalpy?",
+
+            options: [
+                "−178.3 kJ/mol",
+                "−2235.5 kJ/mol",
+                "+1028.6 kJ/mol",
+                "+178.3 kJ/mol"
+            ],
+
+            correct: 3,
+
+            explanation:
+                "ΔH° = sum of product formation enthalpies minus sum of reactant formation enthalpies. ΔH° = [−635.1 + (−393.5)] − (−1206.9) = +178.3 kJ/mol."
+        },
+
+        {
+            question:
+                "Which equation represents the standard enthalpy of formation of sulfur dioxide gas?",
+
+            options: [
+                "2S(s, rhombic) + 2O₂(g) → 2SO₂(g)",
+                "SO₂(g) → S(s, rhombic) + O₂(g)",
+                "S(s, rhombic) + O₂(g) → SO₂(g)",
+                "S(g) + 2O(g) → SO₂(g)"
+            ],
+
+            correct: 2,
+
+            explanation:
+                "A standard formation reaction produces exactly one mole of a compound from its elements in their reference states."
+        },
+
+        // 6.9 — Hess's Law
+
+        {
+            question:
+                "Given the thermochemical equations N₂(g) + O₂(g) → 2NO(g), ΔH = +180.6 kJ, and 2NO(g) + O₂(g) → 2NO₂(g), ΔH = −114.2 kJ, what is ΔH for 2NO₂(g) → N₂(g) + 2O₂(g)?",
+
+            options: [
+                "−66.4 kJ",
+                "+66.4 kJ",
+                "−294.8 kJ",
+                "+294.8 kJ"
+            ],
+
+            correct: 0,
+
+            explanation:
+                "Adding the given equations produces N₂ + 2O₂ → 2NO₂ with ΔH = 180.6 − 114.2 = +66.4 kJ. Reverse the combined equation to obtain −66.4 kJ."
+        },
+
+        {
+            question:
+                "A hypothetical reaction system has the following enthalpy changes: A → B, ΔH = +40 kJ; B → C, ΔH = −70 kJ; and C → D, ΔH = +15 kJ. What is ΔH for 2D → 2A?",
+
+            options: [
+                "−15 kJ",
+                "+30 kJ",
+                "−30 kJ",
+                "+15 kJ"
+            ],
+
+            correct: 1,
+
+            explanation:
+                "Adding the three steps gives A → D with ΔH = 40 − 70 + 15 = −15 kJ. Reverse the equation and double it to obtain +30 kJ."
+        }
+
+    ],
+
+    frqs: [
+
+        {
+            title: "Calorimetry and Experimental Error",
+
+            prompt:
+                "A student investigates the enthalpy change of a reaction in a coffee-cup calorimeter at constant pressure.\n\n" +
+
+                "Mass of solution: 200.0 g\n" +
+                "Initial temperature: 22.0°C\n" +
+                "Final temperature: 28.5°C\n" +
+                "Specific heat capacity of solution: 4.184 J/(g·°C)\n" +
+                "Heat capacity of calorimeter: 80.0 J/°C\n" +
+                "Amount of limiting reactant consumed: 0.0500 mol\n\n" +
+
+                "(a) Calculate the temperature change and determine whether the solution gains or loses heat.\n\n" +
+
+                "(b) Calculate the heat absorbed by the solution and the calorimeter separately, in joules.\n\n" +
+
+                "(c) Calculate the heat transferred by the reaction, in kilojoules. Include the correct sign and classify the reaction as endothermic or exothermic.\n\n" +
+
+                "(d) Calculate the molar enthalpy change per mole of limiting reactant consumed.\n\n" +
+
+                "(e) A second student ignores the heat absorbed by the calorimeter. Explain how this affects the calculated molar enthalpy change.\n\n" +
+
+                "(f) Explain how using a lid and improved insulation can increase the accuracy of the experiment.",
+
+            rubric: [
+
+                "1 point: Calculates ΔT = 28.5 − 22.0 = +6.5°C.",
+
+                "1 point: Identifies that the solution gains heat because its temperature increases.",
+
+                "1 point: Uses qsolution = mcΔT and calculates approximately +5439 J.",
+
+                "1 point: Uses qcalorimeter = CΔT and calculates +520 J.",
+
+                "1 point: Applies conservation of energy: qreaction = −(qsolution + qcalorimeter).",
+
+                "1 point: Calculates qreaction ≈ −5.96 kJ and identifies the reaction as exothermic.",
+
+                "1 point: Divides the reaction heat by 0.0500 mol of limiting reactant.",
+
+                "1 point: Obtains a molar enthalpy change of approximately −119 kJ/mol. Accept reasonable rounding.",
+
+                "1 point: Explains that ignoring the calorimeter underestimates the heat released, making the calculated ΔH less negative.",
+
+                "1 point: Explains that a lid and insulation reduce unwanted heat exchange with the environment, improving the measured temperature change."
+
+            ]
+
+        },
+
+        {
+            title: "Heating Curves and Phase Changes",
+
+            prompt:
+                "A theoretical 45.0 g sample of a pure substance is initially solid at its melting point of 20.0°C. Energy is supplied until the sample becomes entirely liquid and reaches 60.0°C.\n\n" +
+
+                "Molar mass: 30.0 g/mol\n" +
+                "Molar enthalpy of fusion: 8.00 kJ/mol\n" +
+                "Specific heat capacity of liquid: 2.50 J/(g·°C)\n\n" +
+
+                "(a) Calculate the energy required to melt the entire solid sample.\n\n" +
+
+                "(b) Explain why the temperature remains constant during melting in terms of particle kinetic energy and intermolecular attractions.\n\n" +
+
+                "(c) Calculate the energy required to increase the temperature of the liquid from 20.0°C to 60.0°C.\n\n" +
+
+                "(d) If energy is supplied at a constant rate of 50.0 J/s, calculate the total time required for both stages. Assume no energy is lost.",
+
+            rubric: [
+
+                "1 point: Calculates 45.0 ÷ 30.0 = 1.50 mol and qfusion = (1.50)(8.00) = 12.0 kJ.",
+
+                "1 point: Explains that the average kinetic energy remains constant while energy is used to overcome intermolecular attractions, increasing potential energy.",
+
+                "1 point: Calculates qliquid = (45.0)(2.50)(40.0) = 4500 J, or 4.50 kJ.",
+
+                "1 point: Calculates total energy = 16.5 kJ and time = 16500 ÷ 50.0 = 330 seconds."
+
+            ]
+
+        },
+
+        {
+            title: "Hess's Law and Formation Enthalpy",
+
+            prompt:
+                "The following thermochemical equations are provided.\n\n" +
+
+                "Reaction 1: C(s, graphite) + O₂(g) → CO₂(g)\n" +
+                "ΔH° = −393.5 kJ\n\n" +
+
+                "Reaction 2: H₂(g) + ½O₂(g) → H₂O(l)\n" +
+                "ΔH° = −285.8 kJ\n\n" +
+
+                "Reaction 3: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)\n" +
+                "ΔH° = −890.3 kJ\n\n" +
+
+                "(a) Write the balanced equation representing the standard enthalpy of formation of methane gas.\n\n" +
+
+                "(b) Explain which of the provided equations must be reversed and which must be multiplied by two to obtain the target equation.\n\n" +
+
+                "(c) Use Hess's Law to calculate the standard enthalpy of formation of methane gas.\n\n" +
+
+                "(d) Explain why the standard enthalpies of formation of C(s, graphite) and H₂(g) are both zero.",
+
+            rubric: [
+
+                "1 point: Writes C(s, graphite) + 2H₂(g) → CH₄(g).",
+
+                "1 point: Identifies that Reaction 3 must be reversed, Reaction 2 must be doubled, and Reaction 1 remains unchanged.",
+
+                "1 point: Calculates ΔH°f = −393.5 + 2(−285.8) + 890.3 = −74.8 kJ/mol.",
+
+                "1 point: Explains that graphite and hydrogen gas are elements in their standard reference states, so their standard formation enthalpies are defined as zero."
+
+            ]
+
+        }
+
+    ]
+
+};
