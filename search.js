@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
 
     const topics = [
@@ -63,7 +64,19 @@ document.addEventListener("DOMContentLoaded", () => {
         ["5.8", "Reaction Mechanism and Rate Law", "mechanism-rate-law", "slow step"],
         ["5.9", "Steady-State Approximation", "steady-state", "intermediates"],
         ["5.10", "Multistep Reaction Energy Profile", "multistep-energy", "energy diagram"],
-        ["5.11", "Catalysis", "catalysis", "catalyst activation energy"]
+        ["5.11", "Catalysis", "catalysis", "catalyst activation energy"],
+
+        // UNIT 6
+
+        ["6.1", "Endothermic and Exothermic Processes", "endothermic-exothermic", ""],
+        ["6.2", "Energy Diagrams", "energy-diagrams", ""],
+        ["6.3", "Heat Transfer and Thermal Equilibrium", "thermal-equilibrium", ""],
+        ["6.4", "Heat Capacity and Calorimetry", "calorimetry", ""],
+        ["6.5", "Energy of Phase Changes", "phase-changes", ""],
+        ["6.6", "Introduction to Enthalpy of Reaction", "reaction-enthalpy", ""],
+        ["6.7", "Bond Enthalpies", "bond-enthalpies", ""],
+        ["6.8", "Enthalpy of Formation", "enthalpy-formation", ""],
+        ["6.9", "Hess's Law", "hess-law", ""]
 
     ];
 
