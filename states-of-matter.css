@@ -1,0 +1,236 @@
+/* Colors */
+
+.states-banner,
+.state-mint {
+    background: #D8EEDB;
+}
+
+.states-intro,
+.state-blue {
+    background: #DCE8FA;
+}
+
+.states-lab,
+.state-lavender {
+    background: #E5D5FA;
+}
+
+.state-pink {
+    background: #FAD4E2;
+}
+
+.state-butter {
+    background: #FFE8B5;
+}
+
+.states-banner {
+    background: transparent;
+    padding: 28px;
+    border-radius: 24px;
+    margin-bottom: 25px;
+}
+
+.states-page .back-link {
+    display: inline-block;
+    color: #806A92;
+    text-decoration: none;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* Learn */
+
+.states-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.state-card {
+    padding: 18px;
+    border-radius: 16px;
+}
+
+.state-card h3 {
+    margin-top: 0;
+}
+
+.states-grid .state-card {
+    text-align: center;
+}
+
+.state-card svg {
+    display: block;
+    width: 100%;
+    max-width: 150px;
+    margin: 10px auto;
+}
+
+.state-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Comparison table */
+
+.states-comparison {
+    background: white;
+}
+
+.states-table-wrap {
+    overflow-x: auto;
+}
+
+.states-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    font-size: 14px;
+}
+
+.states-table th {
+    background: #E5D5FA;
+    padding: 12px;
+    text-align: left;
+}
+
+.states-table td {
+    background: #F8F4FC;
+    padding: 12px;
+}
+
+.states-table td:first-child {
+    font-weight: 800;
+}
+
+/* Interactive lab */
+
+.states-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.states-buttons button {
+    flex: 1;
+    border: 2px solid transparent;
+    background: white;
+    color: #59466C;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: 800;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.states-buttons button.active {
+    background: #F1E8FA;
+    border-color: #BBA0DD;
+}
+
+.states-display {
+    background: white;
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.states-model {
+    background: #FFF7F0;
+    border-radius: 16px;
+    padding: 12px;
+}
+
+#matter-svg {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: auto;
+}
+
+.states-property {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    background: #F8F4FC;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.states-property span {
+    color: #806A92;
+    text-align: right;
+}
+
+#pause-matter {
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 10px;
+    margin: 12px 0;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* Phase changes */
+
+.states-phase {
+    background: white;
+}
+
+.states-path {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.states-path span {
+    font-weight: 800;
+    text-align: center;
+}
+
+.states-path span:nth-child(odd) {
+    flex: 1;
+    padding: 14px 8px;
+    border-radius: 12px;
+}
+
+.states-two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.states-reminder {
+    background: #F1E8FA;
+    border-radius: 14px;
+    padding: 16px;
+    margin-top: 18px;
+}
+
+.states-reminder p {
+    margin: 6px 0;
+}
+
+.states-page .mistakes-header img {
+    width: 65px;
+}
+
+@media (max-width: 600px) {
+
+    .states-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .states-table {
+        min-width: 420px;
+    }
+
+}

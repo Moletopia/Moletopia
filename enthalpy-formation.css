@@ -1,0 +1,626 @@
+
+/* ==================================
+   TOPIC 6.8: ENTHALPY OF FORMATION
+================================== */
+
+/* Molecular visuals */
+
+.formation-visual {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 22px;
+    margin: 20px 0;
+    text-align: center;
+    color: #59466C;
+}
+
+.formation-visual svg {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    margin: 12px auto;
+}
+
+.formation-bond {
+    stroke: #806A92;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    fill: none;
+}
+
+.formation-hydrogen {
+    fill: #FFFFFF;
+    stroke: #BBA0DD;
+    stroke-width: 1.4;
+}
+
+.formation-oxygen {
+    fill: #F3B5C9;
+    stroke: #D79AB0;
+    stroke-width: 1.4;
+}
+
+.formation-atom-label {
+    fill: #59466C;
+    font-size: 13px;
+    font-weight: 800;
+    text-anchor: middle;
+}
+
+.formation-svg-label {
+    fill: #806A92;
+    font-size: 12px;
+    text-anchor: middle;
+}
+
+.formation-svg-heading {
+    fill: #59466C;
+    font-size: 12px;
+    font-weight: 800;
+    text-anchor: middle;
+}
+
+.formation-arrow {
+    fill: none;
+    stroke: #806A92;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.formation-small-note {
+    font-size: 13px;
+    color: #806A92;
+    line-height: 1.6;
+}
+
+/* ==================================
+   INTRODUCTION
+================================== */
+
+.formation-energy {
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+    color: #59466C;
+    margin: 20px 0;
+}
+
+.formation-energy p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    margin: 0;
+}
+
+.formation-energy h2 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.formation-energy span {
+    font-size: 14px;
+}
+
+.formation-symbol-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.formation-symbol-grid .thermal-mini {
+    padding: 16px 8px;
+}
+
+.formation-symbol-grid h3 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.formation-symbol-grid p {
+    font-size: 13px;
+    margin: 0;
+}
+
+/* ==================================
+   FORMATION RULES
+================================== */
+
+.formation-rules {
+    display: grid;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.formation-rule {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px;
+    background: #F8F4FC;
+    border-radius: 14px;
+}
+
+.formation-rule > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    background: #E5D5FA;
+    border-radius: 10px;
+    color: #59466C;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.formation-rule h3 {
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.formation-rule p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.formation-comparison {
+    display: grid;
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.formation-equation {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 14px;
+    margin: 15px 0;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.8;
+    color: #59466C;
+    overflow-wrap: anywhere;
+}
+
+.formation-soft {
+    background: #F8F4FC;
+}
+
+.formation-zero {
+    font-size: 21px;
+    font-weight: 800;
+    margin-top: 12px;
+    color: #59466C;
+}
+
+/* ==================================
+   REFERENCE TABLE
+================================== */
+
+.formation-table-wrap {
+    border: 1px solid #E5D5FA;
+    border-radius: 14px;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.formation-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: #59466C;
+}
+
+.formation-table th {
+    padding: 14px;
+    background: #E5D5FA;
+    text-align: left;
+    font-weight: 800;
+}
+
+.formation-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #F0EAF5;
+}
+
+.formation-table tr:nth-child(even) {
+    background: #F8F4FC;
+}
+
+.formation-table tr:last-child td {
+    border-bottom: none;
+}
+
+.formation-table th:last-child,
+.formation-table td:last-child {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.formation-table td:first-child {
+    font-weight: 700;
+}
+
+/* ==================================
+   REACTION ENTHALPY
+================================== */
+
+.formation-subtraction {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.formation-subtraction > span {
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    color: #59466C;
+}
+
+.formation-subtraction .thermal-mini {
+    padding: 18px 10px;
+}
+
+.formation-subtraction h3 {
+    font-size: 17px;
+}
+
+.formation-subtraction p {
+    font-size: 13px;
+}
+
+.formation-main-formula {
+    background: #F8F4FC;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.9;
+    color: #59466C;
+}
+
+.formation-axis {
+    stroke: #A99AB9;
+    stroke-width: 1.5;
+    fill: none;
+}
+
+.formation-reactant-line {
+    stroke: #6085B7;
+    stroke-width: 4;
+    stroke-linecap: round;
+}
+
+.formation-product-line {
+    stroke: #C7758D;
+    stroke-width: 4;
+    stroke-linecap: round;
+}
+
+.formation-guide {
+    stroke: #BBA0DD;
+    stroke-width: 1.5;
+    stroke-dasharray: 4 4;
+    fill: none;
+}
+
+/* ==================================
+   INTERACTIVE LAB
+================================== */
+
+.formation-control {
+    margin-bottom: 18px;
+}
+
+.formation-control label {
+    display: block;
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 9px;
+    color: #59466C;
+}
+
+.formation-control select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #F8F4FC;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    padding: 13px;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.formation-equation-card {
+    background: #F8F4FC;
+    border-radius: 14px;
+    padding: 18px;
+    margin: 18px 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.8;
+    color: #59466C;
+}
+
+.formation-lab-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.formation-lab-card {
+    padding: 18px;
+    border-radius: 16px;
+    color: #59466C;
+}
+
+.formation-lab-card h3 {
+    font-size: 17px;
+    margin: 0 0 12px;
+}
+
+.formation-lab-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.formation-lab-card > strong {
+    display: block;
+    font-size: 22px;
+    margin-top: 14px;
+}
+
+.formation-lab-row {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(89, 70, 108, 0.12);
+}
+
+.formation-lab-row p {
+    margin: 4px 0;
+}
+
+.formation-result {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 22px;
+    text-align: center;
+    margin: 20px 0;
+    color: #59466C;
+}
+
+.formation-result[hidden],
+.formation-control[hidden] {
+    display: none;
+}
+
+.formation-result > p:first-child {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    margin: 0 0 14px;
+}
+
+#formation-calculation {
+    background: #FFFFFF;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+#formation-delta {
+    font-size: 32px;
+    margin: 16px 0 8px;
+}
+
+#formation-type {
+    font-size: 18px;
+}
+
+#formation-explanation {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Soft lavender buttons */
+
+.formation-actions {
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.formation-actions button {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#formation-next {
+    background: #E5D5FA;
+    color: #59466C;
+}
+
+#formation-next:hover:not(:disabled) {
+    background: #D8C2F2;
+}
+
+#formation-next:disabled {
+    background: #F0EAF5;
+    color: #806A92;
+    cursor: default;
+}
+
+#formation-reset {
+    background: #F8F4FC;
+    color: #806A92;
+}
+
+#formation-reset:hover {
+    background: #F0EAF5;
+}
+
+.formation-actions button:focus-visible,
+.formation-control select:focus-visible {
+    outline: 2px solid #BBA0DD;
+    outline-offset: 3px;
+}
+
+/* ==================================
+   WORKED EXAMPLES
+================================== */
+
+.formation-example-choice {
+    background: #F8F4FC;
+    border-radius: 14px;
+    padding: 18px;
+    margin: 14px 0;
+    color: #59466C;
+}
+
+.formation-example-choice p {
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.8;
+    margin: 10px 0;
+}
+
+.formation-example-choice span {
+    color: #806A92;
+    font-size: 14px;
+}
+
+.formation-final-answer {
+    background: #E5D5FA;
+    border-radius: 16px;
+    padding: 18px;
+    margin-top: 16px;
+    color: #59466C;
+}
+
+.formation-final-answer p {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.formation-final-answer h2 {
+    font-size: 24px;
+    margin: 6px 0 0;
+}
+
+/* ==================================
+   MOBILE
+================================== */
+
+@media (max-width: 600px) {
+
+    .formation-visual {
+        padding: 16px;
+    }
+
+    .formation-energy h2 {
+        font-size: 26px;
+    }
+
+    .formation-symbol-grid {
+        gap: 8px;
+    }
+
+    .formation-symbol-grid h3 {
+        font-size: 24px;
+    }
+
+    .formation-symbol-grid p {
+        font-size: 11px;
+    }
+
+    .formation-equation,
+    .formation-equation-card {
+        font-size: 16px;
+    }
+
+    .formation-main-formula {
+        font-size: 16px;
+        padding: 16px;
+    }
+
+    .formation-table {
+        font-size: 13px;
+    }
+
+    .formation-table td,
+    .formation-table th {
+        padding: 12px 10px;
+    }
+
+    .formation-lab-grid {
+        gap: 10px;
+    }
+
+    .formation-lab-card {
+        padding: 13px;
+    }
+
+    .formation-lab-card h3 {
+        font-size: 15px;
+    }
+
+    .formation-lab-card p {
+        font-size: 12px;
+    }
+
+    .formation-lab-card > strong {
+        font-size: 18px;
+    }
+
+    .formation-subtraction h3 {
+        font-size: 15px;
+    }
+
+    .formation-subtraction p {
+        font-size: 12px;
+    }
+
+    #formation-delta {
+        font-size: 27px;
+    }
+
+    .formation-final-answer h2 {
+        font-size: 21px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .formation-lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .formation-symbol-grid .thermal-mini {
+        padding: 12px 5px;
+    }
+
+}

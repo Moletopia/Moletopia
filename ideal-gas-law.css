@@ -1,0 +1,314 @@
+/* Colors */
+
+.gas-banner,
+.gas-mint {
+    background: #D8EEDB;
+}
+
+.gas-intro,
+.gas-blue {
+    background: #DCE8FA;
+}
+
+.gas-lab,
+.gas-lavender {
+    background: #E5D5FA;
+}
+
+.gas-pink {
+    background: #FAD4E2;
+}
+
+.gas-banner {
+    background: transparent;
+    padding: 28px;
+    border-radius: 24px;
+    margin-bottom: 25px;
+}
+
+.gas-page .back-link {
+    display: inline-block;
+    color: #806A92;
+    text-decoration: none;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* Formula */
+
+.gas-formula-panel {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+}
+
+.gas-main-equation {
+    text-align: center;
+    font-size: 40px;
+    color: #59466C;
+    font-weight: 800;
+    padding: 20px 0;
+}
+
+.gas-variable-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.gas-variable {
+    padding: 16px;
+    border-radius: 14px;
+}
+
+.gas-variable h3 {
+    margin: 0 0 6px;
+}
+
+.gas-variable p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.gas-variable h2 {
+    margin: 6px 0;
+}
+
+.gas-constant {
+    background: #F1E8FA;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.gas-constant h3 {
+    margin: 0;
+}
+
+.gas-equation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: 700;
+    padding: 12px 0;
+}
+
+.gas-small-formula {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 700;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.gas-conversions,
+.gas-rearrange,
+.gas-relationships {
+    background: white;
+}
+
+.gas-note {
+    background: #F1E8FA;
+    padding: 15px;
+    border-radius: 14px;
+    margin-top: 15px;
+}
+
+.gas-note p {
+    margin: 6px 0;
+}
+
+.gas-relation {
+    padding: 18px;
+    border-radius: 16px;
+    margin-top: 12px;
+}
+
+.gas-relation h3 {
+    margin-top: 0;
+}
+
+.gas-relation p {
+    font-size: 15px;
+}
+
+/* Interactive gas lab */
+
+.gas-lab-panel {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+#gas-piston {
+    background: #FFF7F0;
+    border-radius: 16px;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+#gas-piston svg {
+    width: 100%;
+    max-width: 340px;
+    display: block;
+    margin: auto;
+}
+
+.gas-slider-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0 8px;
+}
+
+.gas-slider-header label {
+    font-weight: 800;
+}
+
+.gas-slider {
+    width: 100%;
+    height: 10px;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: linear-gradient(
+        to right,
+        var(--slider-color) 0%,
+        var(--slider-color) var(--fill, 50%),
+        #EDE7F3 var(--fill, 50%),
+        #EDE7F3 100%
+    );
+}
+
+#gas-volume {
+    --slider-color: #BBA0DD;
+}
+
+#gas-temperature {
+    --slider-color: #E4A7C1;
+}
+
+.gas-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--slider-color);
+    background: white;
+    border-radius: 50%;
+}
+
+.gas-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--slider-color);
+    background: white;
+    border-radius: 50%;
+}
+
+.gas-slider-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #806A92;
+    margin: 8px 0 20px;
+}
+
+.gas-lab-panel .gas-variable {
+    text-align: center;
+}
+
+.gas-lab-panel .gas-variable p {
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.gas-calculation {
+    background: #F8F4FC;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.gas-calculation p {
+    font-weight: 800;
+    font-size: 12px;
+    color: #806A92;
+    margin: 0;
+}
+
+.gas-calculation h2 {
+    margin: 5px 0;
+}
+
+#reset-gas {
+    display: block;
+    width: 100%;
+    background: #E5D5FA;
+    color: #59466C;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+/* Worked examples */
+
+.gas-example-data {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.gas-example-data .gas-variable {
+    text-align: center;
+}
+
+.gas-final-answer {
+    background: #D8EEDB;
+    color: #42684C;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.gas-final-answer p {
+    font-size: 12px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.gas-final-answer h2 {
+    margin: 6px 0;
+}
+
+.gas-page .mistakes-header img {
+    width: 65px;
+}
+
+@media (max-width: 600px) {
+
+    .gas-example-data {
+        grid-template-columns: 1fr;
+    }
+
+    .gas-equation {
+        font-size: 17px;
+    }
+
+    .gas-variable {
+        padding: 12px;
+    }
+
+}
