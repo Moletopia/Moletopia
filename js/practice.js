@@ -122,14 +122,16 @@ function loadQuestion() {
     document.getElementById("question-counter").textContent =
         `Question ${currentQuestion + 1} of ${questions.length}`;
 
-    const progress =
-        ((currentQuestion + 1) / questions.length) * 100;
 
-    document.getElementById("progress-percent").textContent =
-        `${progress}%`;
+const percent = Math.round(
+    ((currentQuestion + 1) / questions.length) * 100
+);
 
-    document.getElementById("quiz-progress-fill").style.width =
-        `${progress}%`;
+document.getElementById("progress-percent").textContent =
+    `${percent}%`;
+
+document.getElementById("quiz-progress-fill").style.width =
+    `${percent}%`;
 
     const feedback = document.getElementById("feedback");
 

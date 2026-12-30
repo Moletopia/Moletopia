@@ -74,8 +74,7 @@ import("./analytics.js").catch(console.warn);
         const percent =
             Math.round(completed / (total || 1) * 100);
 
-["atomic", "bonding", "molecular", "reactions", "kinetics"].forEach(world => {
-
+["atomic", "bonding", "molecular", "reactions", "kinetics", "thermal"].forEach(world => {
             const text = document.getElementById(
                 world + "-progress-text"
             );

@@ -121,7 +121,7 @@ import("./analytics.js").catch(console.warn);
 
                                     ·
 
-                                    30 min suggested
+                                ${Number(unit) === 6 ? 65 : 30} min suggested
 
                                 </p>
 
@@ -148,7 +148,7 @@ import("./analytics.js").catch(console.warn);
 
             <div class="exam-coming-soon">
 
-                <h3>Units 6–9</h3>
+                <h3>Units 7–9</h3>
 
                 <p>More practice exams coming soon!</p>
 
@@ -205,7 +205,7 @@ import("./analytics.js").catch(console.warn);
                     </div>
 
                     <div>
-                        <h3>30 min</h3>
+<h3>${Number(unit) === 6 ? 65 : 30} min</h3>
                         <p>Suggested Time</p>
                     </div>
 
