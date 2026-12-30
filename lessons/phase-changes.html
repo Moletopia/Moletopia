@@ -1,0 +1,2727 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Energy of Phase Changes | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/endothermic-exothermic.css">
+    <link rel="stylesheet" href="../css/thermal-equilibrium.css">
+    <link rel="stylesheet" href="../css/calorimetry.css">
+    <link rel="stylesheet" href="../css/phase-changes.css">
+</head>
+
+<body class="thermal-page phase-page"
+      data-world-link="../worlds/thermal.html"
+      data-world-name="Thermal Springs">
+
+<main class="lesson-page">
+
+    <a href="../worlds/thermal.html" class="back-link">
+        ← Back to Thermal Springs
+    </a>
+
+    <section class="unit-banner" style="background:transparent;">
+        <p>TOPIC 6.5</p>
+        <h1>Energy of Phase Changes</h1>
+        <p>Discover where energy goes when matter changes its physical state.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- REUSABLE ILLUSTRATIONS -->
+
+    <svg width="0" height="0" class="calorimetry-symbols"
+         aria-hidden="true">
+
+        <defs>
+
+            <symbol id="phase-beaker" viewBox="0 0 200 210">
+
+                <path d="M30 20 H180 L169 179
+                         Q168 195 152 195 H58
+                         Q42 195 41 179 L32 35 L20 20Z"
+                      fill="white" stroke="#8876A0"
+                      stroke-width="2.5" stroke-linejoin="round"/>
+
+                <path d="M20 20 H180"
+                      stroke="#8876A0" stroke-width="3"
+                      stroke-linecap="round"/>
+
+                <g stroke="#8876A0" stroke-width="1.5">
+                    <path d="M150 55 H176"/>
+                    <path d="M158 80 H175"/>
+                    <path d="M150 105 H173"/>
+                    <path d="M158 130 H172"/>
+                    <path d="M150 155 H170"/>
+                </g>
+
+            </symbol>
+
+            <symbol id="phase-ice" viewBox="0 0 45 45">
+
+                <rect x="2" y="2" width="41" height="41"
+                      rx="8" fill="#DCE8FA"
+                      stroke="#82B1D9" stroke-width="2"/>
+
+                <path d="M10 32 V10 H32"
+                      fill="none" stroke="white"
+                      stroke-width="4" stroke-linecap="round"
+                      stroke-linejoin="round"/>
+
+            </symbol>
+
+            <symbol id="phase-molecule" viewBox="0 0 24 24">
+
+                <path d="M12 10 L5 17 M12 10 L19 17"
+                      stroke="#8876A0" stroke-width="2"/>
+
+                <circle cx="12" cy="9" r="6"
+                        fill="#82B1D9"/>
+
+                <circle cx="5" cy="17" r="4"
+                        fill="#DCE8FA" stroke="#82B1D9"/>
+
+                <circle cx="19" cy="17" r="4"
+                        fill="#DCE8FA" stroke="#82B1D9"/>
+
+            </symbol>
+
+        </defs>
+
+    </svg>
+
+    <!-- INTRODUCTION -->
+
+    <section class="lesson-card thermal-intro" id="learn">
+
+        <h2>Where Does the Energy Go?</h2>
+
+        <p>
+            Imagine heating a sample of ice. At first, the ice
+            becomes warmer. But when it reaches its melting point,
+            something interesting happens.
+        </p>
+
+        <p>
+            The ice continues to absorb energy, yet its temperature
+            stays constant while it melts.
+        </p>
+
+        <div class="phase-state-grid">
+
+            <div class="phase-state-card thermal-blue">
+
+                <svg viewBox="0 0 200 210"
+                     role="img" aria-label="Ice in a beaker">
+
+                    <use href="#phase-beaker"
+                         width="200" height="210"/>
+
+                    <use href="#phase-ice" x="49" y="140"
+                         width="43" height="43"/>
+
+                    <use href="#phase-ice" x="103" y="139"
+                         width="43" height="43"/>
+
+                    <use href="#phase-ice" x="78" y="92"
+                         width="43" height="43"/>
+
+                </svg>
+
+                <h3>Solid</h3>
+                <p>Ice</p>
+
+            </div>
+
+            <div class="phase-state-card thermal-lavender">
+
+                <svg viewBox="0 0 200 210"
+                     role="img" aria-label="Liquid water in a beaker">
+
+                    <use href="#phase-beaker"
+                         width="200" height="210"/>
+
+                    <path d="M37 100 Q70 90 105 100
+                             T174 100 L169 179
+                             Q168 191 152 191 H58
+                             Q46 191 45 179Z"
+                          fill="#B5D5F0"/>
+
+                    <path d="M37 100 Q70 90 105 100 T174 100"
+                          fill="none" stroke="#82B1D9"
+                          stroke-width="2"/>
+
+                    <path d="M48 45 L55 170"
+                          stroke="white" stroke-width="5"
+                          stroke-linecap="round"/>
+
+                    <text x="105" y="150" text-anchor="middle"
+                          font-size="23" font-weight="800"
+                          fill="#476A9B">H₂O</text>
+
+                </svg>
+
+                <h3>Liquid</h3>
+                <p>Water</p>
+
+            </div>
+
+            <div class="phase-state-card thermal-pink">
+
+                <svg viewBox="0 0 200 210"
+                     role="img" aria-label="Widely separated water vapor molecules">
+
+                    <rect x="20" y="20" width="160" height="175"
+                          rx="16" fill="white"
+                          stroke="#8876A0" stroke-width="2"
+                          stroke-dasharray="5 5"/>
+
+                    <use href="#phase-molecule"
+                         x="35" y="35" width="30" height="30"/>
+
+                    <use href="#phase-molecule"
+                         x="130" y="50" width="30" height="30"/>
+
+                    <use href="#phase-molecule"
+                         x="80" y="95" width="30" height="30"/>
+
+                    <use href="#phase-molecule"
+                         x="40" y="150" width="30" height="30"/>
+
+                    <use href="#phase-molecule"
+                         x="135" y="145" width="30" height="30"/>
+
+                </svg>
+
+                <h3>Gas</h3>
+                <p>Water vapor</p>
+
+            </div>
+
+        </div>
+
+        <div class="thermal-formula">
+            Energy can change the temperature of a substance
+            or change its physical state.
+        </div>
+
+        <p class="cal-note">
+            These illustrations are simplified and not to scale.
+            Water vapor molecules are invisible to the naked eye.
+        </p>
+
+    </section>
+
+    <!-- KINETIC AND POTENTIAL ENERGY -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Two Ways Energy Can Change</h2>
+
+        <div class="phase-concept thermal-blue">
+
+            <h3>1. Kinetic Energy</h3>
+
+            <p>
+                Kinetic energy is energy associated with motion.
+                Temperature is related to the average kinetic energy
+                of particles.
+            </p>
+
+            <svg viewBox="0 0 320 125"
+                 role="img" aria-label="Particles moving more rapidly at higher temperature">
+
+                <rect x="10" y="5" width="130" height="95"
+                      rx="12" fill="white"/>
+
+                <rect x="180" y="5" width="130" height="95"
+                      rx="12" fill="white"/>
+
+                <g fill="#82B1D9">
+                    <circle cx="35" cy="30" r="7"/>
+                    <circle cx="90" cy="25" r="7"/>
+                    <circle cx="60" cy="75" r="7"/>
+                    <circle cx="115" cy="65" r="7"/>
+                </g>
+
+                <g fill="#C7758D">
+                    <circle cx="205" cy="30" r="7"/>
+                    <circle cx="260" cy="25" r="7"/>
+                    <circle cx="230" cy="75" r="7"/>
+                    <circle cx="285" cy="65" r="7"/>
+                </g>
+
+                <g stroke="#6085B7" stroke-width="2"
+                   fill="none" stroke-linecap="round">
+                    <path d="M45 30 H52"/>
+                    <path d="M90 35 V42"/>
+                    <path d="M50 75 H43"/>
+                    <path d="M115 55 V48"/>
+                </g>
+
+                <g stroke="#C7758D" stroke-width="2"
+                   fill="none" stroke-linecap="round">
+                    <path d="M215 30 H235 m-5 -4 l5 4 -5 4"/>
+                    <path d="M260 35 V55 m-4 -5 l4 5 4 -5"/>
+                    <path d="M220 75 H200 m5 -4 l-5 4 5 4"/>
+                    <path d="M285 55 V35 m-4 5 l4 -5 4 5"/>
+                </g>
+
+                <path d="M148 50 H172 m-6 -5 l6 5 -6 5"
+                      stroke="#9673C7" stroke-width="2"
+                      fill="none"/>
+
+                <g font-size="12" fill="#59466C"
+                   text-anchor="middle">
+                    <text x="75" y="119">Lower temperature</text>
+                    <text x="245" y="119">Higher temperature</text>
+                </g>
+
+            </svg>
+
+            <div class="thermal-formula">q = mcΔT</div>
+
+        </div>
+
+        <div class="phase-concept thermal-pink">
+
+            <h3>2. Potential Energy</h3>
+
+            <p>
+                Potential energy depends partly on the arrangement
+                of particles and the attractions between them.
+            </p>
+
+            <svg viewBox="0 0 320 140"
+                 role="img" aria-label="Closely arranged particles compared with separated particles">
+
+                <rect x="10" y="5" width="130" height="105"
+                      rx="12" fill="white"/>
+
+                <rect x="180" y="5" width="130" height="105"
+                      rx="12" fill="white"/>
+
+                <g stroke="#BBA0DD" stroke-width="2"
+                   stroke-dasharray="3 3">
+                    <path d="M50 35 H75 H100"/>
+                    <path d="M50 60 H75 H100"/>
+                    <path d="M50 85 H75 H100"/>
+                    <path d="M50 35 V85 M75 35 V85 M100 35 V85"/>
+                </g>
+
+                <g fill="#BBA0DD" stroke="#9673C7">
+                    <circle cx="50" cy="35" r="9"/>
+                    <circle cx="75" cy="35" r="9"/>
+                    <circle cx="100" cy="35" r="9"/>
+                    <circle cx="50" cy="60" r="9"/>
+                    <circle cx="75" cy="60" r="9"/>
+                    <circle cx="100" cy="60" r="9"/>
+                    <circle cx="50" cy="85" r="9"/>
+                    <circle cx="75" cy="85" r="9"/>
+                    <circle cx="100" cy="85" r="9"/>
+                </g>
+
+                <g fill="#BBA0DD" stroke="#9673C7">
+                    <circle cx="200" cy="25" r="8"/>
+                    <circle cx="245" cy="22" r="8"/>
+                    <circle cx="290" cy="30" r="8"/>
+                    <circle cx="218" cy="55" r="8"/>
+                    <circle cx="265" cy="58" r="8"/>
+                    <circle cx="197" cy="90" r="8"/>
+                    <circle cx="240" cy="95" r="8"/>
+                    <circle cx="292" cy="92" r="8"/>
+                    <circle cx="290" cy="60" r="8"/>
+                </g>
+
+                <path d="M148 55 H172 m-6 -5 l6 5 -6 5"
+                      stroke="#9673C7" stroke-width="2"
+                      fill="none"/>
+
+                <g font-size="12" fill="#59466C"
+                   text-anchor="middle">
+                    <text x="75" y="130">Closer together</text>
+                    <text x="245" y="130">Farther apart</text>
+                </g>
+
+            </svg>
+
+            <p>
+                During melting and vaporization, energy is used
+                to overcome intermolecular attractions.
+            </p>
+
+            <p>
+                For a pure substance undergoing a phase change
+                at constant pressure, the temperature stays constant.
+            </p>
+
+            <div class="thermal-formula">
+                q = nΔH<sub>phase</sub>
+            </div>
+
+        </div>
+
+        <div class="equilibrium-reminder">
+            <h3>Important!</h3>
+            <p>
+                Melting and boiling water do not break the
+                covalent O–H bonds inside water molecules.
+                They change the attractions between molecules.
+            </p>
+        </div>
+
+        <details class="phase-quick-check">
+            <summary>
+                Quick Check: Why does melting ice remain at 0°C?
+            </summary>
+            <p>
+                Energy is being used to overcome intermolecular
+                attractions rather than increase the average
+                kinetic energy of the particles.
+            </p>
+        </details>
+
+    </section>
+
+    <!-- SIX PHASE CHANGES -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>The Six Phase Changes</h2>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 340 270"
+                 role="img" aria-label="Six phase changes between solid, liquid and gas">
+
+                <!-- State cards -->
+
+                <rect x="8" y="112" width="82" height="46"
+                      rx="12" fill="#DCE8FA"/>
+
+                <rect x="129" y="112" width="82" height="46"
+                      rx="12" fill="#E5D5FA"/>
+
+                <rect x="250" y="112" width="82" height="46"
+                      rx="12" fill="#FAD4E2"/>
+
+                <g fill="#59466C" font-size="13"
+                   font-weight="800" text-anchor="middle">
+
+                    <text x="49" y="140">Solid</text>
+                    <text x="170" y="140">Liquid</text>
+                    <text x="291" y="140">Gas</text>
+
+                </g>
+
+                <!-- Endothermic arrows -->
+
+                <g fill="none" stroke="#C7758D"
+                   stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round">
+
+                    <path d="M49 104 V78 H158 V104
+                             m-5 -7 l5 7 5 -7"/>
+
+                    <path d="M182 104 V78 H291 V104
+                             m-5 -7 l5 7 5 -7"/>
+
+                    <path d="M25 104 V35 H315 V104
+                             m-5 -7 l5 7 5 -7"/>
+
+                </g>
+
+                <g fill="#AD526D" font-size="11"
+                   text-anchor="middle">
+
+                    <text x="104" y="66">Melting</text>
+                    <text x="237" y="66">Vaporization</text>
+                    <text x="170" y="22">Sublimation</text>
+
+                </g>
+
+                <!-- Exothermic arrows -->
+
+                <g fill="none" stroke="#6085B7"
+                   stroke-width="2" stroke-linecap="round"
+                   stroke-linejoin="round">
+
+                    <path d="M158 166 V192 H49 V166
+                             m-5 7 l5 -7 5 7"/>
+
+                    <path d="M291 166 V192 H182 V166
+                             m-5 7 l5 -7 5 7"/>
+
+                    <path d="M315 166 V238 H25 V166
+                             m-5 7 l5 -7 5 7"/>
+
+                </g>
+
+                <g fill="#476A9B" font-size="11"
+                   text-anchor="middle">
+
+                    <text x="104" y="210">Freezing</text>
+                    <text x="237" y="210">Condensation</text>
+                    <text x="170" y="256">Deposition</text>
+
+                </g>
+
+            </svg>
+
+            <div class="phase-legend">
+
+                <span>
+                    <i class="phase-dot phase-pink-dot"></i>
+                    Endothermic
+                </span>
+
+                <span>
+                    <i class="phase-dot phase-blue-dot"></i>
+                    Exothermic
+                </span>
+
+            </div>
+
+        </div>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-pink">
+
+                <h3>Heat Absorbed</h3>
+                <p>Melting</p>
+                <p>Vaporization</p>
+                <p>Sublimation</p>
+                <strong>q &gt; 0</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>Heat Released</h3>
+                <p>Freezing</p>
+                <p>Condensation</p>
+                <p>Deposition</p>
+                <strong>q &lt; 0</strong>
+
+            </div>
+
+        </div>
+
+        <details class="phase-quick-check">
+            <summary>
+                Quick Check: Is condensation endothermic or exothermic?
+            </summary>
+            <p>
+                Exothermic. As gas becomes liquid, particles
+                form stronger intermolecular attractions and
+                energy is released.
+            </p>
+        </details>
+
+    </section>
+
+    <!-- ENTHALPY -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Enthalpy of Phase Changes</h2>
+
+        <p>
+            The molar enthalpy of a phase change tells us
+            how much heat is absorbed or released when
+            one mole of a substance changes its physical state
+            at constant pressure.
+        </p>
+
+        <div class="phase-enthalpy-card thermal-blue">
+
+            <h3>Enthalpy of Fusion</h3>
+            <p>Solid → Liquid</p>
+
+            <div class="thermal-formula">
+                ΔH<sub>fus</sub> = +6.01 kJ/mol
+            </div>
+
+            <p>
+                One mole of ice absorbs 6.01 kJ of heat
+                when it melts at its normal melting point.
+            </p>
+
+        </div>
+
+        <div class="phase-enthalpy-card thermal-pink">
+
+            <h3>Enthalpy of Vaporization</h3>
+            <p>Liquid → Gas</p>
+
+            <div class="thermal-formula">
+                ΔH<sub>vap</sub> = +40.7 kJ/mol
+            </div>
+
+            <p>
+                One mole of liquid water absorbs 40.7 kJ
+                when it vaporizes at its normal boiling point.
+            </p>
+
+        </div>
+
+        <div class="phase-enthalpy-card thermal-lavender">
+
+            <h3>Enthalpy of Sublimation</h3>
+            <p>Solid → Gas</p>
+
+            <div class="thermal-formula">
+                q = nΔH<sub>sub</sub>
+            </div>
+
+            <p>
+                Sublimation occurs when a solid changes
+                directly into a gas without becoming liquid first.
+            </p>
+
+        </div>
+
+        <h3>Comparing the Energy Required</h3>
+
+        <div class="cal-bar-chart">
+
+            <div class="cal-bar-row">
+
+                <div class="cal-bar-label">
+                    <span>Fusion</span>
+                    <strong>6.01 kJ/mol</strong>
+                </div>
+
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill water-bar"
+                         style="width:14.77%"></div>
+                </div>
+
+            </div>
+
+            <div class="cal-bar-row">
+
+                <div class="cal-bar-label">
+                    <span>Vaporization</span>
+                    <strong>40.7 kJ/mol</strong>
+                </div>
+
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill copper-bar"
+                         style="width:100%"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p>
+            Vaporization requires much more energy than melting
+            because the molecules must separate much more completely.
+        </p>
+
+        <h3>What About the Reverse Process?</h3>
+
+        <div class="phase-table-wrap">
+
+            <table class="phase-data-table">
+
+                <thead>
+                    <tr>
+                        <th>Process</th>
+                        <th>ΔH for Water</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Melting</td>
+                        <td>+6.01 kJ/mol</td>
+                    </tr>
+                    <tr>
+                        <td>Freezing</td>
+                        <td>−6.01 kJ/mol</td>
+                    </tr>
+                    <tr>
+                        <td>Vaporization</td>
+                        <td>+40.7 kJ/mol</td>
+                    </tr>
+                    <tr>
+                        <td>Condensation</td>
+                        <td>−40.7 kJ/mol</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="cal-note">
+            Approximate values for water at its normal melting
+            and boiling points. Reverse processes have equal
+            magnitudes and opposite signs under the same conditions.
+        </p>
+
+    </section>
+
+    <!-- EQUATION GUIDE -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>Which Equation Should I Use?</h2>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 340 330"
+                 role="img" aria-label="Equation selection guide for temperature and phase changes">
+
+                <rect x="65" y="10" width="210" height="55"
+                      rx="14" fill="#E5D5FA"/>
+
+                <g fill="#59466C" text-anchor="middle"
+                   font-size="13" font-weight="800">
+
+                    <text x="170" y="32">Is the temperature</text>
+                    <text x="170" y="49">changing?</text>
+
+                </g>
+
+                <path d="M170 65 V82 H83 V91
+                         M170 82 H257 V91"
+                      fill="none" stroke="#9673C7"
+                      stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round"/>
+
+                <text x="83" y="110" text-anchor="middle"
+                      font-size="13" font-weight="800"
+                      fill="#476A9B">Yes</text>
+
+                <text x="257" y="110" text-anchor="middle"
+                      font-size="13" font-weight="800"
+                      fill="#AD526D">No</text>
+
+                <path d="M83 119 V135 m-5 -5 l5 5 5 -5
+                         M257 119 V135 m-5 -5 l5 5 5 -5"
+                      fill="none" stroke="#9673C7"
+                      stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round"/>
+
+                <rect x="5" y="145" width="156" height="175"
+                      rx="15" fill="#DCE8FA"/>
+
+                <rect x="179" y="145" width="156" height="175"
+                      rx="15" fill="#FAD4E2"/>
+
+                <g text-anchor="middle" fill="#59466C">
+
+                    <text x="83" y="168" font-size="12"
+                          font-weight="800">Heating or cooling</text>
+
+                    <text x="257" y="168" font-size="12"
+                          font-weight="800">During a phase change</text>
+
+                    <path d="M30 235 V184 M30 235 H140
+                             M204 235 V184 M204 235 H314"
+                          stroke="#8876A0" stroke-width="1.2"
+                          fill="none"/>
+
+                    <path d="M40 225 L130 190"
+                          stroke="#6085B7" stroke-width="3.5"
+                          stroke-linecap="round"/>
+
+                    <path d="M214 208 H304"
+                          stroke="#C7758D" stroke-width="3.5"
+                          stroke-linecap="round"/>
+
+                    <rect x="17" y="248" width="132" height="36"
+                          rx="10" fill="white"/>
+
+                    <rect x="191" y="248" width="132" height="36"
+                          rx="10" fill="white"/>
+
+                    <text x="83" y="271" font-size="17"
+                          font-weight="800">q = mcΔT</text>
+
+                    <text x="257" y="271" font-size="17"
+                          font-weight="800">q = nΔH</text>
+
+                    <text x="83" y="305"
+                          font-size="10">Sloped sections</text>
+
+                    <text x="257" y="305"
+                          font-size="10">Flat sections</text>
+
+                </g>
+
+            </svg>
+
+        </div>
+
+        <p>
+            If the temperature stays constant, check whether
+            a phase change is actually occurring. A sample
+            that simply remains unchanged does not necessarily
+            absorb or release heat.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>Temperature Change</h3>
+
+                <div class="thermal-formula">q = mcΔT</div>
+
+                <p>m = mass in grams</p>
+                <p>c = specific heat capacity</p>
+                <p>ΔT = T<sub>f</sub> − T<sub>i</sub></p>
+                <strong>q is in joules.</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-pink">
+
+                <h3>Phase Change</h3>
+
+                <div class="thermal-formula">q = nΔH</div>
+
+                <p>n = amount in moles</p>
+                <p>ΔH = molar enthalpy of phase change</p>
+                <strong>q is in kJ if ΔH is in kJ/mol.</strong>
+
+            </div>
+
+        </div>
+
+        <h3>What If Enthalpy Is Given in J/g?</h3>
+
+        <p>
+            Sometimes a problem gives the energy required
+            per gram instead of per mole.
+        </p>
+
+        <div class="thermal-formula">
+            q = mL
+        </div>
+
+        <p>
+            L is the specific latent heat in J/g.
+            In this case, multiply by mass instead of moles.
+        </p>
+
+        <div class="equilibrium-reminder">
+            <h3>Check the units first!</h3>
+            <p>
+                Use moles with kJ/mol and grams with J/g.
+                Both equations describe the same type of energy transfer.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- HEATING CURVES -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Understanding Heating Curves</h2>
+
+        <p>
+            A heating curve shows how the temperature
+            of a substance changes as energy is added.
+        </p>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 340 250"
+                 role="img" aria-label="Five stages of a heating curve">
+
+                <path d="M43 15 V195 H325"
+                      class="phase-axis"/>
+
+                <path d="M43 160 H320 M43 60 H320"
+                      class="phase-guide"/>
+
+                <g fill="#806A92" font-size="10"
+                   text-anchor="end">
+                    <text x="35" y="194">−20</text>
+                    <text x="35" y="164">0</text>
+                    <text x="35" y="64">100</text>
+                    <text x="35" y="24">120</text>
+                </g>
+
+                <path d="M48 190 L88 160"
+                      class="phase-slope"/>
+
+                <path d="M88 160 H133"
+                      class="phase-flat"/>
+
+                <path d="M133 160 L190 60"
+                      class="phase-slope"/>
+
+                <path d="M190 60 H275"
+                      class="phase-flat"/>
+
+                <path d="M275 60 L320 20"
+                      class="phase-slope"/>
+
+                <g font-size="11" font-weight="800"
+                   text-anchor="middle">
+
+                    <circle cx="65" cy="153" r="10" fill="#82B1D9"/>
+                    <text x="65" y="157" fill="white">1</text>
+
+                    <circle cx="110" cy="139" r="10" fill="#C7758D"/>
+                    <text x="110" y="143" fill="white">2</text>
+
+                    <circle cx="145" cy="104" r="10" fill="#82B1D9"/>
+                    <text x="145" y="108" fill="white">3</text>
+
+                    <circle cx="232" cy="38" r="10" fill="#C7758D"/>
+                    <text x="232" y="42" fill="white">4</text>
+
+                    <circle cx="310" cy="68" r="10" fill="#82B1D9"/>
+                    <text x="310" y="72" fill="white">5</text>
+
+                </g>
+
+                <text x="12" y="105"
+                      transform="rotate(-90 12 105)"
+                      text-anchor="middle"
+                      class="phase-axis-label">
+                    Temperature (°C)
+                </text>
+
+                <text x="185" y="222" text-anchor="middle"
+                      class="phase-axis-label">
+                    Energy added
+                </text>
+
+                <text x="185" y="241" text-anchor="middle"
+                      font-size="10" fill="#806A92">
+                    Schematic — not to scale
+                </text>
+
+            </svg>
+
+        </div>
+
+        <div class="phase-stage-list">
+
+            <div class="phase-stage-item thermal-blue">
+                <span>1</span>
+                <div>
+                    <h3>Heating Ice</h3>
+                    <p>Temperature increases from −20°C to 0°C.</p>
+                    <strong>q = mc<sub>ice</sub>ΔT</strong>
+                </div>
+            </div>
+
+            <div class="phase-stage-item thermal-pink">
+                <span>2</span>
+                <div>
+                    <h3>Melting</h3>
+                    <p>Ice and liquid water coexist at 0°C.</p>
+                    <strong>q = nΔH<sub>fus</sub></strong>
+                </div>
+            </div>
+
+            <div class="phase-stage-item thermal-blue">
+                <span>3</span>
+                <div>
+                    <h3>Heating Liquid Water</h3>
+                    <p>Temperature increases from 0°C to 100°C.</p>
+                    <strong>q = mc<sub>water</sub>ΔT</strong>
+                </div>
+            </div>
+
+            <div class="phase-stage-item thermal-pink">
+                <span>4</span>
+                <div>
+                    <h3>Vaporization</h3>
+                    <p>Liquid water and vapor coexist at 100°C.</p>
+                    <strong>q = nΔH<sub>vap</sub></strong>
+                </div>
+            </div>
+
+            <div class="phase-stage-item thermal-blue">
+                <span>5</span>
+                <div>
+                    <h3>Heating Water Vapor</h3>
+                    <p>Temperature increases above 100°C.</p>
+                    <strong>q = mc<sub>vapor</sub>ΔT</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="cal-note">
+            The temperatures shown apply to pure water
+            at approximately 1 atm of pressure.
+        </p>
+
+        <h3>What Does the Slope Tell Us?</h3>
+
+        <p>
+            On a graph of temperature versus energy added,
+            a steeper slope means a larger temperature change
+            for the same amount of energy.
+        </p>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 320 200"
+                 role="img" aria-label="Comparing slopes for equal masses of two materials">
+
+                <path d="M42 15 V165 H305"
+                      class="phase-axis"/>
+
+                <path d="M50 150 L265 35"
+                      stroke="#C7758D" stroke-width="4"
+                      fill="none" stroke-linecap="round"/>
+
+                <path d="M50 150 L265 115"
+                      stroke="#6085B7" stroke-width="4"
+                      fill="none" stroke-linecap="round"/>
+
+                <text x="275" y="30" font-size="12"
+                      font-weight="800" fill="#AD526D">A</text>
+
+                <text x="275" y="112" font-size="12"
+                      font-weight="800" fill="#476A9B">B</text>
+
+                <text x="12" y="90"
+                      transform="rotate(-90 12 90)"
+                      text-anchor="middle"
+                      class="phase-axis-label">Temperature</text>
+
+                <text x="175" y="190"
+                      text-anchor="middle"
+                      class="phase-axis-label">Energy added</text>
+
+            </svg>
+
+        </div>
+
+        <p>
+            If the samples have equal masses, substance A
+            has the lower specific heat capacity because
+            its temperature changes more for the same energy input.
+        </p>
+
+        <div class="thermal-formula">
+            Slope = 1/(mc)
+        </div>
+
+        <p>
+            A longer flat section means more energy is required
+            for that phase change, provided the energy axis
+            is drawn to scale.
+        </p>
+
+        <details class="phase-quick-check">
+            <summary>
+                Quick Check: What happens to temperature during boiling?
+            </summary>
+            <p>
+                It remains constant while both liquid and gas
+                coexist at constant pressure. Energy continues
+                to be absorbed.
+            </p>
+        </details>
+
+    </section>
+
+    <!-- COOLING CURVES -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>Understanding Cooling Curves</h2>
+
+        <p>
+            Cooling curves show the reverse process.
+            As energy is removed, a gas may condense,
+            a liquid may freeze, and the temperature decreases
+            between phase changes.
+        </p>
+
+        <div class="equilibrium-visual">
+
+            <svg viewBox="0 0 340 240"
+                 role="img" aria-label="Cooling curve showing condensation and freezing">
+
+                <path d="M43 15 V190 H325"
+                      class="phase-axis"/>
+
+                <path d="M43 55 H320 M43 155 H320"
+                      class="phase-guide"/>
+
+                <g font-size="10" fill="#806A92"
+                   text-anchor="end">
+                    <text x="35" y="24">120</text>
+                    <text x="35" y="59">100</text>
+                    <text x="35" y="159">0</text>
+                    <text x="35" y="189">−20</text>
+                </g>
+
+                <path d="M48 20 L85 55"
+                      class="phase-slope"/>
+
+                <path d="M85 55 H175"
+                      class="phase-flat"/>
+
+                <path d="M175 55 L235 155"
+                      class="phase-slope"/>
+
+                <path d="M235 155 H285"
+                      class="phase-flat"/>
+
+                <path d="M285 155 L320 185"
+                      class="phase-slope"/>
+
+                <text x="130" y="39" text-anchor="middle"
+                      font-size="11" fill="#AD526D">
+                    Condensation
+                </text>
+
+                <text x="260" y="139" text-anchor="middle"
+                      font-size="11" fill="#AD526D">
+                    Freezing
+                </text>
+
+                <text x="12" y="105"
+                      transform="rotate(-90 12 105)"
+                      text-anchor="middle"
+                      class="phase-axis-label">
+                    Temperature (°C)
+                </text>
+
+                <text x="185" y="215" text-anchor="middle"
+                      class="phase-axis-label">
+                    Energy removed
+                </text>
+
+                <text x="185" y="233" text-anchor="middle"
+                      font-size="10" fill="#806A92">
+                    Schematic — not to scale
+                </text>
+
+            </svg>
+
+        </div>
+
+        <div class="thermal-formula">
+            q is negative when the sample releases heat.
+        </div>
+
+        <p>
+            During freezing and condensation, the temperature
+            stays constant while the substance releases energy.
+        </p>
+
+    </section>
+
+    <!-- REFERENCE VALUES -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Useful Values for Water</h2>
+
+        <div class="phase-table-wrap">
+
+            <table class="phase-data-table">
+
+                <thead>
+                    <tr>
+                        <th>Property</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Molar mass</td>
+                        <td>18.015 g/mol</td>
+                    </tr>
+                    <tr>
+                        <td>Specific heat of ice</td>
+                        <td>2.09 J/(g·°C)</td>
+                    </tr>
+                    <tr>
+                        <td>Specific heat of water</td>
+                        <td>4.184 J/(g·°C)</td>
+                    </tr>
+                    <tr>
+                        <td>Specific heat of vapor</td>
+                        <td>2.01 J/(g·°C)</td>
+                    </tr>
+                    <tr>
+                        <td>Enthalpy of fusion</td>
+                        <td>6.01 kJ/mol</td>
+                    </tr>
+                    <tr>
+                        <td>Enthalpy of vaporization</td>
+                        <td>40.7 kJ/mol</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="cal-note">
+            These approximate values are used throughout
+            this lesson. Use the values supplied by a question
+            when they are different.
+        </p>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card thermal-lab" id="lab">
+
+        <h2>🧪 Heating and Cooling Curve Lab</h2>
+
+        <p>
+            Explore how energy affects temperature and physical state.
+            Switch between heating and cooling to compare both processes.
+        </p>
+
+        <div class="thermal-panel">
+
+            <div class="phase-mode-buttons">
+
+                <button id="phase-heating" type="button"
+                        class="phase-mode active"
+                        aria-pressed="true">
+                    Heating
+                </button>
+
+                <button id="phase-cooling" type="button"
+                        class="phase-mode"
+                        aria-pressed="false">
+                    Cooling
+                </button>
+
+            </div>
+
+            <!-- Sample illustration -->
+
+            <svg id="phase-sample-diagram"
+                 viewBox="0 0 340 255"
+                 role="img"
+                 aria-label="Water sample and thermometer">
+
+                <rect x="5" y="5" width="330" height="245"
+                      rx="18" fill="#F8F4FC"/>
+
+                <g id="phase-beaker-group">
+
+                    <use href="#phase-beaker"
+                         x="10" y="15"
+                         width="200" height="210"/>
+
+                    <path id="phase-water-level"
+                          fill="#B5D5F0"
+                          style="display:none;"/>
+
+                    <g id="phase-ice-group">
+
+                        <use href="#phase-ice" x="55" y="150"
+                             width="40" height="40"/>
+
+                        <use href="#phase-ice" x="110" y="150"
+                             width="40" height="40"/>
+
+                        <use href="#phase-ice" x="78" y="105"
+                             width="40" height="40"/>
+
+                        <use href="#phase-ice" x="125" y="100"
+                             width="40" height="40"/>
+
+                    </g>
+
+                </g>
+
+                <g id="phase-vapor-group"
+                   style="display:none;">
+
+                    <rect id="phase-vapor-outline"
+                          x="30" y="35" width="160" height="175"
+                          rx="16" fill="white" fill-opacity=".4"
+                          stroke="#8876A0" stroke-width="1.5"
+                          stroke-dasharray="5 5"/>
+
+                    <use href="#phase-molecule"
+                         x="45" y="48" width="25" height="25"/>
+
+                    <use href="#phase-molecule"
+                         x="135" y="58" width="25" height="25"/>
+
+                    <use href="#phase-molecule"
+                         x="85" y="90" width="25" height="25"/>
+
+                    <use href="#phase-molecule"
+                         x="145" y="120" width="25" height="25"/>
+
+                    <use href="#phase-molecule"
+                         x="50" y="145" width="25" height="25"/>
+
+                    <use href="#phase-molecule"
+                         x="110" y="175" width="25" height="25"/>
+
+                </g>
+
+                <text id="phase-sample-label"
+                      x="110" y="238"
+                      class="cal-svg-label">100 g H₂O</text>
+
+                <!-- Thermometer -->
+
+                <path d="M253 170 V37
+                         A17 17 0 0 1 287 37
+                         V170
+                         A27 27 0 1 1 253 170Z"
+                      fill="white" stroke="#59466C"
+                      stroke-width="1.8"/>
+
+                <rect x="265" y="35" width="10" height="155"
+                      rx="5" fill="#F0EAF5"/>
+
+                <rect id="phase-thermometer-liquid"
+                      x="265" y="160" width="10" height="30"
+                      rx="5" fill="#6085B7"/>
+
+                <circle id="phase-thermometer-bulb"
+                        cx="270" cy="192" r="19"
+                        fill="#6085B7"/>
+
+                <g stroke="#806A92" stroke-width="1">
+
+                    <path d="M279 160 H285"/>
+                    <path d="M279 142 H285"/>
+                    <path d="M279 124 H285"/>
+                    <path d="M279 106 H285"/>
+                    <path d="M279 88 H285"/>
+                    <path d="M279 70 H285"/>
+                    <path d="M279 52 H285"/>
+                    <path d="M279 34 H285"/>
+
+                </g>
+
+                <g font-size="10" fill="#59466C">
+
+                    <text x="294" y="164">−20</text>
+                    <text x="294" y="146">0</text>
+                    <text x="294" y="128">20</text>
+                    <text x="294" y="110">40</text>
+                    <text x="294" y="92">60</text>
+                    <text x="294" y="74">80</text>
+                    <text x="294" y="56">100</text>
+                    <text x="294" y="38">120</text>
+
+                    <text x="240" y="25">°C</text>
+
+                </g>
+
+                <text id="phase-svg-temperature"
+                      x="270" y="238"
+                      class="cal-svg-label">−20°C</text>
+
+            </svg>
+
+            <!-- Dynamic graph -->
+
+            <div class="phase-graph-container">
+
+                <svg id="phase-lab-graph"
+                     viewBox="0 0 340 245"
+                     role="img"
+                     aria-label="Interactive heating or cooling curve">
+
+                    <g id="phase-grid-lines"></g>
+
+                    <path d="M43 15 V190 H325"
+                          class="phase-axis"/>
+
+                    <g id="phase-curve-segments"></g>
+
+                    <line id="phase-current-guide"
+                          stroke="#9673C7"
+                          stroke-width="1.5"
+                          stroke-dasharray="4 3"/>
+
+                    <circle id="phase-current-point"
+                            cx="43" cy="190" r="6"
+                            fill="#9673C7"
+                            stroke="white" stroke-width="2"/>
+
+                    <g id="phase-energy-ticks"></g>
+
+                    <text x="12" y="103"
+                          transform="rotate(-90 12 103)"
+                          text-anchor="middle"
+                          class="phase-axis-label">
+                        Temperature (°C)
+                    </text>
+
+                    <text id="phase-energy-axis"
+                          x="185" y="230"
+                          text-anchor="middle"
+                          class="phase-axis-label">
+                        Energy added (kJ)
+                    </text>
+
+                </svg>
+
+                <div class="phase-legend">
+
+                    <span>
+                        <i class="phase-dot phase-blue-dot"></i>
+                        Temperature change
+                    </span>
+
+                    <span>
+                        <i class="phase-dot phase-pink-dot"></i>
+                        Phase change
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+
+            <div class="equilibrium-control">
+
+                <label for="phase-mass">
+                    Sample mass
+                    <span id="phase-mass-value">100 g</span>
+                </label>
+
+                <input type="range"
+                       class="equilibrium-slider"
+                       id="phase-mass"
+                       min="25" max="200"
+                       step="25" value="100">
+
+            </div>
+
+            <div class="equilibrium-control">
+
+                <label for="phase-energy">
+                    <span id="phase-energy-label">Energy added</span>
+                    <span id="phase-energy-value">0 kJ</span>
+                </label>
+
+                <input type="range"
+                       class="equilibrium-slider"
+                       id="phase-energy"
+                       min="0" max="100"
+                       step="0.01" value="0">
+
+            </div>
+
+            <div class="thermal-grid">
+
+                <div class="thermal-mini thermal-blue">
+
+                    <p>Temperature</p>
+                    <h2 id="phase-temperature">−20°C</h2>
+
+                </div>
+
+                <div class="thermal-mini thermal-lavender">
+
+                    <p>Current Stage</p>
+                    <h3 id="phase-stage-name">Heating ice</h3>
+
+                </div>
+
+            </div>
+
+            <div class="phase-result-panel"
+                 id="phase-result-panel">
+
+                <h3 id="phase-process-name">Heating ice</h3>
+
+                <p id="phase-explanation">
+                    The temperature of the ice increases
+                    as it absorbs energy.
+                </p>
+
+                <div class="thermal-formula"
+                     id="phase-equation">
+                    q = mcΔT
+                </div>
+
+                <div class="phase-progress-track">
+
+                    <div id="phase-stage-progress"></div>
+
+                </div>
+
+                <p id="phase-progress-label">
+                    0% of current stage
+                </p>
+
+                <div class="phase-composition">
+
+                    <div>
+                        <span>Solid</span>
+                        <strong id="phase-solid-percent">100%</strong>
+                    </div>
+
+                    <div>
+                        <span>Liquid</span>
+                        <strong id="phase-liquid-percent">0%</strong>
+                    </div>
+
+                    <div>
+                        <span>Gas</span>
+                        <strong id="phase-gas-percent">0%</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Energy breakdown -->
+
+            <div class="phase-energy-breakdown">
+
+                <h3>Energy Breakdown</h3>
+
+                <div id="phase-breakdown-rows"></div>
+
+                <div class="phase-total-row">
+
+                    <strong>Total heat transferred</strong>
+
+                    <strong id="phase-total-heat">0 kJ</strong>
+
+                </div>
+
+            </div>
+
+            <div class="phase-action-buttons">
+
+                <button id="phase-next" type="button">
+                    Next Stage →
+                </button>
+
+                <button id="phase-reset" type="button">
+                    Reset Lab
+                </button>
+
+            </div>
+
+            <p class="cal-note">
+                Idealized model of pure water at 1 atm.
+                Specific heat capacities are treated as constant.
+                Heating starts at −20°C and cooling starts at 120°C.
+                The sample illustration is schematic, and the
+                gas region represents phase composition rather
+                than vapor trapped inside an open beaker.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <section id="examples">
+
+        <h2>📝 Worked Examples</h2>
+
+        <p>
+            Start with single-step problems, then work your way
+            toward complete heating and cooling curve calculations.
+        </p>
+
+        <!-- LEVEL 1 -->
+
+        <div class="phase-level-heading thermal-blue">
+
+            <h3>Level 1 — Foundations</h3>
+            <p>Learn how to use each equation on its own.</p>
+
+        </div>
+
+        <!-- EXAMPLE 1 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 1</span>
+
+            <h2>Melting Ice</h2>
+
+            <p class="example-description">
+                How much energy is needed to melt 36.0 g
+                of ice at 0°C?
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-blue">
+                    <p>Mass</p>
+                    <h3>36.0 g</h3>
+                </div>
+
+                <div class="example-data-card example-lavender">
+                    <p>ΔH of fusion</p>
+                    <strong>6.01 kJ/mol</strong>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Convert grams to moles</h3>
+                </div>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+                        <span>n =</span>
+                        <div class="composition-fraction">
+                            <span>36.0 g</span>
+                            <span>18.015 g/mol</span>
+                        </div>
+                    </div>
+
+                    <p>n ≈ 2.00 mol</p>
+
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Use the phase change equation</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q = nΔH<sub>fus</sub></p>
+                    <p>q = (36.0/18.015)(6.01)</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>+12.0 kJ</h2>
+            </div>
+
+        </div>
+
+        <!-- EXAMPLE 2 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 2</span>
+
+            <h2>Vaporizing Water</h2>
+
+            <p class="example-description">
+                Calculate the heat required to vaporize
+                54.0 g of liquid water at 100°C.
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Convert mass into moles</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>n = 54.0/18.015</p>
+                    <p>n ≈ 3.00 mol</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">2</span>
+                    <h3>Use enthalpy of vaporization</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q = nΔH<sub>vap</sub></p>
+                    <p>q = (54.0/18.015)(40.7)</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>+122 kJ</h2>
+            </div>
+
+            <p>
+                Vaporization requires energy to separate
+                water molecules into the gas phase.
+            </p>
+
+        </div>
+
+        <!-- EXAMPLE 3 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 3</span>
+
+            <h2>Heat Released During Freezing</h2>
+
+            <p class="example-description">
+                Calculate the heat transferred when
+                45.0 g of water freezes at 0°C.
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Determine the sign</h3>
+                </div>
+
+                <p>
+                    Freezing is the reverse of melting,
+                    so its enthalpy change is negative.
+                </p>
+
+                <div class="example-math-box">
+                    ΔH<sub>freezing</sub> = −6.01 kJ/mol
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Calculate the heat transferred</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>n = 45.0/18.015</p>
+                    <p>q = (45.0/18.015)(−6.01)</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>−15.0 kJ</h2>
+            </div>
+
+            <p>The water releases 15.0 kJ of heat.</p>
+
+        </div>
+
+        <!-- EXAMPLE 4 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 4</span>
+
+            <h2>Finding the Mass Vaporized</h2>
+
+            <p class="example-description">
+                A sample of water at 100°C absorbs
+                81.4 kJ of heat during vaporization.
+                What mass of water is vaporized?
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Solve for moles</h3>
+                </div>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+                        <span>n =</span>
+                        <div class="composition-fraction">
+                            <span>q</span>
+                            <span>ΔH<sub>vap</sub></span>
+                        </div>
+                    </div>
+
+                    <p>n = 81.4/40.7 = 2.00 mol</p>
+
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">2</span>
+                    <h3>Convert moles into grams</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>m = nM</p>
+                    <p>m = (2.00)(18.015)</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>36.0 g</h2>
+            </div>
+
+        </div>
+
+        <!-- LEVEL 2 -->
+
+        <div class="phase-level-heading thermal-lavender">
+
+            <h3>Level 2 — Applying Concepts</h3>
+            <p>Interpret graphs and identify what happens to a sample.</p>
+
+        </div>
+
+        <!-- EXAMPLE 5 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 5</span>
+
+            <h2>Interpreting a Heating Curve</h2>
+
+            <p class="example-description">
+                A pure substance is heated at constant pressure.
+                Which section represents vaporization?
+            </p>
+
+            <div class="phase-example-graph">
+
+                <svg viewBox="0 0 320 205"
+                     role="img" aria-label="Heating curve with sections A through E">
+
+                    <path d="M35 15 V175 H310"
+                          class="phase-axis"/>
+
+                    <path d="M40 170 L80 140"
+                          class="phase-slope"/>
+
+                    <path d="M80 140 H125"
+                          class="phase-flat"/>
+
+                    <path d="M125 140 L175 55"
+                          class="phase-slope"/>
+
+                    <path d="M175 55 H255"
+                          class="phase-flat"/>
+
+                    <path d="M255 55 L300 20"
+                          class="phase-slope"/>
+
+                    <g font-size="13" font-weight="800"
+                       text-anchor="middle" fill="#59466C">
+
+                        <text x="57" y="140">A</text>
+                        <text x="102" y="122">B</text>
+                        <text x="135" y="87">C</text>
+                        <text x="215" y="36">D</text>
+                        <text x="287" y="67">E</text>
+
+                    </g>
+
+                    <text x="10" y="95"
+                          transform="rotate(-90 10 95)"
+                          text-anchor="middle"
+                          class="phase-axis-label">Temperature</text>
+
+                    <text x="170" y="195"
+                          text-anchor="middle"
+                          class="phase-axis-label">Energy added</text>
+
+                </svg>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Find the flat sections</h3>
+                </div>
+
+                <p>
+                    Sections B and D represent phase changes
+                    because temperature stays constant.
+                </p>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">2</span>
+                    <h3>Identify the second phase change</h3>
+                </div>
+
+                <p>
+                    The first flat section is melting.
+                    The second is vaporization.
+                </p>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>Section D</h2>
+            </div>
+
+        </div>
+
+        <!-- EXAMPLE 6 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 6</span>
+
+            <h2>Comparing Specific Heat Capacities</h2>
+
+            <p class="example-description">
+                Two 100 g samples absorb 1,000 J of heat.
+                Sample A increases by 20°C, while sample B
+                increases by 5°C. Which has the greater
+                specific heat capacity?
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-pink">
+                    <p>Sample A</p>
+                    <h3>+20°C</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Sample B</p>
+                    <h3>+5°C</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Calculate specific heat for A</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>c = q/(mΔT)</p>
+                    <p>c<sub>A</sub> = 1000/[(100)(20)]</p>
+                    <p>c<sub>A</sub> = 0.50 J/(g·°C)</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Calculate specific heat for B</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>c<sub>B</sub> = 1000/[(100)(5)]</p>
+                    <p>c<sub>B</sub> = 2.0 J/(g·°C)</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>Sample B</h2>
+            </div>
+
+            <p>
+                Sample B has four times the specific heat
+                capacity of sample A. Its heating curve would
+                have a smaller slope.
+            </p>
+
+        </div>
+
+        <!-- EXAMPLE 7 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 7</span>
+
+            <h2>Has All the Ice Melted?</h2>
+
+            <p class="example-description">
+                A 36.0 g sample of ice at 0°C absorbs
+                6.00 kJ of heat. What is its final physical state?
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Find the energy needed to melt everything</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q = nΔH<sub>fus</sub></p>
+                    <p>q = (36.0/18.015)(6.01)</p>
+                    <p>q ≈ 12.01 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Compare available and required energy</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>Energy supplied = 6.00 kJ</p>
+                    <p>Energy required ≈ 12.01 kJ</p>
+                </div>
+
+                <p>
+                    There is only enough energy to melt
+                    approximately half the sample.
+                </p>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">3</span>
+                    <h3>Calculate the mass melted</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>n = 6.00/6.01</p>
+                    <p>m = (6.00/6.01)(18.015)</p>
+                    <p>m ≈ 18.0 g</p>
+                </div>
+
+            </div>
+
+            <div class="phase-composition-demo">
+
+                <div class="phase-composition-bar">
+                    <div class="phase-solid-half"></div>
+                    <div class="phase-liquid-half"></div>
+                </div>
+
+                <div class="phase-composition-labels">
+                    <span>50% ice</span>
+                    <span>50% liquid</span>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>Ice and water at 0°C</h2>
+            </div>
+
+            <p>
+                The sample contains approximately 18.0 g of ice
+                and 18.0 g of liquid water.
+            </p>
+
+        </div>
+
+        <!-- LEVEL 3 -->
+
+        <div class="phase-level-heading thermal-pink">
+
+            <h3>Level 3 — Multi-Step Calculations</h3>
+            <p>Break each process into smaller stages.</p>
+
+        </div>
+
+        <!-- EXAMPLE 8 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 8</span>
+
+            <h2>Heating and Melting Ice</h2>
+
+            <p class="example-description">
+                Calculate the total energy required to convert
+                36.0 g of ice at −10.0°C into liquid water at 0°C.
+            </p>
+
+            <div class="phase-process-path">
+
+                <div class="thermal-blue">
+                    <strong>Ice</strong>
+                    <span>−10°C</span>
+                </div>
+
+                <span class="phase-path-arrow">→</span>
+
+                <div class="thermal-lavender">
+                    <strong>Ice</strong>
+                    <span>0°C</span>
+                </div>
+
+                <span class="phase-path-arrow">→</span>
+
+                <div class="thermal-pink">
+                    <strong>Water</strong>
+                    <span>0°C</span>
+                </div>
+
+            </div>
+
+            <div class="phase-example-graph">
+
+                <svg viewBox="0 0 320 130"
+                     role="img" aria-label="Heating ice followed by melting">
+
+                    <path d="M35 10 V100 H305"
+                          class="phase-axis"/>
+
+                    <path d="M42 90 L105 35"
+                          class="phase-slope"/>
+
+                    <path d="M105 35 H295"
+                          class="phase-flat"/>
+
+                    <text x="55" y="48" font-size="12"
+                          fill="#476A9B">q₁</text>
+
+                    <text x="200" y="23" font-size="12"
+                          fill="#AD526D"
+                          text-anchor="middle">q₂</text>
+
+                    <text x="27" y="94" font-size="10"
+                          text-anchor="end" fill="#806A92">−10</text>
+
+                    <text x="27" y="39" font-size="10"
+                          text-anchor="end" fill="#806A92">0</text>
+
+                    <text x="170" y="120"
+                          text-anchor="middle"
+                          class="phase-axis-label">Energy added</text>
+
+                </svg>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">1</span>
+                    <h3>Warm the ice to 0°C</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q₁ = mc<sub>ice</sub>ΔT</p>
+                    <p>q₁ = (36.0)(2.09)(10.0)</p>
+                    <p>q₁ = 752.4 J = 0.7524 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">2</span>
+                    <h3>Melt the ice</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>n = 36.0/18.015</p>
+                    <p>q₂ = nΔH<sub>fus</sub></p>
+                    <p>q₂ ≈ 12.01 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">3</span>
+                    <h3>Add both energy values</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q<sub>total</sub> = q₁ + q₂</p>
+                    <p>q<sub>total</sub> ≈ 0.7524 + 12.01</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>+12.8 kJ</h2>
+            </div>
+
+        </div>
+
+        <!-- EXAMPLE 9 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 9</span>
+
+            <h2>Cooling and Condensing Steam</h2>
+
+            <p class="example-description">
+                Calculate the total heat transferred when
+                18.0 g of water vapor at 120°C becomes
+                liquid water at 25°C.
+            </p>
+
+            <div class="phase-process-path">
+
+                <div class="thermal-pink">
+                    <strong>Vapor</strong>
+                    <span>120°C</span>
+                </div>
+
+                <span class="phase-path-arrow">→</span>
+
+                <div class="thermal-lavender">
+                    <strong>Vapor</strong>
+                    <span>100°C</span>
+                </div>
+
+                <span class="phase-path-arrow">→</span>
+
+                <div class="thermal-blue">
+                    <strong>Water</strong>
+                    <span>100°C</span>
+                </div>
+
+                <span class="phase-path-arrow">→</span>
+
+                <div class="thermal-blue">
+                    <strong>Water</strong>
+                    <span>25°C</span>
+                </div>
+
+            </div>
+
+            <div class="phase-example-graph">
+
+                <svg viewBox="0 0 320 155"
+                     role="img" aria-label="Cooling steam, condensation and cooling liquid water">
+
+                    <path d="M35 10 V125 H305"
+                          class="phase-axis"/>
+
+                    <path d="M42 20 L85 45"
+                          class="phase-slope"/>
+
+                    <path d="M85 45 H220"
+                          class="phase-flat"/>
+
+                    <path d="M220 45 L295 115"
+                          class="phase-slope"/>
+
+                    <g font-size="12" text-anchor="middle">
+                        <text x="55" y="58" fill="#476A9B">q₁</text>
+                        <text x="152" y="30" fill="#AD526D">q₂</text>
+                        <text x="280" y="67" fill="#476A9B">q₃</text>
+                    </g>
+
+                    <text x="170" y="145"
+                          text-anchor="middle"
+                          class="phase-axis-label">Energy removed</text>
+
+                </svg>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">1</span>
+                    <h3>Cool the vapor to 100°C</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>ΔT = 100 − 120 = −20°C</p>
+                    <p>q₁ = (18.0)(2.01)(−20)</p>
+                    <p>q₁ = −723.6 J</p>
+                    <p>q₁ = −0.7236 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">2</span>
+                    <h3>Condense the vapor</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q₂ = n(−ΔH<sub>vap</sub>)</p>
+                    <p>q₂ = (18.0/18.015)(−40.7)</p>
+                    <p>q₂ ≈ −40.67 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">3</span>
+                    <h3>Cool the liquid water</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>ΔT = 25 − 100 = −75°C</p>
+                    <p>q₃ = (18.0)(4.184)(−75)</p>
+                    <p>q₃ = −5648.4 J</p>
+                    <p>q₃ = −5.6484 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">4</span>
+                    <h3>Add all three values</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q<sub>total</sub> = q₁ + q₂ + q₃</p>
+                    <p>q<sub>total</sub> ≈ −0.724 − 40.67 − 5.648</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>−47.0 kJ</h2>
+            </div>
+
+            <p>
+                All three stages release heat,
+                so every heat value is negative.
+            </p>
+
+        </div>
+
+        <!-- EXAMPLE 10 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 10</span>
+
+            <h2>The Complete Heating Curve</h2>
+
+            <p class="example-description">
+                Calculate the total energy required to convert
+                50.0 g of ice at −20.0°C into water vapor
+                at 120.0°C at 1 atm.
+            </p>
+
+            <div class="phase-example-graph">
+
+                <svg viewBox="0 0 340 220"
+                     role="img" aria-label="All five heating curve stages">
+
+                    <path d="M35 15 V185 H325"
+                          class="phase-axis"/>
+
+                    <path d="M40 180 L85 150"
+                          class="phase-slope"/>
+
+                    <path d="M85 150 H130"
+                          class="phase-flat"/>
+
+                    <path d="M130 150 L185 55"
+                          class="phase-slope"/>
+
+                    <path d="M185 55 H275"
+                          class="phase-flat"/>
+
+                    <path d="M275 55 L320 20"
+                          class="phase-slope"/>
+
+                    <g font-size="12" font-weight="800"
+                       text-anchor="middle">
+
+                        <text x="55" y="146" fill="#476A9B">q₁</text>
+                        <text x="107" y="132" fill="#AD526D">q₂</text>
+                        <text x="140" y="95" fill="#476A9B">q₃</text>
+                        <text x="230" y="36" fill="#AD526D">q₄</text>
+                        <text x="310" y="68" fill="#476A9B">q₅</text>
+
+                    </g>
+
+                    <text x="180" y="208"
+                          text-anchor="middle"
+                          class="phase-axis-label">
+                        Energy added
+                    </text>
+
+                </svg>
+
+            </div>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-lavender">
+                    <p>Mass</p>
+                    <h3>50.0 g</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Initial</p>
+                    <h3>−20°C</h3>
+                </div>
+
+                <div class="example-data-card example-pink">
+                    <p>Final</p>
+                    <h3>120°C</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">1</span>
+                    <h3>Heat the ice</h3>
+                </div>
+
+                <p>−20°C → 0°C</p>
+
+                <div class="example-math-box">
+                    <p>q₁ = mc<sub>ice</sub>ΔT</p>
+                    <p>q₁ = (50.0)(2.09)(20.0)</p>
+                    <p>q₁ = 2090 J = 2.090 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">2</span>
+                    <h3>Melt the ice</h3>
+                </div>
+
+                <p>Solid → Liquid at 0°C</p>
+
+                <div class="example-math-box">
+                    <p>n = 50.0/18.015</p>
+                    <p>q₂ = nΔH<sub>fus</sub></p>
+                    <p>q₂ ≈ 16.68 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">3</span>
+                    <h3>Heat the liquid water</h3>
+                </div>
+
+                <p>0°C → 100°C</p>
+
+                <div class="example-math-box">
+                    <p>q₃ = mc<sub>water</sub>ΔT</p>
+                    <p>q₃ = (50.0)(4.184)(100)</p>
+                    <p>q₃ = 20,920 J = 20.920 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">4</span>
+                    <h3>Vaporize the water</h3>
+                </div>
+
+                <p>Liquid → Gas at 100°C</p>
+
+                <div class="example-math-box">
+                    <p>q₄ = nΔH<sub>vap</sub></p>
+                    <p>q₄ = (50.0/18.015)(40.7)</p>
+                    <p>q₄ ≈ 112.96 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">5</span>
+                    <h3>Heat the water vapor</h3>
+                </div>
+
+                <p>100°C → 120°C</p>
+
+                <div class="example-math-box">
+                    <p>q₅ = mc<sub>vapor</sub>ΔT</p>
+                    <p>q₅ = (50.0)(2.01)(20.0)</p>
+                    <p>q₅ = 2010 J = 2.010 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">6</span>
+                    <h3>Add all five energy values</h3>
+                </div>
+
+                <div class="phase-table-wrap">
+
+                    <table class="phase-data-table">
+
+                        <thead>
+                            <tr>
+                                <th>Stage</th>
+                                <th>Energy (kJ)</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr><td>Heating ice</td><td>2.090</td></tr>
+                            <tr><td>Melting</td><td>16.68</td></tr>
+                            <tr><td>Heating water</td><td>20.920</td></tr>
+                            <tr><td>Vaporization</td><td>112.96</td></tr>
+                            <tr><td>Heating vapor</td><td>2.010</td></tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <div class="example-math-box">
+                    <p>q<sub>total</sub> = q₁ + q₂ + q₃ + q₄ + q₅</p>
+                    <p>q<sub>total</sub> ≈ 154.66 kJ</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>+155 kJ</h2>
+            </div>
+
+            <h3>Where Did Most of the Energy Go?</h3>
+
+            <div class="phase-total-energy-bar"
+                 role="img"
+                 aria-label="Vaporization accounts for approximately 73 percent of the total energy">
+
+                <div style="width:1.35%;background:#82B1D9;"></div>
+                <div style="width:10.79%;background:#BBA0DD;"></div>
+                <div style="width:13.53%;background:#A9C5E8;"></div>
+                <div style="width:73.03%;background:#C7758D;"></div>
+                <div style="width:1.30%;background:#806A92;"></div>
+
+            </div>
+
+            <p>
+                Approximately 73% of the total energy was used
+                during vaporization alone.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">1</span>
+            <div>
+                <h4>Using the wrong equation</h4>
+                <p>
+                    Use q = mcΔT for temperature changes and
+                    q = nΔH for phase changes with molar enthalpy.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">2</span>
+            <div>
+                <h4>Using the wrong specific heat capacity</h4>
+                <p>
+                    Ice, liquid water and water vapor have
+                    different specific heat capacities.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">3</span>
+            <div>
+                <h4>Forgetting to convert grams to moles</h4>
+                <p>
+                    When ΔH is given in kJ/mol, convert the
+                    sample mass to moles before multiplying.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">4</span>
+            <div>
+                <h4>Mixing joules and kilojoules</h4>
+                <p>
+                    Convert all energy values to the same unit
+                    before adding them.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">5</span>
+            <div>
+                <h4>Forgetting negative signs</h4>
+                <p>
+                    Freezing, condensation and deposition
+                    release heat. Their q values are negative.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">6</span>
+            <div>
+                <h4>Thinking chemical bonds break</h4>
+                <p>
+                    Phase changes affect intermolecular attractions.
+                    The chemical identity of the substance stays the same.
+                </p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">7</span>
+            <div>
+                <h4>Skipping stages</h4>
+                <p>
+                    Draw a heating or cooling curve first.
+                    Identify every stage between the initial
+                    and final states.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 8</span>
+            <span id="progress-percent">13%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            ENERGY OF PHASE CHANGES
+        </p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/phase-changes-lab.js"></script>
+<script src="../questions/phase-changes-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

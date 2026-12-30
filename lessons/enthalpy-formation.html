@@ -1,0 +1,1525 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enthalpy of Formation | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/endothermic-exothermic.css">
+    <link rel="stylesheet" href="../css/reaction-enthalpy.css">
+    <link rel="stylesheet" href="../css/enthalpy-formation.css">
+</head>
+
+<body class="thermal-page"
+      data-world-link="../worlds/thermal.html"
+      data-world-name="Thermal Springs">
+
+<main class="lesson-page">
+
+    <a href="../worlds/thermal.html" class="back-link">
+        ← Back to Thermal Springs
+    </a>
+
+    <section class="unit-banner">
+        <p>THERMAL SPRINGS · TOPIC 6.8</p>
+        <h1>Enthalpy of Formation</h1>
+        <p>Discover how energy changes when substances form.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- INTRODUCTION -->
+
+    <section class="lesson-card thermal-white" id="learn">
+
+        <h2>What Is Enthalpy of Formation?</h2>
+
+        <p>
+            When elements combine to form a substance,
+            energy can be absorbed or released.
+        </p>
+
+        <p>
+            For example, hydrogen and oxygen can combine
+            to form water.
+        </p>
+
+        <div class="formation-visual">
+
+            <svg viewBox="0 0 340 150"
+                 role="img"
+                 aria-label="Hydrogen and oxygen combining to form water">
+
+                <!-- Bonds -->
+
+                <g class="formation-bond">
+
+                    <path d="M25 48H62"/>
+
+                    <path d="M108 45H145
+                             M108 51H145"/>
+
+                    <path d="M272 35L242 70
+                             M272 35L302 70"/>
+
+                </g>
+
+                <!-- Hydrogen atoms -->
+
+                <g class="formation-hydrogen">
+
+                    <circle cx="25" cy="48" r="15"/>
+                    <circle cx="62" cy="48" r="15"/>
+
+                    <circle cx="242" cy="70" r="15"/>
+                    <circle cx="302" cy="70" r="15"/>
+
+                </g>
+
+                <!-- Oxygen atoms -->
+
+                <g class="formation-oxygen">
+
+                    <circle cx="108" cy="48" r="15"/>
+                    <circle cx="145" cy="48" r="15"/>
+                    <circle cx="272" cy="35" r="15"/>
+
+                </g>
+
+                <!-- Atom labels -->
+
+                <g class="formation-atom-label">
+
+                    <text x="25" y="53">H</text>
+                    <text x="62" y="53">H</text>
+
+                    <text x="108" y="53">O</text>
+                    <text x="145" y="53">O</text>
+
+                    <text x="272" y="40">O</text>
+
+                    <text x="242" y="75">H</text>
+                    <text x="302" y="75">H</text>
+
+                </g>
+
+                <text x="85" y="53"
+                      class="formation-svg-label">+</text>
+
+                <path d="M178 48H213
+                         M206 41L213 48L206 55"
+                      class="formation-arrow"/>
+
+                <g class="formation-svg-label">
+
+                    <text x="44" y="88">1 mol H₂</text>
+
+                    <text x="126" y="88">½ mol O₂</text>
+
+                    <text x="272" y="106">1 mol H₂O</text>
+
+                </g>
+
+                <g class="formation-svg-heading">
+
+                    <text x="85" y="134">Elements</text>
+
+                    <text x="272" y="134">Compound</text>
+
+                </g>
+
+            </svg>
+
+            <div class="enthalpy-equation">
+
+                H<sub>2</sub>(g) +
+                ½O<sub>2</sub>(g) →
+                H<sub>2</sub>O(l)
+
+            </div>
+
+            <p class="formation-small-note">
+                Molecular drawings represent molar amounts.
+            </p>
+
+        </div>
+
+        <div class="formation-energy thermal-pink">
+
+            <p>STANDARD ENTHALPY OF FORMATION</p>
+
+            <h2>−285.8 kJ/mol</h2>
+
+            <span>Energy is released as water forms.</span>
+
+        </div>
+
+        <p>
+            The <strong>standard enthalpy of formation</strong>
+            is the enthalpy change when exactly one mole
+            of a substance forms from its elements in
+            their standard reference states.
+        </p>
+
+        <h3>Understanding the Symbol</h3>
+
+        <div class="formation-symbol-grid">
+
+            <div class="thermal-mini thermal-lavender">
+                <h3>ΔH</h3>
+                <p>Enthalpy change</p>
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>°</h3>
+                <p>Standard state</p>
+            </div>
+
+            <div class="thermal-mini thermal-pink">
+                <h3>f</h3>
+                <p>Formation</p>
+            </div>
+
+        </div>
+
+        <div class="thermal-formula">
+            ΔH°<sub>f</sub>
+        </div>
+
+        <p class="formation-small-note">
+            Standard formation enthalpies in this lesson
+            are given at 298.15 K (25°C) and a standard
+            pressure of 1 bar.
+        </p>
+
+    </section>
+
+    <!-- FORMATION RULES -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Three Things to Remember</h2>
+
+        <div class="formation-rules">
+
+            <div class="formation-rule">
+
+                <span>1</span>
+
+                <div>
+                    <h3>One mole</h3>
+                    <p>
+                        The substance being formed must
+                        have a coefficient of 1.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="formation-rule">
+
+                <span>2</span>
+
+                <div>
+                    <h3>Elements</h3>
+                    <p>
+                        The reactants must be elements,
+                        not other compounds.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="formation-rule">
+
+                <span>3</span>
+
+                <div>
+                    <h3>Reference states</h3>
+                    <p>
+                        Each element must be in its
+                        standard reference form.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <h3>Why Does One Mole Matter?</h3>
+
+        <div class="formation-comparison">
+
+            <div class="thermal-mini thermal-lavender">
+
+                <h3>Formation Equation</h3>
+
+                <div class="formation-equation">
+
+                    H<sub>2</sub>(g) +
+                    ½O<sub>2</sub>(g) →
+                    H<sub>2</sub>O(l)
+
+                </div>
+
+                <strong>1 mole of water</strong>
+
+                <p>ΔH° = −285.8 kJ</p>
+
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>Regular Reaction Equation</h3>
+
+                <div class="formation-equation">
+
+                    2H<sub>2</sub>(g) +
+                    O<sub>2</sub>(g) →
+                    2H<sub>2</sub>O(l)
+
+                </div>
+
+                <strong>2 moles of water</strong>
+
+                <p>ΔH° = −571.6 kJ</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            Both equations are balanced. However, only
+            the first represents the standard formation
+            reaction for water because it forms exactly
+            one mole of product.
+        </p>
+
+        <div class="enthalpy-note">
+
+            <strong>Remember:</strong>
+            Fractional coefficients are allowed in
+            formation equations.
+
+        </div>
+
+        <details class="enthalpy-quick-check">
+
+            <summary>
+                Quick Check: Can a formation equation
+                produce two moles of a compound?
+            </summary>
+
+            <p>
+                No. A standard formation equation must
+                produce exactly one mole of the substance.
+                Divide the entire equation by two if needed.
+            </p>
+
+        </details>
+
+    </section>
+
+    <!-- REFERENCE STATES -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Formation Enthalpies of Elements</h2>
+
+        <p>
+            To measure enthalpy changes, we need a
+            starting point.
+        </p>
+
+        <p>
+            Elements in their standard reference states
+            are assigned a standard enthalpy of formation
+            of zero.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-lavender">
+
+                <h3>H<sub>2</sub>(g)</h3>
+                <p>Hydrogen</p>
+
+                <div class="formation-zero">
+                    0 kJ/mol
+                </div>
+
+            </div>
+
+            <div class="thermal-mini thermal-pink">
+
+                <h3>O<sub>2</sub>(g)</h3>
+                <p>Oxygen</p>
+
+                <div class="formation-zero">
+                    0 kJ/mol
+                </div>
+
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>N<sub>2</sub>(g)</h3>
+                <p>Nitrogen</p>
+
+                <div class="formation-zero">
+                    0 kJ/mol
+                </div>
+
+            </div>
+
+            <div class="thermal-mini formation-soft">
+
+                <h3>C(s)</h3>
+                <p>Graphite</p>
+
+                <div class="formation-zero">
+                    0 kJ/mol
+                </div>
+
+            </div>
+
+        </div>
+
+        <p>
+            This does not mean these substances contain
+            no energy. Zero is simply our reference point.
+        </p>
+
+        <h3>Not Every Form of an Element Is Zero</h3>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini formation-soft">
+
+                <h3>O<sub>2</sub>(g)</h3>
+
+                <p>Oxygen</p>
+
+                <strong>0 kJ/mol</strong>
+
+                <p>Standard reference state</p>
+
+            </div>
+
+            <div class="thermal-mini formation-soft">
+
+                <h3>O<sub>3</sub>(g)</h3>
+
+                <p>Ozone</p>
+
+                <strong>+142.7 kJ/mol</strong>
+
+                <p>Not the reference state</p>
+
+            </div>
+
+        </div>
+
+        <p>
+            Ozone is made entirely of oxygen atoms,
+            but it is not oxygen's standard reference form.
+            Therefore, its formation enthalpy is not zero.
+        </p>
+
+    </section>
+
+    <!-- REFERENCE TABLE -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Standard Enthalpies of Formation</h2>
+
+        <p>
+            Formation enthalpies are measured values
+            that we can look up and use in calculations.
+        </p>
+
+        <div class="formation-table-wrap">
+
+            <table class="formation-table">
+
+                <thead>
+
+                    <tr>
+                        <th>Substance</th>
+                        <th>ΔH°<sub>f</sub> (kJ/mol)</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>H₂(g)</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <td>O₂(g)</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <td>N₂(g)</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <td>C(s, graphite)</td>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <td>H₂O(l)</td>
+                        <td>−285.8</td>
+                    </tr>
+
+                    <tr>
+                        <td>H₂O(g)</td>
+                        <td>−241.8</td>
+                    </tr>
+
+                    <tr>
+                        <td>CO₂(g)</td>
+                        <td>−393.5</td>
+                    </tr>
+
+                    <tr>
+                        <td>CO(g)</td>
+                        <td>−110.5</td>
+                    </tr>
+
+                    <tr>
+                        <td>CH₄(g)</td>
+                        <td>−74.8</td>
+                    </tr>
+
+                    <tr>
+                        <td>NH₃(g)</td>
+                        <td>−46.1</td>
+                    </tr>
+
+                    <tr>
+                        <td>NO(g)</td>
+                        <td>+90.3</td>
+                    </tr>
+
+                    <tr>
+                        <td>O₃(g)</td>
+                        <td>+142.7</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="formation-small-note">
+            Representative values at 298.15 K.
+            Values may vary slightly between reference tables
+            because of rounding.
+        </p>
+
+        <h3>Physical States Matter</h3>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>H<sub>2</sub>O(l)</h3>
+
+                <svg viewBox="0 0 150 100"
+                     role="img"
+                     aria-label="Particles close together in liquid water">
+
+                    <rect x="8" y="8"
+                          width="134" height="84"
+                          rx="12" fill="#FFFFFF"/>
+
+                    <g fill="#B5D5F0"
+                       stroke="#82B1D9"
+                       stroke-width="1">
+
+                        <circle cx="34" cy="61" r="10"/>
+                        <circle cx="56" cy="65" r="10"/>
+                        <circle cx="78" cy="60" r="10"/>
+                        <circle cx="100" cy="65" r="10"/>
+                        <circle cx="122" cy="62" r="10"/>
+
+                        <circle cx="45" cy="42" r="10"/>
+                        <circle cx="68" cy="40" r="10"/>
+                        <circle cx="91" cy="43" r="10"/>
+                        <circle cx="114" cy="41" r="10"/>
+
+                    </g>
+
+                </svg>
+
+                <p>Liquid water</p>
+
+                <strong>−285.8 kJ/mol</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-lavender">
+
+                <h3>H<sub>2</sub>O(g)</h3>
+
+                <svg viewBox="0 0 150 100"
+                     role="img"
+                     aria-label="Particles spread apart in gaseous water">
+
+                    <rect x="8" y="8"
+                          width="134" height="84"
+                          rx="12" fill="#FFFFFF"/>
+
+                    <g fill="#B5D5F0"
+                       stroke="#82B1D9"
+                       stroke-width="1">
+
+                        <circle cx="29" cy="26" r="10"/>
+                        <circle cx="76" cy="24" r="10"/>
+                        <circle cx="121" cy="27" r="10"/>
+
+                        <circle cx="49" cy="50" r="10"/>
+                        <circle cx="99" cy="49" r="10"/>
+
+                        <circle cx="26" cy="76" r="10"/>
+                        <circle cx="59" cy="78" r="10"/>
+                        <circle cx="91" cy="75" r="10"/>
+                        <circle cx="125" cy="76" r="10"/>
+
+                    </g>
+
+                </svg>
+
+                <p>Water vapor</p>
+
+                <strong>−241.8 kJ/mol</strong>
+
+            </div>
+
+        </div>
+
+        <p class="formation-small-note">
+            Simplified particle diagrams, not to scale.
+        </p>
+
+        <p>
+            Water vapor has a higher enthalpy than liquid
+            water at the same temperature.
+        </p>
+
+        <p>
+            Forming liquid water releases more energy
+            than forming the same amount of gaseous water.
+        </p>
+
+        <div class="enthalpy-note">
+            Always match the physical state in the
+            chemical equation to the value in the table.
+        </div>
+
+    </section>
+
+    <!-- REACTION ENTHALPY -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Calculating Reaction Enthalpy</h2>
+
+        <p>
+            We can use formation enthalpies to find the
+            overall enthalpy change of a chemical reaction.
+        </p>
+
+        <p>
+            Think of the reactants as the starting point
+            and the products as the ending point.
+        </p>
+
+        <div class="formation-subtraction">
+
+            <div class="thermal-mini thermal-pink">
+                <h3>Products</h3>
+                <p>Final enthalpy</p>
+            </div>
+
+            <span>−</span>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>Reactants</h3>
+                <p>Initial enthalpy</p>
+            </div>
+
+        </div>
+
+        <div class="thermal-formula">
+
+            ΔH = H<sub>products</sub>
+            − H<sub>reactants</sub>
+
+        </div>
+
+        <h3>The AP Chemistry Equation</h3>
+
+        <div class="formation-main-formula">
+
+            ΔH°<sub>rxn</sub> =
+            ΣnΔH°<sub>f</sub>(products)
+            − ΣnΔH°<sub>f</sub>(reactants)
+
+        </div>
+
+        <div class="formation-rules">
+
+            <div class="formation-rule">
+
+                <span>Σ</span>
+
+                <div>
+                    <h3>Add together</h3>
+                    <p>
+                        Find the total formation enthalpy
+                        for each side of the equation.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="formation-rule">
+
+                <span>n</span>
+
+                <div>
+                    <h3>Balanced coefficients</h3>
+                    <p>
+                        Multiply each formation enthalpy
+                        by its coefficient.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <h3>Seeing the Energy Difference</h3>
+
+        <div class="formation-visual">
+
+            <svg viewBox="0 0 340 210"
+                 role="img"
+                 aria-label="Products at lower enthalpy than reactants">
+
+                <path d="M42 15V180H325"
+                      class="formation-axis"/>
+
+                <text transform="translate(15 100) rotate(-90)"
+                      class="formation-svg-label">
+                    Relative enthalpy
+                </text>
+
+                <path d="M65 48H140"
+                      class="formation-reactant-line"/>
+
+                <path d="M230 142H305"
+                      class="formation-product-line"/>
+
+                <path d="M140 48H190
+                         M190 142H230"
+                      class="formation-guide"/>
+
+                <path d="M185 53V137
+                         M179 130L185 137L191 130"
+                      class="formation-arrow"/>
+
+                <text x="202" y="98"
+                      class="formation-svg-label">
+                    ΔH
+                </text>
+
+                <text x="102" y="37"
+                      class="formation-svg-heading">
+                    Reactants
+                </text>
+
+                <text x="267" y="162"
+                      class="formation-svg-heading">
+                    Products
+                </text>
+
+                <text x="185" y="200"
+                      class="formation-svg-label">
+                    Reaction
+                </text>
+
+            </svg>
+
+            <strong>Exothermic reaction</strong>
+
+            <p>
+                The products have lower enthalpy
+                than the reactants, so ΔH is negative.
+            </p>
+
+        </div>
+
+        <h3>Don't Mix Up the Two Equations</h3>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-blue">
+
+                <p>TOPIC 6.7</p>
+
+                <h3>Bond Enthalpies</h3>
+
+                <strong>Broken − Formed</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-lavender">
+
+                <p>TOPIC 6.8</p>
+
+                <h3>Formation Enthalpies</h3>
+
+                <strong>Products − Reactants</strong>
+
+            </div>
+
+        </div>
+
+        <p>
+            Bond enthalpies measure the energy required
+            to break bonds. Formation enthalpies measure
+            energy changes relative to elements in their
+            reference states.
+        </p>
+
+        <p>
+            This is why the two calculation methods
+            use different subtraction orders.
+        </p>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card thermal-lab" id="lab">
+
+        <h2>Formation Enthalpy Explorer</h2>
+
+        <p>
+            Choose a reaction and calculate its
+            enthalpy change one step at a time.
+        </p>
+
+        <div class="thermal-panel">
+
+            <div class="formation-control">
+
+                <label for="formation-reaction-select">
+                    Select a reaction
+                </label>
+
+                <select id="formation-reaction-select">
+
+                    <option value="carbon">
+                        Carbon monoxide oxidation
+                    </option>
+
+                    <option value="water">
+                        Water formation
+                    </option>
+
+                    <option value="nitric">
+                        Nitric oxide formation
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div id="formation-phase-control"
+                 class="formation-control"
+                 hidden>
+
+                <label for="formation-phase">
+                    Physical state of water
+                </label>
+
+                <select id="formation-phase">
+
+                    <option value="liquid">Liquid</option>
+
+                    <option value="gas">Gas</option>
+
+                </select>
+
+            </div>
+
+            <div id="formation-lab-equation"
+                 class="formation-equation-card">
+            </div>
+
+            <h3>Formation Enthalpy Values</h3>
+
+            <div class="formation-table-wrap">
+
+                <table class="formation-table">
+
+                    <thead>
+                        <tr>
+                            <th>Substance</th>
+                            <th>ΔH°f (kJ/mol)</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="formation-lab-values">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="formation-lab-grid">
+
+                <div class="formation-lab-card thermal-pink">
+
+                    <h3>Products</h3>
+
+                    <div id="formation-products">
+                        <p>Not calculated yet</p>
+                    </div>
+
+                    <strong id="formation-product-total">
+                    </strong>
+
+                </div>
+
+                <div class="formation-lab-card thermal-blue">
+
+                    <h3>Reactants</h3>
+
+                    <div id="formation-reactants">
+                        <p>Not calculated yet</p>
+                    </div>
+
+                    <strong id="formation-reactant-total">
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <div id="formation-result"
+                 class="formation-result"
+                 aria-live="polite"
+                 hidden>
+
+                <p>STANDARD REACTION ENTHALPY</p>
+
+                <div id="formation-calculation"></div>
+
+                <h2 id="formation-delta"></h2>
+
+                <strong id="formation-type"></strong>
+
+                <p id="formation-explanation"></p>
+
+            </div>
+
+            <div class="formation-actions">
+
+                <button id="formation-next">
+                    Calculate Products
+                </button>
+
+                <button id="formation-reset">
+                    Reset Lab
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 01 -->
+
+    <section class="pastel-example" id="examples">
+
+        <span class="example-tag">WORKED EXAMPLE 01</span>
+
+        <h2>Identifying a Formation Equation</h2>
+
+        <p class="example-description">
+            Which equation represents the standard
+            formation of ammonia?
+        </p>
+
+        <div class="formation-example-choice">
+
+            <strong>Equation A</strong>
+
+            <p>
+                N<sub>2</sub>(g) +
+                3H<sub>2</sub>(g) →
+                2NH<sub>3</sub>(g)
+            </p>
+
+            <span>Produces two moles of ammonia.</span>
+
+        </div>
+
+        <div class="formation-example-choice">
+
+            <strong>Equation B</strong>
+
+            <p>
+                ½N<sub>2</sub>(g) +
+                ³⁄₂H<sub>2</sub>(g) →
+                NH<sub>3</sub>(g)
+            </p>
+
+            <span>Produces one mole of ammonia.</span>
+
+        </div>
+
+        <p><strong>Answer: Equation B</strong></p>
+
+        <p>
+            Both equations are balanced, but Equation B
+            forms exactly one mole of ammonia from nitrogen
+            and hydrogen in their standard reference states.
+        </p>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 02 -->
+
+    <section class="pastel-example">
+
+        <span class="example-tag">WORKED EXAMPLE 02</span>
+
+        <h2>Calculating Reaction Enthalpy</h2>
+
+        <p class="example-description">
+            Calculate the standard reaction enthalpy
+            using the following formation enthalpies.
+        </p>
+
+        <div class="formation-equation-card">
+
+            CH<sub>4</sub>(g) +
+            2O<sub>2</sub>(g) →
+            CO<sub>2</sub>(g) +
+            2H<sub>2</sub>O(l)
+
+        </div>
+
+        <div class="example-data">
+
+            <div class="example-data-card example-blue">
+
+                <h3>CH₄(g)</h3>
+
+                <strong>−74.8</strong>
+
+                <p>kJ/mol</p>
+
+            </div>
+
+            <div class="example-data-card example-blue">
+
+                <h3>O₂(g)</h3>
+
+                <strong>0</strong>
+
+                <p>kJ/mol</p>
+
+            </div>
+
+            <div class="example-data-card example-pink">
+
+                <h3>CO₂(g)</h3>
+
+                <strong>−393.5</strong>
+
+                <p>kJ/mol</p>
+
+            </div>
+
+            <div class="example-data-card example-pink">
+
+                <h3>H₂O(l)</h3>
+
+                <strong>−285.8</strong>
+
+                <p>kJ/mol</p>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-pink">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-pink">
+                    1
+                </span>
+
+                <h3>Calculate the products</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>1(−393.5) + 2(−285.8)</p>
+
+                <strong>= −965.1 kJ</strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-blue">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-blue">
+                    2
+                </span>
+
+                <h3>Calculate the reactants</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>1(−74.8) + 2(0)</p>
+
+                <strong>= −74.8 kJ</strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    3
+                </span>
+
+                <h3>Subtract reactants from products</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>ΔH° = −965.1 − (−74.8)</p>
+
+            </div>
+
+        </div>
+
+        <div class="formation-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>ΔH° = −890.3 kJ</h2>
+
+        </div>
+
+        <p>
+            The reaction is exothermic because
+            its enthalpy change is negative.
+        </p>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 03 -->
+
+    <section class="pastel-example">
+
+        <span class="example-tag">WORKED EXAMPLE 03</span>
+
+        <h2>Comparing Physical States</h2>
+
+        <p class="example-description">
+            How much more energy is released when
+            one mole of liquid water forms instead
+            of one mole of gaseous water?
+        </p>
+
+        <div class="example-data">
+
+            <div class="example-data-card example-blue">
+
+                <h3>H₂O(l)</h3>
+
+                <strong>−285.8 kJ/mol</strong>
+
+            </div>
+
+            <div class="example-data-card example-lavender">
+
+                <h3>H₂O(g)</h3>
+
+                <strong>−241.8 kJ/mol</strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    1
+                </span>
+
+                <h3>Compare the enthalpy changes</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>−285.8 − (−241.8)</p>
+
+                <p>= −44.0 kJ/mol</p>
+
+            </div>
+
+        </div>
+
+        <div class="formation-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>44.0 kJ more energy released</h2>
+
+        </div>
+
+        <p>
+            Liquid water has a lower enthalpy than
+            gaseous water. Forming one mole of liquid
+            water therefore releases an additional
+            44.0 kJ under these conditions.
+        </p>
+
+    </section>
+
+    <!-- WORKED EXAMPLE 04 -->
+
+    <section class="pastel-example">
+
+        <span class="example-tag">WORKED EXAMPLE 04</span>
+
+        <h2>Finding an Unknown Formation Enthalpy</h2>
+
+        <p class="example-description">
+            The reaction below has a standard enthalpy
+            change of −283.0 kJ as written.
+            Determine the standard formation enthalpy
+            of carbon monoxide.
+        </p>
+
+        <div class="formation-equation-card">
+
+            CO(g) +
+            ½O<sub>2</sub>(g) →
+            CO<sub>2</sub>(g)
+
+        </div>
+
+        <div class="example-data">
+
+            <div class="example-data-card example-lavender">
+
+                <h3>ΔH°rxn</h3>
+
+                <strong>−283.0 kJ</strong>
+
+            </div>
+
+            <div class="example-data-card example-pink">
+
+                <h3>CO₂(g)</h3>
+
+                <strong>−393.5 kJ/mol</strong>
+
+            </div>
+
+            <div class="example-data-card example-blue">
+
+                <h3>O₂(g)</h3>
+
+                <strong>0 kJ/mol</strong>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-lavender">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-lavender">
+                    1
+                </span>
+
+                <h3>Represent the unknown with x</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>ΔH°f of CO = x</p>
+
+                <p>ΔH°rxn = Products − Reactants</p>
+
+                <p>−283.0 = −393.5 − [x + ½(0)]</p>
+
+            </div>
+
+        </div>
+
+        <div class="example-stage example-blue">
+
+            <div class="example-stage-heading">
+
+                <span class="example-step-number example-blue">
+                    2
+                </span>
+
+                <h3>Solve for x</h3>
+
+            </div>
+
+            <div class="example-math-box">
+
+                <p>−283.0 = −393.5 − x</p>
+
+                <p>110.5 = −x</p>
+
+                <p>x = −110.5</p>
+
+            </div>
+
+        </div>
+
+        <div class="formation-final-answer">
+
+            <p>FINAL ANSWER</p>
+
+            <h2>ΔH°f = −110.5 kJ/mol</h2>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S COMMON MISTAKES -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+
+                <h2>Milli's Common Mistakes</h2>
+
+                <p>Keep these in mind!</p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+
+                <h4>Forgetting the one-mole rule</h4>
+
+                <p>
+                    A standard formation equation must
+                    form exactly one mole of the substance.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+
+                <h4>Assuming all elements have zero ΔH°f</h4>
+
+                <p>
+                    Only elements in their standard
+                    reference states are assigned zero.
+                    Ozone and diamond are not examples
+                    of zero formation enthalpy.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+
+                <h4>Forgetting the coefficients</h4>
+
+                <p>
+                    Multiply every formation enthalpy
+                    by its balanced coefficient before
+                    adding the values together.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">4</span>
+
+            <div>
+
+                <h4>Subtracting in the wrong order</h4>
+
+                <p>
+                    Formation enthalpies use products
+                    minus reactants. Be careful when
+                    subtracting negative numbers.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">5</span>
+
+            <div>
+
+                <h4>Ignoring physical states</h4>
+
+                <p>
+                    The same substance can have different
+                    formation enthalpies in different
+                    physical states.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+
+            <h2>Practice Lab</h2>
+
+            <span class="xp-reward">✦ +10 XP</span>
+
+        </div>
+
+        <div class="practice-progress">
+
+            <span id="question-counter">Question 1 of 5</span>
+
+            <span id="progress-percent">20%</span>
+
+        </div>
+
+        <div class="quiz-progress-bar">
+
+            <div id="quiz-progress-fill"></div>
+
+        </div>
+
+        <p class="practice-category">
+            ENTHALPY OF FORMATION
+        </p>
+
+        <h3 id="question-text"></h3>
+
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/enthalpy-formation-lab.js"></script>
+<script src="../questions/enthalpy-formation-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

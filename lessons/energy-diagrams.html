@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Energy Diagrams | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/endothermic-exothermic.css">
+    <link rel="stylesheet" href="../css/energy-diagrams.css">
+</head>
+
+<body class="thermal-page"
+      data-world-link="../worlds/thermal.html"
+      data-world-name="Thermal Springs">
+
+<main class="lesson-page">
+
+    <a href="../worlds/thermal.html" class="back-link">
+        ← Back to Thermal Springs
+    </a>
+
+    <section class="unit-banner">
+        <p>TOPIC 6.2</p>
+        <h1>Energy Diagrams</h1>
+        <p>Visualize the energy changes that occur during chemical reactions.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- LEARNING SECTION -->
+
+    <section class="lesson-card thermal-intro" id="learn">
+
+        <h2>What Is an Energy Diagram?</h2>
+
+        <p>
+            In the previous lesson, we learned that reactions
+            can absorb or release heat.
+        </p>
+
+        <p>
+            An energy diagram helps us visualize this change
+            by comparing the energy of the reactants
+            and products.
+        </p>
+
+        <div class="energy-graph-card">
+
+            <svg viewBox="0 0 340 240"
+                 role="img"
+                 aria-label="Energy diagram showing reactants, products and a transition state">
+
+                <!-- Axes -->
+
+                <path d="M45 20 V190 H320"
+                      class="energy-axis"/>
+
+                <text x="15" y="105"
+                      transform="rotate(-90 15 105)"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Enthalpy
+                </text>
+
+                <text x="185" y="220"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reaction progress
+                </text>
+
+                <!-- Reaction curve -->
+
+                <path d="M55 110 H100
+                         C135 110 135 40 180 40
+                         S225 155 260 155 H310"
+                      class="energy-curve"/>
+
+                <!-- Labels -->
+
+                <text x="78" y="100"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reactants
+                </text>
+
+                <text x="285" y="145"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Products
+                </text>
+
+                <circle cx="180" cy="40" r="5"
+                        fill="#9673C7"/>
+
+                <text x="180" y="27"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Transition state
+                </text>
+
+            </svg>
+
+        </div>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-lavender">
+                <h3>Y-axis</h3>
+                <p>
+                    Shows the relative energy or enthalpy
+                    of the system.
+                </p>
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>X-axis</h3>
+                <p>
+                    Shows the progress from reactants
+                    to products.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="thermal-mini thermal-white">
+            <h3>Important!</h3>
+            <p>
+                Reaction progress does not represent time.
+                An energy diagram does not directly tell us
+                how long a reaction takes.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- ENDOTHERMIC DIAGRAM -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Endothermic Energy Diagrams</h2>
+
+        <p>
+            An endothermic reaction absorbs heat.
+            Its products have higher enthalpy than
+            its reactants.
+        </p>
+
+        <div class="energy-graph-card thermal-blue">
+
+            <svg viewBox="0 0 340 240"
+                 role="img"
+                 aria-label="Endothermic reaction with products higher in enthalpy than reactants">
+
+                <path d="M45 20 V190 H320"
+                      class="energy-axis"/>
+
+                <text x="15" y="105"
+                      transform="rotate(-90 15 105)"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Enthalpy
+                </text>
+
+                <text x="185" y="220"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reaction progress
+                </text>
+
+                <path d="M55 150 H100
+                         C135 150 135 35 180 35
+                         S225 85 260 85 H310"
+                      class="energy-curve"/>
+
+<path d="M100 150 H315 M310 85 H315"
+      class="energy-guide"/>
+
+<path d="M315 150 V85"
+      class="energy-endo-arrow"/>
+
+<path d="M309 94 L315 85 L321 94"
+      class="energy-endo-arrow"/>
+
+                <text x="78" y="165"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reactants
+                </text>
+
+                <text x="285" y="75"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Products
+                </text>
+<text x="305" y="120"
+      text-anchor="end"
+      class="energy-label">
+    ΔH
+</text>
+
+            </svg>
+
+            <div class="thermal-formula">
+                ΔH &gt; 0
+            </div>
+
+            <p>
+                Products have higher enthalpy than reactants.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EXOTHERMIC DIAGRAM -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Exothermic Energy Diagrams</h2>
+
+        <p>
+            An exothermic reaction releases heat.
+            Its products have lower enthalpy than
+            its reactants.
+        </p>
+
+        <div class="energy-graph-card thermal-pink">
+
+            <svg viewBox="0 0 340 240"
+                 role="img"
+                 aria-label="Exothermic reaction with products lower in enthalpy than reactants">
+
+                <path d="M45 20 V190 H320"
+                      class="energy-axis"/>
+
+                <text x="15" y="105"
+                      transform="rotate(-90 15 105)"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Enthalpy
+                </text>
+
+                <text x="185" y="220"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reaction progress
+                </text>
+
+                <path d="M55 85 H100
+                         C135 85 135 35 180 35
+                         S225 150 260 150 H310"
+                      class="energy-curve"/>
+
+              <path d="M100 85 H315 M310 150 H315"
+      class="energy-guide"/>
+
+<path d="M315 85 V150"
+      class="energy-exo-arrow"/>
+
+<path d="M309 141 L315 150 L321 141"
+      class="energy-exo-arrow"/>
+
+                <text x="78" y="75"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reactants
+                </text>
+
+                <text x="285" y="165"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Products
+                </text>
+
+               <text x="305" y="120"
+      text-anchor="end"
+      class="energy-label">
+    ΔH
+</text>
+
+            </svg>
+
+            <div class="thermal-formula">
+                ΔH &lt; 0
+            </div>
+
+            <p>
+                Products have lower enthalpy than reactants.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CALCULATING ENTHALPY -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>Calculating Enthalpy Change</h2>
+
+        <p>
+            The vertical difference between the reactants
+            and products represents the enthalpy change
+            of the reaction.
+        </p>
+
+        <div class="thermal-formula">
+            ΔH = H<sub>products</sub> − H<sub>reactants</sub>
+        </div>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-lavender">
+                <h3>Reactants</h3>
+                <strong>100 kJ</strong>
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>Products</h3>
+                <strong>150 kJ</strong>
+            </div>
+
+        </div>
+
+        <div class="thermal-formula">
+            ΔH = 150 − 100 = +50 kJ
+        </div>
+
+        <p>
+            The positive value means that the reaction
+            is endothermic.
+        </p>
+
+    </section>
+
+    <!-- ACTIVATION ENERGY -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Activation Energy vs. Enthalpy Change</h2>
+
+        <p>
+            Remember activation energy from Kinetics Kingdom?
+            It is the energy barrier that must be overcome
+            for a reaction to occur.
+        </p>
+
+        <div class="energy-graph-card">
+
+            
+<svg viewBox="0 0 340 250"
+     role="img"
+     aria-label="Energy diagram comparing activation energy and enthalpy change">
+
+    <path d="M45 20 V200 H325"
+          class="energy-axis"/>
+
+    <text x="15" y="110"
+          transform="rotate(-90 15 110)"
+          text-anchor="middle"
+          class="energy-label">
+        Energy
+    </text>
+
+    <text x="185" y="230"
+          text-anchor="middle"
+          class="energy-label">
+        Reaction progress
+    </text>
+
+    <!-- Reaction curve -->
+
+    <path d="M55 115 H100
+             C135 115 135 35 180 35
+             S225 170 260 170 H310"
+          class="energy-curve"/>
+
+    <!-- Dashed reference lines -->
+
+<path d="M100 115 H315
+         M80 35 H180
+         M310 170 H315"
+      class="energy-guide"/>
+
+<!-- Activation energy -->
+
+<path d="M80 115 V35"
+      class="energy-activation-arrow"/>
+
+<path d="M74 44 L80 35 L86 44"
+      class="energy-activation-arrow"/>
+
+<text x="68" y="75"
+      text-anchor="end"
+      class="energy-label">
+    Ea
+</text>
+
+    <!-- Enthalpy change -->
+
+    <path d="M315 115 V170"
+          class="energy-exo-arrow"/>
+
+    <path d="M309 161 L315 170 L321 161"
+          class="energy-exo-arrow"/>
+
+    <text x="305" y="145"
+          text-anchor="end"
+          class="energy-label">
+        ΔH
+    </text>
+
+    <!-- Reactant and product labels -->
+
+    <text x="78" y="132"
+          text-anchor="middle"
+          class="energy-label">
+        Reactants
+    </text>
+
+    <text x="285" y="185"
+          text-anchor="middle"
+          class="energy-label">
+        Products
+    </text>
+
+</svg>
+
+
+        </div>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-lavender">
+
+                <h3>Activation Energy (Ea)</h3>
+
+                <p>
+                    Energy difference between the reactants
+                    and the transition state.
+                </p>
+
+                <div class="thermal-formula">
+                    Ea = E<sub>peak</sub> − E<sub>reactants</sub>
+                </div>
+
+            </div>
+
+            <div class="thermal-mini thermal-pink">
+
+                <h3>Enthalpy Change (ΔH)</h3>
+
+                <p>
+                    Enthalpy difference between the
+                    products and reactants.
+                </p>
+
+                <div class="thermal-formula">
+                    ΔH = H<sub>products</sub> − H<sub>reactants</sub>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="thermal-mini thermal-lavender">
+
+            <h3>What About Catalysts?</h3>
+
+            <p>
+                A catalyst provides an alternative reaction
+                pathway with a lower activation energy.
+            </p>
+
+            <p>
+                It does not change the enthalpy of the
+                reactants or products, so ΔH stays the same.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card thermal-lab" id="lab">
+
+        <h2>Energy Diagram Explorer</h2>
+
+        <p>
+            Adjust the enthalpy of the reactants and products.
+            Observe how the energy diagram and ΔH change.
+        </p>
+
+        <div class="thermal-panel">
+
+            <svg viewBox="0 0 340 240"
+                 id="energy-lab-graph"
+                 role="img"
+                 aria-label="Interactive reaction energy diagram">
+
+                <path d="M45 15 V190 H325"
+                      class="energy-axis"/>
+
+                <text x="12" y="105"
+                      transform="rotate(-90 12 105)"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Enthalpy (kJ)
+                </text>
+
+                <text x="185" y="225"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reaction progress
+                </text>
+
+                <g id="energy-grid-lines"></g>
+
+                <path id="energy-lab-curve"
+                      class="energy-curve"/>
+
+                <path id="energy-reactant-guide"
+                      class="energy-guide"/>
+
+                <path id="energy-product-guide"
+                      class="energy-guide"/>
+
+                <path id="energy-delta-arrow"
+                      class="energy-endo-arrow"/>
+
+                <path id="energy-delta-head"
+                      class="energy-endo-arrow"/>
+
+                <text id="energy-reactant-label"
+                      x="80"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Reactants
+                </text>
+
+                <text id="energy-product-label"
+                      x="285"
+                      text-anchor="middle"
+                      class="energy-label">
+                    Products
+                </text>
+
+                <text id="energy-delta-label"
+                      x="250"
+                      class="energy-label">
+                    ΔH
+                </text>
+
+            </svg>
+
+            <div class="thermal-slider-label">
+
+                <label for="energy-reactants-slider">
+                    Reactant enthalpy
+                </label>
+
+                <strong class="energy-value"
+                        id="energy-reactants-value">
+                    100 kJ
+                </strong>
+
+            </div>
+
+            <input type="range"
+                   class="energy-slider"
+                   id="energy-reactants-slider"
+                   min="0" max="200"
+                   step="10" value="100">
+
+            <div class="thermal-slider-label">
+
+                <label for="energy-products-slider">
+                    Product enthalpy
+                </label>
+
+                <strong class="energy-value"
+                        id="energy-products-value">
+                    150 kJ
+                </strong>
+
+            </div>
+
+            <input type="range"
+                   class="energy-slider"
+                   id="energy-products-slider"
+                   min="0" max="200"
+                   step="10" value="150">
+
+            <div class="thermal-mini thermal-blue"
+                 id="energy-result"
+                 aria-live="polite">
+
+                <p>Enthalpy Change</p>
+
+                <h2 id="energy-delta-value">
+                    +50 kJ
+                </h2>
+
+                <strong id="energy-reaction-type">
+                    Endothermic
+                </strong>
+
+                <div class="thermal-formula"
+                     id="energy-calculation">
+                    ΔH = 150 − 100 = +50 kJ
+                </div>
+
+            </div>
+
+            <p id="energy-explanation">
+                The products have higher enthalpy
+                than the reactants.
+            </p>
+
+            <button type="button" id="energy-reset">
+                Reset Lab
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <div id="examples">
+
+        <h2>Let's work it out!</h2>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 1</span>
+
+            <h2>Calculating ΔH</h2>
+
+            <p class="example-description">
+                The reactants have an enthalpy of 180 kJ.
+                The products have an enthalpy of 75 kJ.
+                Calculate ΔH and classify the reaction.
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-lavender">
+                    <p>Reactants</p>
+                    <h3>180 kJ</h3>
+                </div>
+
+                <div class="example-data-card example-pink">
+                    <p>Products</p>
+                    <h3>75 kJ</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">
+                        1
+                    </span>
+                    <h3>Write the equation</h3>
+                </div>
+
+                <div class="example-math-box">
+                    ΔH = H<sub>products</sub> − H<sub>reactants</sub>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">
+                        2
+                    </span>
+                    <h3>Substitute the values</h3>
+                </div>
+
+                <div class="example-math-box">
+                    ΔH = 75 − 180 = −105 kJ
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>−105 kJ · Exothermic</h2>
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 2</span>
+
+            <h2>Finding Activation Energy</h2>
+
+            <p class="example-description">
+                The reactants have an energy of 60 kJ,
+                and the transition state has an energy
+                of 200 kJ. Find the forward activation energy.
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">
+                        1
+                    </span>
+                    <h3>Identify the energy barrier</h3>
+                </div>
+
+                <div class="example-math-box">
+                    Ea = E<sub>peak</sub> − E<sub>reactants</sub>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">
+                        2
+                    </span>
+                    <h3>Subtract the reactant energy</h3>
+                </div>
+
+                <div class="example-math-box">
+                    Ea = 200 − 60
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>140 kJ</h2>
+            </div>
+
+        </section>
+
+        <section class="pastel-example">
+
+            <span class="example-tag">Example 3</span>
+
+            <h2>Reversing a Reaction</h2>
+
+            <p class="example-description">
+                A forward reaction has an enthalpy change
+                of +45 kJ. What is the enthalpy change
+                of the reverse reaction?
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">
+                        1
+                    </span>
+                    <h3>Switch reactants and products</h3>
+                </div>
+
+                <p>
+                    Reversing a reaction reverses the
+                    direction of its energy change.
+                </p>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">
+                        2
+                    </span>
+                    <h3>Reverse the sign</h3>
+                </div>
+
+                <div class="example-math-box">
+                    ΔH<sub>reverse</sub> = −(+45 kJ)
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>−45 kJ · Exothermic</h2>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- MILLI'S TIPS -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">1</span>
+
+            <div>
+                <h4>Subtracting in the wrong order</h4>
+                <p>
+                    Always subtract reactant enthalpy
+                    from product enthalpy.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">2</span>
+
+            <div>
+                <h4>Confusing activation energy with ΔH</h4>
+                <p>
+                    Activation energy measures the barrier
+                    to the transition state. ΔH compares
+                    products and reactants.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">3</span>
+
+            <div>
+                <h4>Thinking catalysts change ΔH</h4>
+                <p>
+                    Catalysts lower the activation energy
+                    without changing the overall
+                    enthalpy change.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+
+            <span class="mistake-number">4</span>
+
+            <div>
+                <h4>Reading reaction progress as time</h4>
+                <p>
+                    The horizontal axis shows reaction
+                    progress, not elapsed time.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            ENERGY DIAGRAMS
+        </p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/energy-diagrams-lab.js"></script>
+<script src="../questions/energy-diagrams-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>

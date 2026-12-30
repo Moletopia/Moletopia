@@ -1,0 +1,1408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Heat Capacity and Calorimetry | Moletopia</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/endothermic-exothermic.css">
+    <link rel="stylesheet" href="../css/thermal-equilibrium.css">
+    <link rel="stylesheet" href="../css/calorimetry.css">
+</head>
+
+<body class="thermal-page"
+      data-world-link="../worlds/thermal.html"
+      data-world-name="Thermal Springs">
+
+<main class="lesson-page">
+
+    <a href="../worlds/thermal.html" class="back-link">
+        ← Back to Thermal Springs
+    </a>
+
+    <section class="unit-banner" style="background: transparent;">
+        <p>TOPIC 6.4</p>
+        <h1>Heat Capacity and Calorimetry</h1>
+        <p>Discover how much energy it takes to change the temperature of a substance.</p>
+    </section>
+
+    <nav class="lesson-nav">
+        <a href="#learn">Learn</a>
+        <a href="#lab">Lab</a>
+        <a href="#examples">Examples</a>
+        <a href="#tips">Tips</a>
+        <a href="#practice">Practice</a>
+    </nav>
+
+    <!-- REUSABLE SVG ILLUSTRATIONS -->
+
+    <svg width="0" height="0" class="calorimetry-symbols"
+         aria-hidden="true">
+
+        <defs>
+
+            <symbol id="cal-water-beaker" viewBox="0 0 300 240">
+
+                <ellipse cx="150" cy="219" rx="87" ry="8"
+                         fill="#D9CBEA" opacity=".5"/>
+
+                <path d="M66 36 H232 L220 193
+                         Q219 210 201 210 H99
+                         Q81 210 80 193 L70 52 L54 36Z"
+                      fill="white" stroke="#8876A0"
+                      stroke-width="2.5" stroke-linejoin="round"/>
+
+                <path d="M76 120 Q100 110 125 120
+                         T175 120 T226 120
+                         L220 193 Q219 206 201 206
+                         H99 Q85 206 84 193Z"
+                      fill="#B5D5F0"/>
+
+                <path d="M76 120 Q100 110 125 120
+                         T175 120 T226 120"
+                      fill="none" stroke="#82B1D9"
+                      stroke-width="2"/>
+
+                <path d="M54 36 H232"
+                      stroke="#8876A0" stroke-width="3"
+                      stroke-linecap="round"/>
+
+                <path d="M88 55 L96 181"
+                      stroke="white" stroke-width="7"
+                      stroke-linecap="round" opacity=".9"/>
+
+                <g stroke="#8876A0" stroke-width="1.5">
+                    <path d="M193 165 H220"/>
+                    <path d="M193 120 H224"/>
+                    <path d="M193 75 H228"/>
+                    <path d="M193 30 H232"/>
+                </g>
+
+                <g fill="#806A92" font-size="10"
+                   text-anchor="end">
+                    <text x="185" y="169">50</text>
+                    <text x="185" y="124">100</text>
+                    <text x="185" y="79">150</text>
+                    <text x="185" y="34">200</text>
+                </g>
+
+                <text x="207" y="19" font-size="11"
+                      fill="#806A92">mL</text>
+
+                <text x="133" y="167" font-size="23"
+                      font-weight="800" text-anchor="middle"
+                      fill="#476A9B">H₂O</text>
+
+            </symbol>
+
+            <symbol id="cal-copper-block" viewBox="0 0 300 240">
+
+                <ellipse cx="150" cy="209" rx="90" ry="10"
+                         fill="#E6B29B" opacity=".25"/>
+
+                <path d="M55 85 L95 48 H245 L205 85Z"
+                      fill="#E6B29B" stroke="#B77C68"
+                      stroke-width="2" stroke-linejoin="round"/>
+
+                <path d="M55 85 H205 V190 H55Z"
+                      fill="#CE947D" stroke="#B77C68"
+                      stroke-width="2" stroke-linejoin="round"/>
+
+                <path d="M205 85 L245 48 V153 L205 190Z"
+                      fill="#B77C68" stroke="#A16B59"
+                      stroke-width="2" stroke-linejoin="round"/>
+
+                <path d="M67 97 H193"
+                      stroke="#F4D4C3" stroke-width="3"
+                      stroke-linecap="round"/>
+
+                <text x="130" y="148" font-size="35"
+                      fill="#FFF7F0" font-weight="800"
+                      text-anchor="middle">Cu</text>
+
+            </symbol>
+
+        </defs>
+
+    </svg>
+
+    <!-- INTRODUCTION -->
+
+    <section class="lesson-card thermal-intro" id="learn">
+
+        <h2>Why Do Some Materials Heat Up Faster?</h2>
+
+        <p>
+            Imagine giving equal masses of water and copper
+            the same amount of energy.
+            Will their temperatures increase by the same amount?
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>Water</h3>
+
+                <svg viewBox="0 0 300 240"
+                     role="img" aria-label="Beaker of water">
+                    <use href="#cal-water-beaker"/>
+                </svg>
+
+                <p>Mass: 100 g</p>
+                <p>Starting temperature: 20°C</p>
+
+                <div class="cal-energy-input">+1,000 J</div>
+
+                <h2>22.4°C</h2>
+                <strong>ΔT = +2.4°C</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-pink">
+
+                <h3>Copper</h3>
+
+                <svg viewBox="0 0 300 240"
+                     role="img" aria-label="Copper block">
+                    <use href="#cal-copper-block"/>
+                </svg>
+
+                <p>Mass: 100 g</p>
+                <p>Starting temperature: 20°C</p>
+
+                <div class="cal-energy-input">+1,000 J</div>
+
+                <h2>46.0°C</h2>
+                <strong>ΔT = +26.0°C</strong>
+
+            </div>
+
+        </div>
+
+        <p>
+            Copper experiences a much larger temperature change
+            even though both samples absorb the same amount of heat.
+        </p>
+
+        <div class="thermal-formula">
+            Different substances require different amounts
+            of energy to change their temperature.
+        </div>
+
+    </section>
+
+    <!-- SPECIFIC HEAT CAPACITY -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Specific Heat Capacity</h2>
+
+        <p>
+            <strong>Specific heat capacity (c)</strong> is the
+            amount of energy needed to raise the temperature
+            of 1 gram of a substance by 1°C.
+        </p>
+
+        <div class="cal-bar-chart">
+
+            <div class="cal-bar-row">
+                <div class="cal-bar-label">
+                    <span>Water</span>
+                    <strong>4.184</strong>
+                </div>
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill water-bar"
+                         style="width:100%"></div>
+                </div>
+            </div>
+
+            <div class="cal-bar-row">
+                <div class="cal-bar-label">
+                    <span>Aluminum</span>
+                    <strong>0.897</strong>
+                </div>
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill"
+                         style="width:21.44%"></div>
+                </div>
+            </div>
+
+            <div class="cal-bar-row">
+                <div class="cal-bar-label">
+                    <span>Iron</span>
+                    <strong>0.449</strong>
+                </div>
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill"
+                         style="width:10.73%"></div>
+                </div>
+            </div>
+
+            <div class="cal-bar-row">
+                <div class="cal-bar-label">
+                    <span>Copper</span>
+                    <strong>0.385</strong>
+                </div>
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill copper-bar"
+                         style="width:9.20%"></div>
+                </div>
+            </div>
+
+            <div class="cal-bar-row">
+                <div class="cal-bar-label">
+                    <span>Silver</span>
+                    <strong>0.235</strong>
+                </div>
+                <div class="cal-bar-track">
+                    <div class="cal-bar-fill"
+                         style="width:5.62%"></div>
+                </div>
+            </div>
+
+            <p class="cal-note">
+                Approximate specific heat capacities in J/(g·°C).
+            </p>
+
+        </div>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-blue">
+                <h3>High Specific Heat</h3>
+                <p>Requires more energy per gram for the same
+                   temperature change.</p>
+                <strong>Example: Water</strong>
+            </div>
+
+            <div class="thermal-mini thermal-pink">
+                <h3>Low Specific Heat</h3>
+                <p>Requires less energy per gram for the same
+                   temperature change.</p>
+                <strong>Example: Copper</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HEAT CAPACITY -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>Heat Capacity vs. Specific Heat Capacity</h2>
+
+        <p>
+            These terms sound similar, but one describes an
+            entire sample while the other describes each gram.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-lavender">
+
+                <h3>Heat Capacity (C)</h3>
+
+                <p>Energy needed to raise the temperature
+                   of an entire sample by 1°C.</p>
+
+                <div class="thermal-formula">C = mc</div>
+
+                <strong>Units: J/°C</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+
+                <h3>Specific Heat Capacity (c)</h3>
+
+                <p>Energy needed to raise the temperature
+                   of one gram by 1°C.</p>
+
+                <div class="thermal-formula">c = C ÷ m</div>
+
+                <strong>Units: J/(g·°C)</strong>
+
+            </div>
+
+        </div>
+
+        <div class="cal-mass-comparison">
+
+            <div class="thermal-mini thermal-blue">
+
+                <svg viewBox="0 0 300 240">
+                    <use href="#cal-water-beaker"/>
+                </svg>
+
+                <h3>100 g of Water</h3>
+                <p>c = 4.184 J/(g·°C)</p>
+                <strong>C = 418.4 J/°C</strong>
+
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+
+                <div class="cal-double-beaker">
+
+                    <svg viewBox="0 0 300 240">
+                        <use href="#cal-water-beaker"/>
+                    </svg>
+
+                    <svg viewBox="0 0 300 240">
+                        <use href="#cal-water-beaker"/>
+                    </svg>
+
+                </div>
+
+                <h3>200 g of Water</h3>
+                <p>c = 4.184 J/(g·°C)</p>
+                <strong>C = 836.8 J/°C</strong>
+
+            </div>
+
+        </div>
+
+        <p>
+            Doubling the mass doubles the total heat capacity,
+            but the specific heat capacity stays the same.
+        </p>
+
+    </section>
+
+    <!-- HEAT EQUATION -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>The Heat Equation</h2>
+
+        <p>
+            We can calculate the heat transferred when a
+            substance changes temperature using this equation.
+        </p>
+
+        <div class="cal-equation-panel">
+
+            <div class="cal-main-equation">
+                q = mcΔT
+            </div>
+
+            <div class="cal-variable-grid">
+
+                <div class="cal-variable">
+                    <strong>q</strong>
+                    <h4>Heat transferred</h4>
+                    <p>J</p>
+                </div>
+
+                <div class="cal-variable">
+                    <strong>m</strong>
+                    <h4>Mass</h4>
+                    <p>g</p>
+                </div>
+
+                <div class="cal-variable">
+                    <strong>c</strong>
+                    <h4>Specific heat</h4>
+                    <p>J/(g·°C)</p>
+                </div>
+
+                <div class="cal-variable">
+                    <strong>ΔT</strong>
+                    <h4>Temperature change</h4>
+                    <p>°C</p>
+                </div>
+
+            </div>
+
+            <div class="thermal-formula">
+                ΔT = T<sub>f</sub> − T<sub>i</sub>
+            </div>
+
+        </div>
+
+        <p>
+            The equation assumes that specific heat capacity
+            is approximately constant and that no phase change occurs.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-pink">
+                <h3>Heating</h3>
+                <p>20°C → 60°C</p>
+                <strong>ΔT = +40°C</strong>
+                <p>q is positive because heat is absorbed.</p>
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>Cooling</h3>
+                <p>60°C → 20°C</p>
+                <strong>ΔT = −40°C</strong>
+                <p>q is negative because heat is released.</p>
+            </div>
+
+        </div>
+
+        <div class="thermal-formula thermal-lavender">
+            q = CΔT is another form of the same equation.
+        </div>
+
+    </section>
+
+    <!-- CALORIMETRY -->
+
+    <section class="lesson-card thermal-intro">
+
+        <h2>What Is Calorimetry?</h2>
+
+        <p>
+            Calorimetry is the measurement of heat transferred
+            during a physical or chemical process.
+        </p>
+
+        <p>
+            A calorimeter helps scientists determine how much
+            heat is absorbed or released by measuring temperature changes.
+        </p>
+
+        <div class="equilibrium-visual">
+
+            <h3>Coffee-Cup Calorimeter</h3>
+
+            <svg viewBox="0 0 340 250"
+                 role="img"
+                 aria-label="Labeled coffee-cup calorimeter">
+
+                <!-- Insulated cups -->
+
+                <path d="M95 65 L115 215 H225 L245 65Z"
+                      fill="#E5D5FA" stroke="#BBA0DD"
+                      stroke-width="2"/>
+
+                <path d="M108 65 L127 202 H213 L232 65Z"
+                      fill="white" stroke="#BBA0DD"/>
+
+                <!-- Solution -->
+
+                <path d="M117 130 Q170 120 223 130
+                         L213 202 H127Z"
+                      fill="#BBD8ED"/>
+
+                <!-- Lid -->
+
+                <rect x="88" y="55" width="164" height="16"
+                      rx="6" fill="#BBA0DD"/>
+
+                <!-- Thermometer -->
+
+                <path d="M145 166 V20
+                         A8 8 0 0 1 161 20
+                         V166
+                         A12 12 0 1 1 145 166Z"
+                      fill="white" stroke="#806A92"
+                      stroke-width="1.5"/>
+
+                <rect x="150" y="65" width="6" height="110"
+                      rx="3" fill="#C7758D"/>
+
+                <circle cx="153" cy="175" r="8"
+                        fill="#C7758D"/>
+
+                <g stroke="#806A92" stroke-width="1">
+                    <path d="M156 25 H160"/>
+                    <path d="M156 35 H160"/>
+                    <path d="M156 45 H160"/>
+                    <path d="M156 55 H160"/>
+                </g>
+
+                <!-- Stirrer -->
+
+                <path d="M198 15 L193 182"
+                      stroke="#806A92" stroke-width="4"
+                      stroke-linecap="round"/>
+
+                <!-- Labels -->
+
+                <g stroke="#806A92" stroke-width="1"
+                   fill="none">
+                    <path d="M145 25 H85 L70 15"/>
+                    <path d="M198 25 H265"/>
+                    <path d="M88 63 H50"/>
+                    <path d="M223 150 H260"/>
+                    <path d="M115 190 H65"/>
+                </g>
+
+                <g font-size="11" fill="#59466C">
+                    <text x="8" y="12">Thermometer</text>
+                    <text x="268" y="28">Stirrer</text>
+                    <text x="27" y="60">Lid</text>
+                    <text x="264" y="145">Solution</text>
+                    <text x="10" y="185">Insulated</text>
+                    <text x="10" y="199">cups</text>
+                </g>
+
+            </svg>
+
+        </div>
+
+        <p>
+            The insulated cups reduce heat exchange with the
+            outside environment. The thermometer measures the
+            temperature change of the solution.
+        </p>
+
+        <div class="thermal-formula">
+            q<sub>reaction</sub> = −q<sub>solution</sub>
+        </div>
+
+        <p>
+            This equation assumes that heat absorbed by the
+            calorimeter and heat lost to the environment are negligible.
+        </p>
+
+        <div class="thermal-grid">
+
+            <div class="thermal-mini thermal-pink">
+                <h3>Exothermic Reaction</h3>
+                <p>The solution warms up.</p>
+                <strong>q<sub>reaction</sub> is negative.</strong>
+            </div>
+
+            <div class="thermal-mini thermal-blue">
+                <h3>Endothermic Reaction</h3>
+                <p>The solution cools down.</p>
+                <strong>q<sub>reaction</sub> is positive.</strong>
+            </div>
+
+        </div>
+
+        <p>
+            If the calorimeter absorbs a significant amount of heat,
+            its heat capacity must also be included.
+        </p>
+
+        <div class="thermal-formula">
+            q<sub>reaction</sub> +
+            q<sub>solution</sub> +
+            q<sub>calorimeter</sub> = 0
+        </div>
+
+        <p>
+            A coffee-cup calorimeter operates at approximately
+            constant pressure. A bomb calorimeter operates at
+            constant volume.
+        </p>
+
+    </section>
+
+    <!-- THERMAL EQUILIBRIUM CALCULATIONS -->
+
+    <section class="lesson-card thermal-white">
+
+        <h2>Calculating Thermal Equilibrium</h2>
+
+        <p>
+            When two substances exchange heat in an insulated
+            system, the heat lost by one equals the heat
+            gained by the other.
+        </p>
+
+        <div class="thermal-formula">
+            q<sub>hot</sub> + q<sub>cold</sub> = 0
+        </div>
+
+        <p>
+            Substitute the heat equation for each substance.
+        </p>
+
+        <div class="thermal-formula cal-long-equation">
+            m<sub>1</sub>c<sub>1</sub>(T<sub>f</sub> − T<sub>1</sub>)
+            +
+            m<sub>2</sub>c<sub>2</sub>(T<sub>f</sub> − T<sub>2</sub>)
+            = 0
+        </div>
+
+        <p>
+            Both substances have the same final temperature,
+            but their temperature changes may be different.
+        </p>
+
+        <div class="equilibrium-reminder">
+            <h3>Remember!</h3>
+            <p>
+                Do not automatically average the temperatures.
+                Consider the mass and specific heat capacity
+                of each substance.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- INTERACTIVE LAB -->
+
+    <section class="lesson-card thermal-lab" id="lab">
+
+        <h2>🧪 Calorimetry Lab</h2>
+
+        <p>
+            Explore how mass, specific heat capacity and
+            temperature change affect the amount of heat transferred.
+        </p>
+
+        <div class="thermal-panel">
+
+            <svg id="cal-lab-diagram" viewBox="0 0 340 260"
+                 role="img" aria-label="Interactive sample and thermometer">
+
+                <rect x="10" y="10" width="320" height="240"
+                      rx="18" fill="#F8F4FC"/>
+
+                <!-- Material illustration -->
+
+                <g id="cal-water-visual">
+
+                    <path d="M35 45 H190 L179 198
+                             Q178 210 165 210 H65
+                             Q52 210 51 198 L40 60 L25 45Z"
+                          fill="white" stroke="#8876A0"
+                          stroke-width="2.5" stroke-linejoin="round"/>
+
+                    <path id="cal-water-level"
+                          d="M44 150 Q80 140 115 150
+                             T182 150 L179 198
+                             Q178 206 165 206 H65
+                             Q55 206 55 198Z"
+                          fill="#B5D5F0"/>
+
+                    <path d="M25 45 H190"
+                          stroke="#8876A0" stroke-width="3"
+                          stroke-linecap="round"/>
+
+                    <path d="M52 60 L61 185"
+                          stroke="white" stroke-width="6"
+                          stroke-linecap="round" opacity=".85"/>
+
+                    <text x="115" y="188"
+                          class="cal-svg-label"
+                          style="fill:#476A9B;">H₂O</text>
+
+                </g>
+
+                <g id="cal-metal-visual" style="display:none;">
+
+                    <path id="cal-metal-top"
+                          d="M35 95 L70 65 H190 L155 95Z"
+                          fill="#E6B29B"/>
+
+                    <path id="cal-metal-front"
+                          d="M35 95 H155 V195 H35Z"
+                          fill="#CE947D"/>
+
+                    <path id="cal-metal-side"
+                          d="M155 95 L190 65 V165 L155 195Z"
+                          fill="#B77C68"/>
+
+                    <text id="cal-metal-symbol"
+                          x="95" y="155"
+                          class="cal-svg-label"
+                          style="fill:white;font-size:28px;">Cu</text>
+
+                </g>
+
+                <text id="cal-svg-material"
+                      x="115" y="237"
+                      class="cal-svg-label">Water · 100 g</text>
+
+                <!-- Approved thermometer design -->
+
+                <path d="M253 170 V37
+                         A17 17 0 0 1 287 37
+                         V170
+                         A27 27 0 1 1 253 170Z"
+                      fill="white" stroke="#59466C"
+                      stroke-width="1.8"/>
+
+                <rect x="265" y="35" width="10" height="155"
+                      rx="5" fill="#F0EAF5"/>
+
+                <rect id="cal-thermometer-liquid"
+                      x="265" y="88" width="10" height="102"
+                      rx="5" fill="#C7758D"/>
+
+                <circle id="cal-thermometer-bulb"
+                        cx="270" cy="192" r="19"
+                        fill="#C7758D"/>
+
+                <g stroke="#806A92" stroke-width="1">
+                    <path d="M279 160 H285"/>
+                    <path d="M279 148 H282"/>
+                    <path d="M279 136 H285"/>
+                    <path d="M279 124 H282"/>
+                    <path d="M279 112 H285"/>
+                    <path d="M279 100 H282"/>
+                    <path d="M279 88 H285"/>
+                    <path d="M279 76 H282"/>
+                    <path d="M279 64 H285"/>
+                    <path d="M279 52 H282"/>
+                    <path d="M279 40 H285"/>
+                </g>
+
+                <g font-size="10" fill="#59466C">
+                    <text x="294" y="164">0</text>
+                    <text x="294" y="140">20</text>
+                    <text x="294" y="116">40</text>
+                    <text x="294" y="92">60</text>
+                    <text x="294" y="68">80</text>
+                    <text x="294" y="44">100</text>
+                    <text x="240" y="30">°C</text>
+                </g>
+
+                <text id="cal-svg-temperature"
+                      x="270" y="237"
+                      class="cal-svg-label">60°C</text>
+
+            </svg>
+
+            <div class="equilibrium-control">
+
+                <label for="cal-material">
+                    Choose a substance
+                </label>
+
+                <select id="cal-material" class="cal-select">
+                    <option value="water">Water</option>
+                    <option value="aluminum">Aluminum</option>
+                    <option value="iron">Iron</option>
+                    <option value="copper">Copper</option>
+                    <option value="silver">Silver</option>
+                </select>
+
+            </div>
+
+            <div class="cal-specific-display">
+                <span>Specific heat capacity</span>
+                <strong id="cal-specific-value">
+                    4.184 J/(g·°C)
+                </strong>
+            </div>
+
+            <div class="equilibrium-control">
+
+                <label for="cal-mass">
+                    Mass
+                    <span id="cal-mass-value">100 g</span>
+                </label>
+
+                <input type="range" id="cal-mass"
+                       class="equilibrium-slider"
+                       min="25" max="500" step="25" value="100">
+
+            </div>
+
+            <div class="equilibrium-control">
+
+                <label for="cal-initial">
+                    Initial temperature
+                    <span id="cal-initial-value">20°C</span>
+                </label>
+
+                <input type="range" id="cal-initial"
+                       class="equilibrium-slider"
+                       min="5" max="95" step="5" value="20">
+
+            </div>
+
+            <div class="equilibrium-control">
+
+                <label for="cal-final">
+                    Final temperature
+                    <span id="cal-final-value">60°C</span>
+                </label>
+
+                <input type="range" id="cal-final"
+                       class="equilibrium-slider"
+                       min="5" max="95" step="5" value="60">
+
+            </div>
+
+            <div class="thermal-mini thermal-lavender">
+
+                <p>Temperature Change</p>
+
+                <h2 id="cal-delta-value">+40°C</h2>
+
+                <div class="thermal-formula" id="cal-delta-calculation">
+                    ΔT = 60 − 20 = +40°C
+                </div>
+
+            </div>
+
+            <div class="thermal-mini thermal-pink"
+                 id="cal-result" aria-live="polite">
+
+                <p>Heat Transferred</p>
+
+                <h2 id="cal-heat-value">+16,736 J</h2>
+
+                <strong id="cal-heat-type">Heat absorbed</strong>
+
+                <div class="thermal-formula cal-calculation">
+
+                    <p>q = mcΔT</p>
+
+                    <p id="cal-substitution">
+                        q = (100)(4.184)(40)
+                    </p>
+
+                    <p id="cal-final-calculation">
+                        q = +16,736 J
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p class="equilibrium-explanation"
+               id="cal-explanation">
+                The sample absorbs energy as its temperature increases.
+            </p>
+
+            <button id="cal-reset" class="cal-reset">
+                Reset Lab
+            </button>
+
+            <p class="cal-note">
+                This model assumes constant specific heat capacity
+                and no phase changes. The sample illustration
+                is schematic and is not a calibrated measuring device.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- WORKED EXAMPLES -->
+
+    <section id="examples">
+
+        <h2>📝 Worked Examples</h2>
+
+        <!-- EXAMPLE 1 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 1</span>
+
+            <h2>Calculating Heat Absorbed</h2>
+
+            <p class="example-description">
+                How much heat is needed to warm 50.0 g of water
+                from 20.0°C to 45.0°C?
+                The specific heat of water is 4.184 J/(g·°C).
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-lavender">
+                    <p>Mass</p>
+                    <h3>50.0 g</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Initial</p>
+                    <h3>20.0°C</h3>
+                </div>
+
+                <div class="example-data-card example-pink">
+                    <p>Final</p>
+                    <h3>45.0°C</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Calculate the temperature change</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>ΔT = T<sub>f</sub> − T<sub>i</sub></p>
+                    <p>ΔT = 45.0 − 20.0 = 25.0°C</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Substitute into the heat equation</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q = mcΔT</p>
+                    <p>q = (50.0)(4.184)(25.0)</p>
+                    <p>q = 5,230 J</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>+5.23 kJ</h2>
+            </div>
+
+        </div>
+
+        <!-- EXAMPLE 2 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 2</span>
+
+            <h2>Finding Specific Heat Capacity</h2>
+
+            <p class="example-description">
+                A 100.0 g metal sample absorbs 770 J of heat.
+                Its temperature increases by 20.0°C.
+                Find its specific heat capacity.
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-lavender">
+                    <p>Mass</p>
+                    <h3>100.0 g</h3>
+                </div>
+
+                <div class="example-data-card example-pink">
+                    <p>Heat</p>
+                    <h3>770 J</h3>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>ΔT</p>
+                    <h3>20.0°C</h3>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Rearrange the equation</h3>
+                </div>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+                        <span>c =</span>
+                        <div class="composition-fraction">
+                            <span>q</span>
+                            <span>mΔT</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Substitute the values</h3>
+                </div>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+                        <span>c =</span>
+                        <div class="composition-fraction">
+                            <span>770</span>
+                            <span>(100.0)(20.0)</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>0.385 J/(g·°C)</h2>
+            </div>
+
+            <p>
+                This value is close to the specific heat
+                capacity of copper.
+            </p>
+
+        </div>
+
+        <!-- EXAMPLE 3 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 3</span>
+
+            <h2>Finding the Final Temperature</h2>
+
+            <p class="example-description">
+                A 200 g sample of water at 25°C absorbs
+                8,368 J of heat. Find its final temperature.
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Solve for the temperature change</h3>
+                </div>
+
+                <div class="example-math-box">
+
+                    <div class="composition-equation">
+                        <span>ΔT =</span>
+                        <div class="composition-fraction">
+                            <span>q</span>
+                            <span>mc</span>
+                        </div>
+                    </div>
+
+                    <div class="composition-equation">
+                        <span>ΔT =</span>
+                        <div class="composition-fraction">
+                            <span>8,368</span>
+                            <span>(200)(4.184)</span>
+                        </div>
+                        <span>= 10°C</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Find the final temperature</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>T<sub>f</sub> = T<sub>i</sub> + ΔT</p>
+                    <p>T<sub>f</sub> = 25 + 10</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>35°C</h2>
+            </div>
+
+        </div>
+
+        <!-- EXAMPLE 4 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 4</span>
+
+            <h2>Heat Released by a Reaction</h2>
+
+            <p class="example-description">
+                A reaction takes place in a coffee-cup calorimeter.
+                The 100.0 g solution warms from 22.0°C to 28.0°C.
+                Assume its specific heat capacity is 4.184 J/(g·°C)
+                and heat absorbed by the calorimeter is negligible.
+                Find the heat transferred by the reaction.
+            </p>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Find the solution's temperature change</h3>
+                </div>
+
+                <div class="example-math-box">
+                    ΔT = 28.0 − 22.0 = +6.0°C
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Calculate heat gained by the solution</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q<sub>solution</sub> = mcΔT</p>
+                    <p>q<sub>solution</sub> = (100.0)(4.184)(6.0)</p>
+                    <p>q<sub>solution</sub> = +2,510.4 J</p>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">3</span>
+                    <h3>Find the heat of the reaction</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>q<sub>reaction</sub> = −q<sub>solution</sub></p>
+                    <p>q<sub>reaction</sub> = −2,510.4 J</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>−2.5 kJ</h2>
+            </div>
+
+            <p>The reaction is exothermic.</p>
+
+        </div>
+
+        <!-- EXAMPLE 5 -->
+
+        <div class="pastel-example">
+
+            <span class="example-tag">EXAMPLE 5</span>
+
+            <h2>Finding an Equilibrium Temperature</h2>
+
+            <p class="example-description">
+                A 100 g sample of water at 80°C is mixed
+                with 200 g of water at 20°C.
+                Assume no heat escapes and no phase changes occur.
+                Find the final temperature.
+            </p>
+
+            <div class="example-data">
+
+                <div class="example-data-card example-pink">
+                    <p>Warm water</p>
+                    <h3>100 g</h3>
+                    <strong>80°C</strong>
+                </div>
+
+                <div class="example-data-card example-blue">
+                    <p>Cool water</p>
+                    <h3>200 g</h3>
+                    <strong>20°C</strong>
+                </div>
+
+            </div>
+
+            <div class="example-stage example-lavender">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-lavender">1</span>
+                    <h3>Use conservation of energy</h3>
+                </div>
+
+                <div class="example-math-box">
+                    q<sub>hot</sub> + q<sub>cold</sub> = 0
+                </div>
+
+            </div>
+
+            <div class="example-stage example-blue">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-blue">2</span>
+                    <h3>Substitute the heat equations</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>
+                        100(4.184)(T<sub>f</sub> − 80)
+                        + 200(4.184)(T<sub>f</sub> − 20) = 0
+                    </p>
+                </div>
+
+                <p>
+                    Both samples are water, so their specific
+                    heat capacities cancel.
+                </p>
+
+                <div class="example-math-box">
+                    100(T<sub>f</sub> − 80)
+                    + 200(T<sub>f</sub> − 20) = 0
+                </div>
+
+            </div>
+
+            <div class="example-stage example-pink">
+
+                <div class="example-stage-heading">
+                    <span class="example-step-number example-pink">3</span>
+                    <h3>Solve for the final temperature</h3>
+                </div>
+
+                <div class="example-math-box">
+                    <p>100T<sub>f</sub> − 8,000
+                       + 200T<sub>f</sub> − 4,000 = 0</p>
+
+                    <p>300T<sub>f</sub> = 12,000</p>
+
+                    <p>T<sub>f</sub> = 40°C</p>
+                </div>
+
+            </div>
+
+            <div class="example-final">
+                <p>Final Answer</p>
+                <h2>40°C</h2>
+            </div>
+
+            <p>
+                The final temperature is closer to 20°C because
+                there is more cool water than warm water.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MILLI'S COMMON MISTAKES -->
+
+    <section class="common-mistakes" id="tips">
+
+        <div class="mistakes-header">
+
+            <img src="../assets/milli.svg" alt="Milli">
+
+            <div>
+                <h2>Milli's Common Mistakes</h2>
+                <p>Keep these in mind!</p>
+            </div>
+
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">1</span>
+            <div>
+                <h4>Subtracting temperatures in the wrong order</h4>
+                <p>Always use ΔT = final temperature − initial temperature.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">2</span>
+            <div>
+                <h4>Confusing heat capacity and specific heat</h4>
+                <p>Heat capacity describes the entire sample.
+                   Specific heat capacity describes each gram.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">3</span>
+            <div>
+                <h4>Forgetting to reverse the sign</h4>
+                <p>When the solution gains heat, the reaction
+                   releases heat under ideal calorimetry conditions.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">4</span>
+            <div>
+                <h4>Mixing up joules and kilojoules</h4>
+                <p>1 kJ = 1,000 J. Keep your units consistent.</p>
+            </div>
+        </div>
+
+        <div class="mistake">
+            <span class="mistake-number">5</span>
+            <div>
+                <h4>Using q = mcΔT during a phase change</h4>
+                <p>A phase change requires a different equation.
+                   We'll explore that in Topic 6.5!</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- PRACTICE LAB -->
+
+    <section class="practice" id="practice">
+
+        <div class="practice-header">
+            <h2>Practice Lab</h2>
+            <span class="xp-reward">✦ +10 XP</span>
+        </div>
+
+        <div class="practice-progress">
+            <span id="question-counter">Question 1 of 5</span>
+            <span id="progress-percent">20%</span>
+        </div>
+
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <p class="practice-category">
+            HEAT CAPACITY AND CALORIMETRY
+        </p>
+
+        <h3 id="question-text"></h3>
+        <p id="question-hint"></p>
+
+        <div class="answer-options">
+
+            <button class="answer-option">
+                <span class="answer-letter">A</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">B</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">C</span>
+                <span></span>
+            </button>
+
+            <button class="answer-option">
+                <span class="answer-letter">D</span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <div id="feedback"></div>
+
+        <button id="check-answer" disabled>
+            Check answer
+        </button>
+
+    </section>
+
+</main>
+
+<script src="../js/labs/calorimetry-lab.js"></script>
+<script src="../questions/calorimetry-questions.js"></script>
+<script src="../js/practice.js"></script>
+
+</body>
+</html>
