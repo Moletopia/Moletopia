@@ -1,0 +1,747 @@
+
+/* ==================================
+   TOPIC 6.5: ENERGY OF PHASE CHANGES
+================================== */
+
+/* States of matter */
+
+.phase-state-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.phase-state-card {
+    padding: 16px 10px;
+    border-radius: 18px;
+    text-align: center;
+    color: #59466C;
+}
+
+.phase-state-card svg {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto 10px;
+}
+
+.phase-state-card h3 {
+    margin: 8px 0 4px;
+    font-size: 19px;
+}
+
+.phase-state-card p {
+    margin: 4px 0;
+    color: #806A92;
+    font-size: 14px;
+}
+
+/* Kinetic and potential energy */
+
+.phase-concept {
+    padding: 22px;
+    border-radius: 18px;
+    margin: 20px 0;
+    color: #59466C;
+}
+
+.phase-concept h3 {
+    margin-top: 0;
+}
+
+.phase-concept svg {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    margin: 20px auto;
+}
+
+/* Quick checks */
+
+.phase-quick-check {
+    background: #F8F4FC;
+    border: 1px solid #E5D5FA;
+    border-radius: 14px;
+    padding: 16px;
+    margin-top: 20px;
+    color: #59466C;
+}
+
+.phase-quick-check summary {
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.phase-quick-check summary::marker {
+    color: #9673C7;
+}
+
+.phase-quick-check p {
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    margin: 12px 0 0;
+    line-height: 1.7;
+}
+
+/* Graph legends */
+
+.phase-legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    margin: 16px 0 4px;
+}
+
+.phase-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #806A92;
+}
+
+.phase-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.phase-blue-dot {
+    background: #82B1D9;
+}
+
+.phase-pink-dot {
+    background: #C7758D;
+}
+
+/* Enthalpy cards */
+
+.phase-enthalpy-card {
+    padding: 22px;
+    border-radius: 18px;
+    margin: 16px 0;
+    color: #59466C;
+}
+
+.phase-enthalpy-card h3 {
+    margin: 0 0 8px;
+}
+
+.phase-enthalpy-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Reference tables */
+
+.phase-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 18px 0;
+    border-radius: 14px;
+}
+
+.phase-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    color: #59466C;
+    font-size: 14px;
+}
+
+.phase-data-table th {
+    background: #E5D5FA;
+    padding: 14px;
+    text-align: left;
+    font-weight: 800;
+}
+
+.phase-data-table td {
+    padding: 14px;
+    border-bottom: 1px solid #EDE6F5;
+    line-height: 1.5;
+}
+
+.phase-data-table tr:nth-child(even) {
+    background: #F8F4FC;
+}
+
+.phase-data-table tr:last-child td {
+    border-bottom: none;
+}
+
+.phase-data-table td:last-child,
+.phase-data-table th:last-child {
+    text-align: right;
+}
+
+/* Heating and cooling curves */
+
+.phase-axis {
+    fill: none;
+    stroke: #806A92;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.phase-axis-label {
+    fill: #59466C;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.phase-guide {
+    fill: none;
+    stroke: #DCD1E9;
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+}
+
+.phase-slope {
+    fill: none;
+    stroke: #82B1D9;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.phase-flat {
+    fill: none;
+    stroke: #C7758D;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Heating curve stage descriptions */
+
+.phase-stage-list {
+    display: grid;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.phase-stage-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 18px;
+    border-radius: 16px;
+    color: #59466C;
+}
+
+.phase-stage-item > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: white;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.phase-stage-item h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+}
+
+.phase-stage-item p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+.phase-stage-item strong {
+    display: block;
+    margin-top: 8px;
+}
+
+/* ==================================
+   INTERACTIVE LAB
+================================== */
+
+.phase-mode-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.phase-mode {
+    padding: 14px;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    background: #F8F4FC;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#phase-heating.active {
+    background: #FAD4E2;
+    border-color: #E6A7BB;
+    color: #AD526D;
+}
+
+#phase-cooling.active {
+    background: #DCE8FA;
+    border-color: #A9C5E8;
+    color: #476A9B;
+}
+
+#phase-sample-diagram,
+#phase-lab-graph {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.phase-graph-container {
+    padding: 16px 8px;
+    background: #F8F4FC;
+    border-radius: 18px;
+    margin: 20px 0;
+}
+
+#phase-energy-label {
+    background: transparent;
+    padding: 0;
+    color: #59466C;
+    font-weight: 800;
+}
+
+#phase-temperature {
+    font-size: 30px;
+    margin: 10px 0 0;
+}
+
+#phase-stage-name {
+    font-size: 19px;
+    margin: 10px 0 0;
+    line-height: 1.4;
+}
+
+/* Current stage results */
+
+.phase-result-panel {
+    background: #F0F5FC;
+    padding: 22px;
+    border-radius: 18px;
+    color: #59466C;
+    margin: 18px 0;
+    transition: background-color 0.2s;
+}
+
+.phase-result-panel.is-phase-change {
+    background: #FDF2F6;
+}
+
+.phase-result-panel h3 {
+    margin: 0 0 12px;
+}
+
+.phase-result-panel p {
+    line-height: 1.7;
+}
+
+.phase-progress-track {
+    height: 12px;
+    border-radius: 20px;
+    background: white;
+    overflow: hidden;
+    margin-top: 18px;
+}
+
+#phase-stage-progress {
+    width: 0;
+    height: 100%;
+    border-radius: 20px;
+    background: #82B1D9;
+    transition: width 0.12s;
+}
+
+.is-phase-change #phase-stage-progress {
+    background: #C7758D;
+}
+
+#phase-progress-label {
+    text-align: center;
+    font-size: 13px;
+    color: #806A92;
+    font-weight: 700;
+    margin: 8px 0 18px;
+}
+
+/* Phase composition */
+
+.phase-composition {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.phase-composition > div {
+    padding: 14px 6px;
+    border-radius: 12px;
+    background: white;
+    text-align: center;
+}
+
+.phase-composition span {
+    display: block;
+    font-size: 12px;
+    color: #806A92;
+}
+
+.phase-composition strong {
+    display: block;
+    margin-top: 5px;
+    font-size: 21px;
+    color: #59466C;
+}
+
+/* Energy breakdown */
+
+.phase-energy-breakdown {
+    padding: 20px;
+    border-radius: 18px;
+    background: #F8F4FC;
+    margin: 20px 0;
+    color: #59466C;
+}
+
+.phase-energy-breakdown h3 {
+    margin: 0 0 14px;
+}
+
+.phase-breakdown-row {
+    padding: 12px 0;
+    border-bottom: 1px solid #E5D5FA;
+}
+
+.phase-breakdown-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.phase-breakdown-label strong {
+    white-space: nowrap;
+}
+
+.phase-breakdown-track {
+    height: 7px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.phase-breakdown-fill {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.phase-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: #E5D5FA;
+    padding: 16px;
+    border-radius: 12px;
+    margin-top: 18px;
+    font-size: 15px;
+}
+
+#phase-total-heat {
+    white-space: nowrap;
+}
+
+/* Lab buttons */
+
+.phase-action-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.phase-action-buttons button {
+    padding: 14px 10px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#phase-next {
+    background: #9673C7;
+    color: white;
+}
+
+#phase-next:hover {
+    background: #8562B8;
+}
+
+#phase-reset {
+    background: #E5D5FA;
+    color: #59466C;
+}
+
+#phase-reset:hover {
+    background: #D8C2F2;
+}
+
+#phase-next:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.phase-mode:focus-visible,
+.phase-action-buttons button:focus-visible,
+.phase-quick-check summary:focus-visible {
+    outline: 2px solid #9673C7;
+    outline-offset: 4px;
+}
+
+/* ==================================
+   WORKED EXAMPLES
+================================== */
+
+.phase-level-heading {
+    padding: 20px;
+    border-radius: 18px;
+    color: #59466C;
+    margin: 28px 0 16px;
+}
+
+.phase-level-heading h3 {
+    margin: 0 0 6px;
+    font-size: 20px;
+}
+
+.phase-level-heading p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.phase-example-graph {
+    background: #F8F4FC;
+    padding: 18px;
+    border-radius: 16px;
+    margin: 20px 0;
+}
+
+.phase-example-graph svg {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+/* Multi-step process path */
+
+.phase-process-path {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+}
+
+.phase-process-path > div {
+    flex: 1 1 75px;
+    min-width: 70px;
+    padding: 16px 10px;
+    border-radius: 14px;
+    text-align: center;
+    color: #59466C;
+}
+
+.phase-process-path strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.phase-process-path > div > span {
+    display: block;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.phase-path-arrow {
+    color: #9673C7;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+/* Partial melting example */
+
+.phase-composition-demo {
+    background: #F8F4FC;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 18px 0;
+}
+
+.phase-composition-bar {
+    display: flex;
+    height: 24px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.phase-solid-half {
+    width: 50%;
+    background: #DCE8FA;
+}
+
+.phase-liquid-half {
+    width: 50%;
+    background: #82B1D9;
+}
+
+.phase-composition-labels {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #59466C;
+}
+
+/* Complete heating curve energy distribution */
+
+.phase-total-energy-bar {
+    display: flex;
+    width: 100%;
+    height: 26px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 18px 0;
+}
+
+.phase-total-energy-bar > div {
+    height: 100%;
+}
+
+/* ==================================
+   MOBILE LAYOUT
+================================== */
+
+@media (max-width: 600px) {
+
+    .phase-state-grid {
+        gap: 8px;
+    }
+
+    .phase-state-card {
+        padding: 12px 6px;
+    }
+
+    .phase-state-card h3 {
+        font-size: 16px;
+    }
+
+    .phase-state-card p {
+        font-size: 12px;
+    }
+
+    .phase-concept,
+    .phase-enthalpy-card,
+    .phase-result-panel,
+    .phase-energy-breakdown {
+        padding: 16px;
+    }
+
+    .phase-data-table {
+        font-size: 12px;
+    }
+
+    .phase-data-table th,
+    .phase-data-table td {
+        padding: 12px 10px;
+    }
+
+    .phase-stage-item {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .phase-stage-item h3 {
+        font-size: 15px;
+    }
+
+    .phase-example-graph {
+        padding: 10px;
+    }
+
+    .phase-total-row {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .phase-process-path {
+        gap: 6px;
+    }
+
+    .phase-process-path > div {
+        padding: 12px 8px;
+    }
+
+    .phase-process-path > div > span {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .phase-state-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .phase-state-card svg {
+        max-width: 130px;
+    }
+
+    .phase-composition {
+        gap: 6px;
+    }
+
+    .phase-composition strong {
+        font-size: 18px;
+    }
+
+    .phase-action-buttons button {
+        font-size: 13px;
+    }
+
+    .phase-total-row {
+        flex-wrap: wrap;
+    }
+
+}

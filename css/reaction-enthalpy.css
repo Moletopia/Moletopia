@@ -1,0 +1,487 @@
+
+/* ==================================
+   TOPIC 6.6: REACTION ENTHALPY
+================================== */
+
+/* Shared lesson visuals */
+
+.enthalpy-svg-label {
+    font-size: 11px;
+    font-weight: 700;
+    fill: #59466C;
+}
+
+.enthalpy-mint {
+    background: #D8EEDB;
+}
+
+.enthalpy-equation-card {
+    background: #F8F4FC;
+    padding: 20px;
+    border-radius: 16px;
+    margin: 18px 0;
+    text-align: center;
+    color: #59466C;
+    line-height: 1.8;
+}
+
+.enthalpy-equation-card p {
+    margin: 0 0 10px;
+    font-size: 17px;
+    font-weight: 700;
+    
+}
+
+.enthalpy-equation {
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.8;
+    overflow-wrap: break-word;
+}
+
+.enthalpy-equation-card strong {
+    display: block;
+    font-size: 19px;
+    margin-top: 10px;
+}
+
+.enthalpy-mole-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.enthalpy-mole-grid h3 {
+    font-size: 25px;
+    margin: 0 0 12px;
+}
+
+.enthalpy-mole-grid strong {
+    font-size: 18px;
+}
+
+.enthalpy-mole-grid p {
+    color: #806A92;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.enthalpy-heat-card {
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+    color: #59466C;
+    margin: 18px 0;
+}
+
+.enthalpy-heat-card h3 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.enthalpy-heat-card p {
+    margin: 6px 0 0;
+}
+
+.enthalpy-note {
+    background: #F8F4FC;
+    border-radius: 14px;
+    padding: 18px;
+    margin: 20px 0;
+    line-height: 1.7;
+    color: #59466C;
+}
+
+/* Reaction enthalpy rules */
+
+.enthalpy-rule {
+    padding: 22px;
+    border-radius: 18px;
+    margin: 20px 0;
+    color: #59466C;
+}
+
+.enthalpy-rule h3 {
+    margin-top: 0;
+}
+
+.enthalpy-rule p:last-child {
+    margin-bottom: 0;
+}
+
+.enthalpy-rule .enthalpy-equation-card {
+    background: white;
+}
+
+.enthalpy-rule-arrow {
+    text-align: center;
+    color: #806A92;
+    font-size: 14px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+/* Quick check */
+
+.enthalpy-quick-check {
+    background: #F8F4FC;
+    border: 1px solid #E5D5FA;
+    border-radius: 14px;
+    padding: 18px;
+    margin-top: 20px;
+    color: #59466C;
+}
+
+.enthalpy-quick-check summary {
+    cursor: pointer;
+    font-weight: 800;
+    line-height: 1.7;
+}
+
+.enthalpy-quick-check summary::marker {
+    color: #9673C7;
+}
+
+.enthalpy-quick-check p {
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    margin: 14px 0 0;
+}
+
+/* Enthalpy ratios */
+
+.enthalpy-ratio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.enthalpy-ratio-grid .composition-equation {
+    font-size: 17px;
+}
+
+/* Mass to energy conversion guide */
+
+.enthalpy-conversion-guide {
+    max-width: 440px;
+    margin: 26px auto;
+}
+
+.enthalpy-guide-card {
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    color: #59466C;
+}
+
+.enthalpy-guide-card h3 {
+    margin: 0 0 6px;
+    font-size: 21px;
+}
+
+.enthalpy-guide-card p {
+    margin: 0;
+    color: #806A92;
+    font-size: 14px;
+}
+
+.enthalpy-guide-connector {
+    display: grid;
+    grid-template-columns: 1fr 30px 1fr;
+    align-items: center;
+    min-height: 65px;
+    gap: 10px;
+}
+
+.enthalpy-guide-connector svg {
+    grid-column: 2;
+    display: block;
+    width: 30px;
+    height: 48px;
+}
+
+.enthalpy-guide-connector span {
+    grid-column: 3;
+    color: #806A92;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* ==================================
+   INTERACTIVE LAB
+================================== */
+
+.enthalpy-mode-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.enthalpy-mode,
+.enthalpy-multipliers button {
+    background: #F8F4FC;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 14px 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#enthalpy-forward.active {
+    background: #FAD4E2;
+    border-color: #E6A7BB;
+    color: #AD526D;
+}
+
+#enthalpy-reverse.active {
+    background: #DCE8FA;
+    border-color: #A9C5E8;
+    color: #476A9B;
+}
+
+/* Equation multiplier */
+
+.enthalpy-multipliers {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.enthalpy-multipliers button.active {
+    background: #E5D5FA;
+    border-color: #BBA0DD;
+}
+
+/* Amount slider */
+
+.enthalpy-control {
+    margin: 24px 0;
+}
+
+.enthalpy-control label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: #59466C;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+#enthalpy-amount-value {
+    background: #E5D5FA;
+    padding: 6px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+#enthalpy-amount {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 9px;
+    border-radius: 20px;
+    background: #E5D5FA;
+    margin: 20px 0 8px;
+    cursor: pointer;
+}
+
+#enthalpy-amount::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #9673C7;
+    border: 3px solid white;
+    box-shadow: 0 1px 5px #BBA0DD;
+}
+
+#enthalpy-amount::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #9673C7;
+    border: 3px solid white;
+}
+
+/* Lab diagram and results */
+
+#enthalpy-lab-diagram {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 20px auto;
+}
+
+#enthalpy-heat-value {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+#enthalpy-reaction-type {
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.enthalpy-calculation {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 22px;
+    margin: 20px 0;
+    color: #59466C;
+}
+
+.enthalpy-calculation h3 {
+    margin-top: 0;
+}
+
+#enthalpy-calculation-steps {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+#enthalpy-calculation-steps p {
+    margin: 8px 0;
+}
+
+#enthalpy-calculation-steps strong {
+    display: block;
+    font-size: 21px;
+    margin-top: 14px;
+}
+
+/* Reset button */
+
+#enthalpy-reset {
+    width: 100%;
+    border: none;
+    background: #E5D5FA;
+    color: #59466C;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#enthalpy-reset:hover {
+    background: #D8C2F2;
+}
+
+.enthalpy-lab-note {
+    font-size: 12px;
+    color: #806A92;
+    line-height: 1.6;
+    margin: 16px 0 0;
+}
+
+.enthalpy-mode:focus-visible,
+.enthalpy-multipliers button:focus-visible,
+#enthalpy-reset:focus-visible,
+#enthalpy-amount:focus-visible,
+.enthalpy-quick-check summary:focus-visible {
+    outline: 2px solid #9673C7;
+    outline-offset: 4px;
+}
+
+/* ==================================
+   MOBILE LAYOUT
+================================== */
+
+@media (max-width: 600px) {
+
+    .enthalpy-equation-card,
+    .enthalpy-rule,
+    .enthalpy-calculation {
+        padding: 16px;
+    }
+
+    .enthalpy-equation,
+    .enthalpy-equation-card p {
+        font-size: 15px;
+    }
+
+    .enthalpy-equation-card strong {
+        font-size: 17px;
+    }
+
+    .enthalpy-mole-grid {
+        gap: 8px;
+    }
+
+    .enthalpy-mole-grid .thermal-mini {
+        padding: 14px 6px;
+    }
+
+    .enthalpy-mole-grid h3 {
+        font-size: 21px;
+    }
+
+    .enthalpy-mole-grid strong {
+        font-size: 16px;
+    }
+
+    .enthalpy-ratio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .enthalpy-guide-connector span {
+        font-size: 11px;
+    }
+
+    .enthalpy-multipliers {
+        gap: 6px;
+    }
+
+    .enthalpy-multipliers button {
+        padding: 12px 6px;
+    }
+
+    #enthalpy-heat-value {
+        font-size: 23px;
+    }
+
+    #enthalpy-reaction-type {
+        font-size: 19px;
+    }
+
+    #enthalpy-calculation-steps .composition-equation {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .enthalpy-mode {
+        font-size: 12px;
+    }
+
+    .enthalpy-guide-connector {
+        gap: 5px;
+    }
+
+    .enthalpy-guide-connector span {
+        font-size: 10px;
+    }
+
+    .enthalpy-control label {
+        font-size: 13px;
+    }
+
+}

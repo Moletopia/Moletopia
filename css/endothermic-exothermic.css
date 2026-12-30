@@ -1,0 +1,349 @@
+
+.thermal-intro,
+.thermal-white,
+.thermal-lab {
+    padding: 24px;
+    border-radius: 24px;
+    margin: 24px 0;
+}
+
+.thermal-intro {
+    background: #F8F4FC;
+}
+
+.thermal-white {
+    background: #FFFFFF;
+}
+
+.thermal-page h2 {
+    color: #59466C;
+}
+
+/* Pastel colors */
+
+.thermal-lavender {
+    background: #E5D5FA;
+}
+
+.thermal-blue {
+    background: #DCE8FA;
+}
+
+.thermal-pink {
+    background: #FAD4E2;
+}
+
+/* Comparison cards */
+
+.thermal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.thermal-mini {
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    color: #59466C;
+}
+
+.thermal-mini h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+}
+
+.thermal-mini p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+.thermal-mini strong {
+    display: block;
+    margin: 12px 0;
+}
+
+.thermal-mini h2 {
+    margin: 8px 0;
+    font-size: 28px;
+}
+
+.thermal-mini.thermal-white {
+    margin: 0;
+}
+
+/* Diagrams */
+
+.thermal-diagram {
+    max-width: 420px;
+    margin: 24px auto;
+}
+
+.thermal-diagram svg,
+.thermal-mini svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.thermal-mini svg {
+    max-width: 260px;
+    margin: 16px auto;
+}
+
+/* Equations and important concepts */
+
+.thermal-formula {
+    background: #FFFFFF;
+    padding: 18px;
+    border-radius: 14px;
+    margin: 18px 0;
+    text-align: center;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.6;
+    color: #59466C;
+    overflow-wrap: break-word;
+}
+
+.thermal-formula.thermal-lavender {
+    background: #E5D5FA;
+}
+
+.thermal-formula.thermal-blue {
+    background: #DCE8FA;
+}
+
+.thermal-formula.thermal-pink {
+    background: #FAD4E2;
+}
+
+/* 
+   HEAT TRANSFER EXPLORER
+    */
+
+.thermal-lab {
+    background: #F8F4FC;
+}
+
+.thermal-panel {
+    background: #FFFFFF;
+    padding: 24px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+/* Endothermic / exothermic buttons */
+
+.thermal-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.thermal-mode {
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 14px 10px;
+    border: 2px solid #E5D5FA;
+    border-radius: 14px;
+    background: #FFFFFF;
+    color: #59466C;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+#thermal-endo.active {
+    background: #DCE8FA;
+    border-color: #9DB8DE;
+}
+
+#thermal-exo.active {
+    background: #FAD4E2;
+    border-color: #DFA0B5;
+}
+
+.thermal-mode:hover {
+    background: #F8F4FC;
+}
+
+.thermal-mode:focus-visible,
+#thermal-reset:focus-visible {
+    outline: 3px solid #9673C7;
+    outline-offset: 3px;
+}
+
+/* Interactive diagram */
+
+#thermal-lab-diagram {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    margin: 20px auto;
+}
+
+#thermal-surroundings {
+    transition: fill 0.3s ease;
+}
+
+#thermal-arrows {
+    transition: fill 0.3s ease,
+                stroke 0.3s ease,
+                stroke-width 0.2s ease;
+}
+
+/* Heat slider */
+
+.thermal-slider-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 20px 0 12px;
+    color: #59466C;
+    font-weight: 700;
+}
+
+#thermal-heat-value {
+    background: #E5D5FA;
+    padding: 8px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+#thermal-slider {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 10px;
+    background: #E5D5FA;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px 0 20px;
+}
+
+#thermal-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    background: #9673C7;
+    border: 3px solid #FFFFFF;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px #59466C33;
+}
+
+#thermal-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #9673C7;
+    border: 3px solid #FFFFFF;
+    border-radius: 50%;
+}
+
+#thermal-slider:focus-visible {
+    outline: 3px solid #9673C7;
+    outline-offset: 5px;
+}
+
+/* Lab results */
+
+#thermal-system-value,
+#thermal-surroundings-value {
+    font-size: 28px;
+    font-weight: 800;
+}
+
+#thermal-explanation {
+    background: #F8F4FC;
+    color: #59466C;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+/* Reset button */
+
+#thermal-reset {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #E5D5FA;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#thermal-reset:hover {
+    background: #D8C2F2;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+   ================================= */
+
+@media (max-width: 600px) {
+
+    .thermal-intro,
+    .thermal-white,
+    .thermal-lab {
+        padding: 18px;
+    }
+
+    .thermal-panel {
+        padding: 16px;
+    }
+
+    .thermal-grid {
+        gap: 12px;
+    }
+
+    .thermal-mini {
+        padding: 14px;
+    }
+
+    .thermal-mini h3 {
+        font-size: 17px;
+    }
+
+    .thermal-formula {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .thermal-mode {
+        font-size: 14px;
+    }
+
+    #thermal-system-value,
+    #thermal-surroundings-value {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .thermal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .thermal-controls {
+        gap: 8px;
+    }
+
+    .thermal-mode {
+        padding: 12px 6px;
+        font-size: 13px;
+    }
+}

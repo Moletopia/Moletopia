@@ -1,0 +1,307 @@
+
+/* ==================================
+   TOPIC 6.3: THERMAL EQUILIBRIUM
+================================== */
+
+.equilibrium-visual {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+.equilibrium-visual svg {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* Diagram labels */
+
+.equilibrium-label {
+    font-size: 12px;
+    font-weight: 700;
+    fill: #59466C;
+    text-anchor: middle;
+}
+
+.equilibrium-temperature {
+    font-size: 24px;
+    font-weight: 800;
+    fill: #59466C;
+    text-anchor: middle;
+}
+
+.equilibrium-arrow {
+    stroke: #9673C7;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+/* Heat vs. Temperature */
+
+.equilibrium-concept {
+    padding: 22px;
+    border-radius: 18px;
+    margin: 18px 0;
+}
+
+.concept-heat {
+    background: #FDF2F6;
+}
+
+.concept-temperature {
+    background: #F0F5FC;
+}
+
+.equilibrium-concept h3 {
+    color: #59466C;
+    font-size: 21px;
+    margin: 0 0 12px;
+}
+
+.equilibrium-concept svg {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 15px auto;
+}
+
+.equilibrium-concept p {
+    color: #59466C;
+    line-height: 1.7;
+    margin: 12px 0;
+}
+
+.equilibrium-concept strong {
+    display: block;
+    font-size: 15px;
+    margin-top: 14px;
+}
+
+.concept-heat strong {
+    color: #AD526D;
+}
+
+.concept-temperature strong {
+    color: #476A9B;
+}
+
+/* Remember box */
+
+.equilibrium-reminder {
+    background: #E5D5FA;
+    padding: 20px;
+    border-radius: 16px;
+    margin-top: 20px;
+    color: #59466C;
+}
+
+.equilibrium-reminder h3 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+
+.equilibrium-reminder p {
+    margin: 6px 0;
+    line-height: 1.6;
+}
+
+
+/* Interactive lab */
+
+#equilibrium-diagram {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto 24px;
+}
+
+.equilibrium-svg-value {
+    font-size: 16px;
+    font-weight: 800;
+    fill: #59466C;
+    text-anchor: middle;
+}
+
+.equilibrium-control {
+    margin: 22px 0;
+}
+
+.equilibrium-control label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #59466C;
+    margin-bottom: 12px;
+}
+
+.equilibrium-control label span {
+    background: #E5D5FA;
+    color: #59466C;
+    padding: 6px 12px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+/* Sliders */
+
+.equilibrium-slider {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 8px;
+    background: #E5D5FA;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+.equilibrium-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    background: #9673C7;
+    border: 3px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(89, 70, 108, 0.2);
+}
+
+.equilibrium-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #9673C7;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.equilibrium-slider:focus-visible {
+    outline: 2px solid #9673C7;
+    outline-offset: 5px;
+}
+
+/* Results */
+
+#equilibrium-current-a,
+#equilibrium-current-b {
+    font-size: 30px;
+    margin: 8px 0 0;
+    color: #59466C;
+}
+
+#equilibrium-final {
+    font-size: 36px;
+    margin: 8px 0;
+    color: #59466C;
+}
+
+#equilibrium-result-a,
+#equilibrium-result-b,
+#equilibrium-object-a,
+#equilibrium-object-b {
+    transition: background-color 0.2s, fill 0.2s;
+}
+
+.equilibrium-explanation {
+    background: #F8F4FC;
+    color: #59466C;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+/* Buttons */
+
+.equilibrium-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.equilibrium-buttons button {
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#equilibrium-transfer {
+    background: #9673C7;
+    color: white;
+}
+
+#equilibrium-transfer:hover {
+    background: #8060B2;
+}
+
+#equilibrium-transfer:disabled {
+    opacity: 0.55;
+    cursor: default;
+}
+
+#equilibrium-reset {
+    background: #E5D5FA;
+    color: #59466C;
+}
+
+#equilibrium-reset:hover {
+    background: #D8C2F2;
+}
+
+.equilibrium-buttons button:focus-visible {
+    outline: 2px solid #59466C;
+    outline-offset: 3px;
+}
+
+.equilibrium-note {
+    color: #806A92;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 18px 0 0;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .equilibrium-visual {
+        padding: 12px;
+    }
+
+    .equilibrium-control label {
+        font-size: 13px;
+    }
+
+    .equilibrium-control label span {
+        padding: 5px 8px;
+    }
+
+    #equilibrium-current-a,
+    #equilibrium-current-b {
+        font-size: 26px;
+    }
+
+    #equilibrium-final {
+        font-size: 30px;
+    }
+
+    .equilibrium-buttons button {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+}

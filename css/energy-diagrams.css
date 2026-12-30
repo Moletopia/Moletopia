@@ -1,0 +1,256 @@
+
+/* =================================
+   UNIT 6.2 — ENERGY DIAGRAMS
+   ================================= */
+
+/* Graph containers */
+
+.energy-graph-card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 24px;
+    margin: 20px 0;
+    text-align: center;
+    color: #59466C;
+}
+
+.energy-graph-card.thermal-blue {
+    background: #DCE8FA;
+}
+
+.energy-graph-card.thermal-pink {
+    background: #FAD4E2;
+}
+
+.energy-graph-card svg {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    margin: 12px auto;
+}
+
+.energy-graph-card p {
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Graph axes */
+
+.energy-axis {
+    fill: none;
+    stroke: #59466C;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+}
+
+/* Graph labels */
+
+.energy-label {
+    fill: #59466C;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Reaction energy curve */
+
+.energy-curve {
+    fill: none;
+    stroke: #9673C7;
+    stroke-width: 3.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Dashed reference lines */
+
+.energy-guide {
+    fill: none;
+    stroke: #806A92;
+    stroke-width: 1.2;
+    stroke-dasharray: 5 5;
+    opacity: 0.65;
+}
+
+/* Endothermic arrows */
+
+.energy-endo-arrow {
+    fill: none;
+    stroke: #6085B7;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Exothermic arrows */
+
+.energy-exo-arrow {
+    fill: none;
+    stroke: #C7758D;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Activation energy arrows */
+
+.energy-activation-arrow {
+    fill: none;
+    stroke: #9673C7;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* =================================
+   ENERGY DIAGRAM EXPLORER
+   ================================= */
+
+#energy-lab-graph {
+    display: block;
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    margin: 15px auto 25px;
+}
+
+#energy-grid-lines line {
+    stroke: #E5D5FA;
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+}
+
+#energy-grid-lines text {
+    fill: #806A92;
+    font-family: inherit;
+    font-size: 10px;
+}
+
+/* Slider value labels */
+
+.energy-value {
+    background: #E5D5FA;
+    color: #59466C;
+    padding: 8px 14px;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+/* Energy sliders */
+
+.energy-slider {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    height: 10px;
+    background: #E5D5FA;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px 0 20px;
+}
+
+.energy-slider::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    background: #9673C7;
+    border: 3px solid #FFFFFF;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px #59466C33;
+}
+
+.energy-slider::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    background: #9673C7;
+    border: 3px solid #FFFFFF;
+    border-radius: 50%;
+}
+
+.energy-slider:focus-visible {
+    outline: 3px solid #9673C7;
+    outline-offset: 5px;
+}
+
+/* Lab results */
+
+#energy-result {
+    margin-top: 20px;
+    transition: background 0.25s ease;
+}
+
+#energy-delta-value {
+    font-size: 34px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+#energy-reaction-type {
+    font-size: 18px;
+}
+
+#energy-calculation {
+    margin-bottom: 0;
+}
+
+#energy-explanation {
+    background: #F8F4FC;
+    color: #59466C;
+    padding: 18px;
+    border-radius: 14px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 18px 0;
+}
+
+/* Reset button */
+
+#energy-reset {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 14px;
+    background: #E5D5FA;
+    color: #59466C;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#energy-reset:hover {
+    background: #D8C2F2;
+}
+
+#energy-reset:focus-visible {
+    outline: 3px solid #9673C7;
+    outline-offset: 3px;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+   ================================= */
+
+@media (max-width: 600px) {
+
+    .energy-graph-card {
+        padding: 14px;
+    }
+
+    #energy-delta-value {
+        font-size: 28px;
+    }
+
+    .energy-value {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    #energy-reaction-type {
+        font-size: 16px;
+    }
+}

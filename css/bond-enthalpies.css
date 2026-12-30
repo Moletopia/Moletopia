@@ -1,0 +1,572 @@
+
+/* ==================================
+   TOPIC 6.7: BOND ENTHALPIES
+================================== */
+
+/* Molecular diagrams */
+
+.bond-visual-card {
+    background: #F8F4FC;
+    border-radius: 18px;
+    padding: 22px;
+    margin: 20px 0;
+    text-align: center;
+    color: #59466C;
+}
+
+.bond-visual-card svg {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    margin: 12px auto;
+}
+
+.bond-visual-card strong {
+    display: block;
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.bond-line {
+    stroke: #806A92;
+    stroke-width: 3;
+    stroke-linecap: round;
+    fill: none;
+}
+
+.bond-atom-h {
+    fill: #FFFFFF;
+    stroke: #BBA0DD;
+    stroke-width: 1.5;
+}
+
+.bond-atom-c {
+    fill: #FFFFFF;
+    stroke: #A99AB9;
+    stroke-width: 1.5;
+}
+
+.bond-atom-o {
+    fill: #F3B5C9;
+    stroke: #D79AB0;
+    stroke-width: 1.5;
+}
+
+.bond-atom-cl {
+    fill: #D8EEDB;
+    stroke: #A4C9AE;
+    stroke-width: 1.5;
+}
+
+.bond-atom-n {
+    fill: #C6D9F2;
+    stroke: #9CB9DF;
+    stroke-width: 1.5;
+}
+
+.bond-atom-label {
+    fill: #59466C;
+    font-size: 14px;
+    font-weight: 800;
+    text-anchor: middle;
+}
+
+.bond-svg-label {
+    fill: #59466C;
+    font-size: 11px;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+.bond-arrow {
+    stroke: #806A92;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+
+.bond-blue-arrow {
+    stroke: #6085B7;
+}
+
+.bond-pink-arrow {
+    stroke: #C7758D;
+}
+
+/* ==================================
+   BOND STRENGTH COMPARISON
+================================== */
+
+.bond-strength-list {
+    display: grid;
+    gap: 14px;
+    margin: 22px 0;
+}
+
+.bond-strength-card {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 18px;
+    color: #59466C;
+}
+
+.bond-strength-card svg {
+    display: block;
+    width: 100%;
+}
+
+.bond-strength-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.bond-strength-card strong {
+    font-size: 22px;
+}
+
+.bond-strength-card p {
+    font-size: 13px;
+    color: #806A92;
+    margin: 6px 0 0;
+}
+
+/* ==================================
+   REFERENCE TABLE
+================================== */
+
+.bond-table-wrap {
+    overflow-x: auto;
+    border: 1px solid #E5D5FA;
+    border-radius: 16px;
+    margin: 22px 0;
+}
+
+.bond-reference-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #59466C;
+    font-size: 14px;
+}
+
+.bond-reference-table th {
+    background: #E5D5FA;
+    padding: 15px 12px;
+    text-align: left;
+    font-weight: 800;
+}
+
+.bond-reference-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #F0EAF5;
+}
+
+.bond-reference-table tr:nth-child(even) {
+    background: #F8F4FC;
+}
+
+.bond-reference-table tr:last-child td {
+    border-bottom: none;
+}
+
+.bond-reference-table td:first-child {
+    font-weight: 800;
+}
+
+.bond-reference-table th:last-child {
+    width: 32%;
+}
+
+.bond-strength-track {
+    background: #EDE5F5;
+    height: 9px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bond-strength-fill {
+    height: 100%;
+    background: #BBA0DD;
+    border-radius: 20px;
+}
+
+/* ==================================
+   REACTION ENTHALPY
+================================== */
+
+.bond-main-formula {
+    background: #F8F4FC;
+    line-height: 1.8;
+    font-size: 21px;
+}
+
+.bond-sign {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.thermal-blue .bond-sign {
+    color: #476A9B;
+}
+
+.thermal-pink .bond-sign {
+    color: #AD526D;
+}
+
+.bond-chart-label {
+    fill: #59466C;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.bond-chart-value {
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* Calculation method */
+
+.bond-method {
+    display: grid;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.bond-method > div {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #F8F4FC;
+    padding: 14px;
+    border-radius: 12px;
+}
+
+.bond-method span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    background: #E5D5FA;
+    border-radius: 50%;
+    color: #59466C;
+    font-weight: 800;
+}
+
+.bond-method p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ==================================
+   INTERACTIVE LAB
+================================== */
+
+.bond-select-control {
+    margin-bottom: 20px;
+}
+
+.bond-select-control label {
+    display: block;
+    font-weight: 800;
+    color: #59466C;
+    margin-bottom: 10px;
+}
+
+#bond-reaction-select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #F8F4FC;
+    border: 2px solid #E5D5FA;
+    border-radius: 12px;
+    padding: 13px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    color: #59466C;
+    cursor: pointer;
+}
+
+#bond-lab-diagram,
+#bond-methane-diagram {
+    display: block;
+    width: 100%;
+    max-width: 560px;
+    margin: 22px auto;
+}
+
+#bond-reactant-panel,
+#bond-product-panel {
+    transition: stroke 0.2s, stroke-width 0.2s;
+}
+
+.bond-lab-results {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.bond-energy-card {
+    padding: 18px;
+    border-radius: 16px;
+    color: #59466C;
+}
+
+.bond-energy-card h3 {
+    font-size: 17px;
+    margin: 0 0 14px;
+}
+
+.bond-energy-card p {
+    font-size: 14px;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.bond-energy-card > strong {
+    display: block;
+    font-size: 22px;
+    margin-top: 12px;
+}
+
+.bond-energy-card.thermal-blue > strong {
+    color: #476A9B;
+}
+
+.bond-energy-card.thermal-pink > strong {
+    color: #AD526D;
+}
+
+.bond-energy-row {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(89, 70, 108, 0.12);
+}
+
+.bond-energy-row:last-child {
+    border-bottom: none;
+}
+
+/* Final result */
+
+.bond-final-result {
+    background: #F8F4FC;
+    padding: 24px;
+    border-radius: 18px;
+    text-align: center;
+    margin: 20px 0;
+    color: #59466C;
+}
+
+.bond-final-result[hidden] {
+    display: none;
+}
+
+.bond-final-result > p:first-child {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    margin: 0 0 16px;
+}
+
+#bond-lab-calculation {
+    background: white;
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+#bond-delta-value {
+    font-size: 32px;
+    margin: 16px 0 8px;
+}
+
+#bond-reaction-type {
+    font-size: 18px;
+}
+
+#bond-lab-explanation {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Lab buttons */
+
+.bond-lab-actions {
+    display: grid;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#bond-next,
+#bond-reset {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+#bond-next {
+    background: #E5D5FA;
+    color: #59466C;
+}
+
+#bond-next:hover:not(:disabled) {
+    background: #D8C2F2;
+}
+
+#bond-next:disabled {
+    background: #E5D5FA;
+    color: #806A92;
+    cursor: default;
+}
+
+#bond-reset {
+    background: #F8F4FC;
+    color: #806A92;
+}
+
+#bond-reset:hover {
+    background: #F0EAF5;
+}
+
+
+#bond-next:focus-visible,
+#bond-reset:focus-visible,
+#bond-reaction-select:focus-visible {
+    outline: 2px solid #9673C7;
+    outline-offset: 4px;
+}
+
+/* ==================================
+   WORKED EXAMPLES
+================================== */
+
+.bond-structure-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.bond-structure-text {
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.8;
+}
+
+.bond-example-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    font-size: 15px;
+}
+
+.bond-example-total {
+    border-top: 1px solid #E5D5FA;
+    padding-top: 14px;
+    margin-top: 8px;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+/* ==================================
+   MOBILE LAYOUT
+================================== */
+
+@media (max-width: 600px) {
+
+    .bond-visual-card {
+        padding: 16px;
+    }
+
+    .bond-strength-card {
+        grid-template-columns: 100px 1fr;
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .bond-strength-card h3 {
+        font-size: 16px;
+    }
+
+    .bond-strength-card strong {
+        font-size: 18px;
+    }
+
+    .bond-reference-table {
+        font-size: 12px;
+    }
+
+    .bond-reference-table th,
+    .bond-reference-table td {
+        padding: 12px 8px;
+    }
+
+    .bond-main-formula {
+        font-size: 17px;
+    }
+
+    .bond-lab-results {
+        gap: 10px;
+    }
+
+    .bond-energy-card {
+        padding: 13px;
+    }
+
+    .bond-energy-card h3 {
+        font-size: 15px;
+    }
+
+    .bond-energy-card p {
+        font-size: 12px;
+    }
+
+    .bond-energy-card > strong {
+        font-size: 18px;
+    }
+
+    .bond-structure-text {
+        font-size: 15px;
+    }
+
+    .bond-example-row {
+        font-size: 13px;
+    }
+
+    #bond-delta-value {
+        font-size: 27px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .bond-strength-card {
+        grid-template-columns: 80px 1fr;
+    }
+
+    .bond-lab-results,
+    .bond-structure-row {
+        grid-template-columns: 1fr;
+    }
+
+    .bond-reference-table th:last-child {
+        width: 25%;
+    }
+
+}
